@@ -453,7 +453,8 @@
     "openSourceStrategy": "Open Weights (MIT) + Industry Scenarios",
     "flagshipModels": [
       "LongCat-1.0",
-      "LongCat-2.0 (1.6T MoE / 1M 上下文)"
+      "LongCat-2.0 (1.6T MoE / 1M 上下文)",
+      "LongCat-2.5 (1.6T-A48B MIT 开源多模态)"
     ],
     "coreStrengths": "万亿 MoE 超大模型全链路国产芯片训练突破、本地生活场景与履约 Agent",
     "computeEcosystem": "全链路自主可控国产算力芯片集群"
@@ -480,16 +481,17 @@
     "chineseName": "亚马逊 (Amazon AWS)",
     "country": "US",
     "type": "Global Cloud & Commerce Giant",
-    "openSourceStrategy": "Proprietary Cloud Services (AWS Bedrock)",
+    "openSourceStrategy": "Hybrid (Amazon Ergo 1.1T 开源权重 + Nova 系列 AWS Bedrock 闭源)",
     "flagshipModels": [
       "Amazon Titan 系列",
       "Amazon Nova (Micro/Lite/Pro/Canvas/Reel)",
       "Amazon Nova Premier (复杂推理)",
       "Amazon Nova 2 / 2.5 Sonic",
-      "Nova Act (UI 操控智能体)"
+      "Nova Act (UI 操控智能体)",
+      "Amazon Ergo (1.1T-A55B MoE 开源旗舰)"
     ],
-    "coreStrengths": "AWS Bedrock 全球企业级云基础设施、Trainium / Inferentia 自研 AI 芯片、深度企业数据隔离",
-    "computeEcosystem": "AWS 全球智算中心网络、自研 Trainium 2 / Inferentia 芯片与 NVIDIA GPU 混合集群"
+    "coreStrengths": "AWS Bedrock 全球企业级云基础设施、Trainium3SR 自研 AI 芯片超高吞吐加速、深度企业数据隔离与前沿开源协同",
+    "computeEcosystem": "AWS 全球智算中心网络、自研 Trainium 2 / Trainium3SR / Inferentia 芯片与 NVIDIA GPU 混合集群"
   },
   {
     "id": "allen-ai",
@@ -502,6 +504,7 @@
       "OLMo (1B/7B)",
       "OLMo 2 / OLMo 3",
       "Olmo Hybrid (混合线性架构)",
+      "DR Tulu 2 (4B 开源深度研究智能体)",
       "Dolma (3T 开放数据集)"
     ],
     "coreStrengths": "全网唯一坚持科学研究全链路‘真开源’的灯塔机构，为学术界提供可验证、可审计的大模型科学实验范本",

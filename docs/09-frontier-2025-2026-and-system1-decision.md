@@ -37,8 +37,8 @@ graph TD
   - **Luna**：轻量高频档，针对低延迟日常会话与简单任务；
   - **Terra**：主力均衡档，兼顾深度代码构建与复杂知识分析；
   - **Sol**：顶级超算档，专供科学定理证明、跨学科突破与复杂多智能体编排。
-- **GPT-6 / GPT-6.1 / GPT-6.2 (2026.09 - 11)**：
-  - 延续 Astra / Terra / Sol 架构分层；**GPT-6.2 Astra & Sol（2026.11.17）** 引入 105 万上下文，显著提升法律/金融/会计模板遵循度与输出 Token 效率，刷新 Terminal-Bench-Science 与 ARC-AGI-2 记录；**GPT Image 2.6（Flare / Sunburst，2026.11.04）** 实现 SVG 矢量导出、GIF 动图与涂鸦局部编辑。
+- **GPT-6 / GPT-6.1 / GPT-6.2 (2026.09 - 12)**：
+  - 延续 Astra / Terra / Sol 架构分层；**GPT-6.2 Astra & Sol（2026.11.17）** 引入 105 万上下文，显著提升法律/金融/会计模板遵循度与输出 Token 效率，刷新 Terminal-Bench-Science 与 ARC-AGI-2 记录；**GPT-6.2 Cyber（2026.12.01 AWS re:Invent）** 接入 Amazon Bedrock 与 AWS Continuum 深化网络安全攻防；**GPT Image 2.6（Flare / Sunburst，2026.11.04）** 实现 SVG 矢量导出、GIF 动图与涂鸦局部编辑。
 
 ### 1.2 Anthropic：编码统治力、自适应思考与 Claude 5 体系
 
@@ -102,6 +102,8 @@ graph TD
   - 总参数达 **2.8 万亿（2.8T MoE）**，**Kimi K3.1 Pro** 于 2026 年 11 月 4–5 日在 Hugging Face 全量开源权重，兼顾超长文本记忆、原生多模态 Agent 规划与 vLLM/Inferact Day-Zero 生产级推理。
 - **腾讯混元 Hy4 / Hy4 Flash & 百度 ERNIE 5.5 Flash（2026.11）**：
   - 腾讯混元 Hy4 于 11 月 20 日全量开源，Hy4 Flash（224B-A12B MoE）支持原生视觉与桌面操控；百度发布 280B 稀疏 MoE 开放权重 **ERNIE 5.5 Flash**，聚焦编码、3D 设计与百万上下文智能体。
+- **美团 LongCat-2.5（2026.11.04）与 Amazon Ergo（2026.12.01）**：
+  - 美团以 MIT 协议开源 **LongCat-2.5（1.6T MoE / 48B 激活）**，统一离散视觉 Token 原生多模态；亚马逊在 AWS re:Invent 2026 发布首款前沿开源权重旗舰 **Amazon Ergo（1.1T MoE / 55B 激活 / 1M 上下文）**，搭配自研 Trainium3SR 与 Bedrock 实现 400–2200 tok/s 高速软件工程智能体执行。
 
 ---
 
@@ -113,14 +115,17 @@ graph TD
 graph LR
     subgraph 宽松自由开源 (Permissive Apache 2.0 / MIT)
         DeepSeek[DeepSeek V4.1-Flash / V4 Pro<br/>MIT 协议 / 极限性价比]
-        Qwen27B[Qwen3.8-27B<br/>Apache 2.0 / 27B 原生多模态]
+        LongCat[美团 LongCat-2.5<br/>MIT 协议 / 1.6T MoE]
+        Qwen27B[Qwen3.8-27B / Bonsai 2.5<br/>Apache 2.0 / 27B 与三值化 5.9GB]
         Gemma4[Gemma 4 31B<br/>Apache 2.0 / 内置 Thinking Mode]
         MuseGlimmer[Muse Glimmer 30B<br/>Apache 2.0 / 端侧 Agentic 多模态]
-        Inkling[Inkling 2 Mini<br/>Apache 2.0 / 循环 Transformer]
+        Inkling[Inkling 2 Mini / Small<br/>Apache 2.0 / 循环与 594B MoE]
+        DRTulu[AI2 DR Tulu 2<br/>Apache 2.0 / 深度研究 Agent]
         GLMFlash[GLM-5.3-Flash<br/>MIT 协议 / 端侧极速]
     end
 
     subgraph 商业化保护 / 专有开放权重
+        Ergo[Amazon Ergo<br/>1.1T MoE / 55B 激活 / Trainium3SR]
         GLM53[GLM-5.3<br/>自定义商业限制许可]
         Llama4[Llama 4 Scout/Maverick<br/>月活超额需商业授权]
         Nemotron[Nemotron 3.5 Super VL<br/>NVIDIA 开放权重 / 120B MoE]
@@ -132,20 +137,23 @@ graph LR
 
 | 家族 / 机构 | 2026 代表版本 | 许可证类型 | 核心技术特征与历史生态定位 |
 | :--- | :--- | :--- | :--- |
+| **Amazon (AWS)** | **Amazon Ergo (1.1T-A55B)** | **Ergo 开放权重许可** | 2026-12 AWS re:Invent 重磅开源，专注软件工程与长程 Agent，1M 上下文 + MXFP4/8 |
 | **DeepSeek (深度求索)** | **V4.1-Flash / V4 Pro** | **MIT 许可证** (完全自由) | 继 R1 引爆推理浪潮后，在低显存推理与超高性价比 Agent 编码领域持续作为全球开源标杆 |
-| **Qwen (阿里通义)** | **Qwen3.8-27B / Qwen3.8-MoE** | **Apache 2.0** (27B) / 专属开源 | 27B 稠密版以 Apache 2.0 开源，具备原生高保真视觉感知与代码智能体能力，单卡易部署 |
+| **美团 (Meituan)** | **LongCat-2.5 (1.6T-A48B)** | **MIT 许可证** (完全自由) | 2026-11 全量开源（含 W4A4），离散视觉 Token 统一多模态流，专注长程 Agent |
+| **Qwen (阿里通义)** | **Qwen3.8-27B / Qwen3.8-MoE** | **Apache 2.0** (27B) / 专属开源 | 27B 稠密版以 Apache 2.0 开源，衍生出 **Ternary Bonsai 2.5（1.76-bit 三值化压缩至 5.93GB）** |
 | **Gemma (Google)** | **Gemma 4 31B / E4B / 12B** | **Apache 2.0** (全面宽松开源) | 31B 稠密基座源自 Gemini 3 技术底座，内置思考模式与函数调用，支持 140+ 语言与单卡部署 |
 | **Meta 开源分支** | **Muse Glimmer (30B)** | **Apache 2.0** (端侧开源专精) | 在主干转向闭源后，由 Superintelligence Labs 开源的 30B 端侧 Agentic 模型，原生适配 MCP |
-| **Thinking Machines** | **Inkling 2 Mini (26.4B)** | **Apache 2.0** (完全自由) | 首创 Looped Transformer（中间 12 层循环 3 次，等效 48 层），32GB Mac 上极高性价比多模态 Agent |
-| **NVIDIA** | **Nemotron 3.5 Super VL** | 开放模型许可 (Open Model) | 120B MoE（激活 12B），单 GPU 吞吐提升 5 倍，专攻长达数周的长周期软件工程与科研 Agent 任务 |
+| **Thinking Machines** | **Inkling 2 Mini (26.4B) / Small (594B)** | **Apache 2.0** (完全自由) | Mini 首创 Looped Transformer；Small 为 594B-A17B 稀疏多模态 MoE，支持 1M 上下文 |
+| **AI2 (Allen AI)** | **DR Tulu 2 (4B) / OLMo 3** | **Apache 2.0** (全链路开源) | 2026-12 发布 Deep Research 智能体与 DR-Anything 仿真训练环境，摆脱商业搜索 API 依赖 |
+| **NVIDIA** | **Nemotron 3.5 Super VL / CodonFM 5B** | 开放模型许可 (Open Model) | 120B-A12B 多模态长程 Agent（单卡 5× 吞吐）及密码子分辨率 RNA 生命科学基座 CodonFM 5B |
 | **GLM (智谱 AI)** | **GLM-5.3-Flash / GLM-5.3** | Flash 为 **MIT**；大尺寸为自定义商业许可 | 清华工程传承，Flash 版成为端侧与学术首选，大尺寸版兼顾企业级商业化定制 |
-| **MiniMax (稀宇科技)** | **M3 / M3.1-Flash** | 开放权重商业许可 | 总参数约 428B、单步激活 23B 的多模态 MoE，专长于 Agent 自主规划与网络安全分析 |
-| **Mistral AI** | **Mistral Large 3 / Small 4** | Apache 2.0 / 商业双轨 | 欧洲人工智能代表，主打欧洲数据主权（Data Residency）与企业合规治理 |
+| **MiniMax (稀宇科技)** | **M3 / M3.1-Flash / H3-Image** | 开放权重商业许可 | 428B-A23B 多模态 MoE 与 10 秒 4K 图像生成开源模型 H3-Image |
+| **Mistral AI** | **Mistral Large 4 / Small 4** | Apache 2.0 / 商业双轨 | 欧洲人工智能代表，1T MoE (52B 激活) 开放权重，主打欧洲数据主权 |
 | **OpenAI gpt-oss** | **gpt-oss-20b / 120b** | 开放权重许可 (2025.08 启动) | OpenAI 迫于开源生态压力，通过 Ollama 等渠道开放的部分蒸馏权重 |
-| **Kimi (月之暗面)** | **Kimi K3 (开源探索版)** | 社区许可 | 2.8T MoE 超大基座的探索性权重释放，主打长期记忆与复杂多模态推理 |
+| **Kimi (月之暗面)** | **Kimi K3 / K3.1 Pro** | 社区开放权重 | 2.8T MoE（1M 上下文）在 Hugging Face 全量开源，联合 vLLM 实现 Day-Zero 部署 |
 
-> **关键认知：区分“开源权重”与“完整开源”**
-> 2026 年社区对 License 的辨析愈发严谨：以 DeepSeek（MIT）、Qwen3.8-27B（Apache 2.0）、Gemma 4 31B（Apache 2.0）、Muse Glimmer（Apache 2.0）与 Inkling 2 Mini（Apache 2.0）为代表的宽松许可允许无条件商业化与自由闭源再分发；而 Llama 4、GLM-5.3 则包含月活用户阈值或场景限制条款；Meta Avocado 的主干闭源转向更促使全球开发者将供应链安全建立在更纯粹的宽松开源基座上。
+> **关键认知：2026 年末开源生态的历史性里程碑（Hugging Face Fall 2026 报告）**
+> 截至 2026 年 11 月 30 日，Hugging Face Hub 已突破 **300 万个公开模型、100 万个数据集与 150 万个 Spaces**；顶级开源权重模型（如 DeepSeek、Qwen、Kimi、Amazon Ergo、LongCat-2.5）与闭源旗舰的代差已缩短至 **2–5 个月**，而推理成本仅为后者的约十分之一。社区对 License 的辨析也愈发严谨，Apache 2.0 与 MIT 成为企业供应链安全的首选标准。
 
 ---
 
