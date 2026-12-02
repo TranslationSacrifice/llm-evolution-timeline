@@ -104,6 +104,24 @@ def main() -> int:
                 if not p.get(req):
                     errors.append(f"company-profiles {pid}: 缺少字段 {req}")
 
+    snapshots_path = os.path.join(ROOT, "data", "snapshots.json")
+    if os.path.exists(snapshots_path):
+        snaps = json.load(open(snapshots_path, encoding="utf-8"))
+        seen_sids = set()
+        valid_statuses = {"pending", "confirmed", "reversed", "partial"}
+        for s in snaps:
+            sid = s.get("id", "<no-id>")
+            if sid in seen_sids:
+                errors.append(f"snapshots: id 重复 {sid}")
+            seen_sids.add(sid)
+            if not DATE_RE.match(s.get("capturedAt", "")):
+                errors.append(f"snapshots {sid}: capturedAt 格式应为 YYYY-MM")
+            if s.get("status") not in valid_statuses:
+                errors.append(f"snapshots {sid}: status 必须属于 {sorted(valid_statuses)}")
+            for req in ("id", "capturedAt", "topic", "originalView", "statusLabel", "retrospective"):
+                if not s.get(req):
+                    errors.append(f"snapshots {sid}: 缺少字段 {req}")
+
     print(f"共 {len(rows)} 条记录：error {len(errors)}，warning {len(warnings)}")
     for item in errors:
         print("  [ERROR]", item)

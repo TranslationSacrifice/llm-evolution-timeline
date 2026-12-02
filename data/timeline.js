@@ -1,4 +1,4 @@
-// 由 tools/build_timeline_js.py 从 timeline.json 自动生成，请勿手工编辑。
+// 由 tools/build_timeline_js.py 自动生成，请勿手工编辑。
 window.TIMELINE_DATA = [
   {
     "id": "transformer-2017",

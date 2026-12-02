@@ -60,10 +60,18 @@
       position: relative;
     }
 
-    .theme-toggle {
+    .header-actions {
       position: absolute;
       top: 1.5rem;
       right: 1.5rem;
+      display: flex;
+      gap: 0.6rem;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .theme-toggle {
       background: var(--card-bg);
       border: 1px solid var(--card-border);
       color: var(--text-main);
@@ -72,6 +80,18 @@
       cursor: pointer;
       font-size: 0.9rem;
       backdrop-filter: blur(8px);
+    }
+
+    .theme-toggle:hover {
+      border-color: var(--primary);
+    }
+
+    @media (max-width: 640px) {
+      .header-actions {
+        position: static;
+        justify-content: center;
+        margin-bottom: 1rem;
+      }
     }
 
     h1 {
@@ -634,4 +654,79 @@
 
 .back-to-top:hover {
   opacity: 0.92;
+}
+
+/* ---- Time Capsule Modal ---- */
+.capsule-modal-content {
+  max-width: 780px;
+  max-height: 86vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.capsule-tabs {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.capsule-list {
+  overflow-y: auto;
+  padding-right: 0.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  flex: 1 1 auto;
+}
+
+.capsule-card {
+  background: rgba(99, 102, 241, 0.06);
+  border: 1px solid var(--card-border);
+  border-radius: 14px;
+  padding: 1rem 1.15rem;
+}
+
+.capsule-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.5rem;
+}
+
+.capsule-topic {
+  font-weight: 700;
+  font-size: 1.02rem;
+  color: var(--text-main);
+}
+
+.capsule-meta {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.capsule-quote {
+  font-size: 0.9rem;
+  color: var(--text-main);
+  line-height: 1.55;
+  padding-left: 0.75rem;
+  border-left: 3px solid var(--primary);
+  margin: 0.45rem 0;
+}
+
+.capsule-retro {
+  font-size: 0.87rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+  background: rgba(0, 0, 0, 0.14);
+  padding: 0.55rem 0.8rem;
+  border-radius: 8px;
+  margin-top: 0.5rem;
+}
+
+[data-theme="light"] .capsule-retro {
+  background: rgba(15, 23, 42, 0.04);
 }

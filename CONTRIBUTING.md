@@ -33,6 +33,14 @@ python tools/validate.py               # 结构、枚举、排序、docLink 校�
 3. 修改后跑 `python tools/build_timeline_js.py && python tools/validate.py`；
 4. 发起 Pull Request，并在描述里写明修改依据或参考引用。
 
+## 长期维护与“时光胶囊”原则（重要）
+
+为了使本项目跨越多年持续演进，并留存每个时代真实的认知与判断，请遵循以下维护规范：
+
+1. **只追加、不覆写历史观点**：在 [`docs/11-time-capsule-and-verdicts.md`](docs/11-time-capsule-and-verdicts.md) 与 [`data/snapshots.json`](data/snapshots.json) 中，严禁修改或删除已封存的历史预言（`originalView` 与 `capturedAt`）。
+2. **用“后日复盘”迭代认知**：当某项行业判断在未来被验证、反转或修正时，只更新对应快照的 `status`、`reviewedAt` 与 `retrospective` 字段，让“当年怎么看”与“后来怎么了”同框留存。
+3. **季度封存切片**：建议每季度或重大范式拐点后，在 `snapshots.json` 与第十一章追加一组新的“当下观点封存”，写给未来一两年的自己与读者回看。
+
 ## 关于"待核实"条目
 
 仓库对查无实据的说法采取**删除或标注**策略（见 [`docs/references.md`](docs/references.md) 第四节）。

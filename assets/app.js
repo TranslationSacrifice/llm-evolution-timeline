@@ -24,6 +24,8 @@
   var THEME_KEY = 'llm-atlas-theme';
 
   var DATA = [];
+  var SNAPSHOTS = [];
+  var capsuleFilter = 'all';
   var state = { country: 'all', license: 'all', type: 'all', cat: 'all', search: '', sort: 'asc' };
 
   function $(id) { return document.getElementById(id); }
@@ -45,22 +47,34 @@
 
   /* ---------- 数据加载 ---------- */
 
-  function loadData() {
-    if (Array.isArray(window.TIMELINE_DATA)) {
-      return Promise.resolve(window.TIMELINE_DATA);
+  function loadScriptVar(relPath, varName) {
+    if (Array.isArray(window[varName])) {
+      return Promise.resolve(window[varName]);
     }
     var self = document.currentScript || document.querySelector('script[src$="app.js"]');
-    var url = self && self.src ? new URL('../data/timeline.js', self.src).href : 'data/timeline.js';
+    var url = self && self.src ? new URL(relPath, self.src).href : relPath.replace(/^\.\.\//, '');
     return new Promise(function (resolve, reject) {
       var script = document.createElement('script');
       script.src = url;
       script.onload = function () {
-        if (Array.isArray(window.TIMELINE_DATA)) resolve(window.TIMELINE_DATA);
-        else reject(new Error('已加载 ' + url + '，但没有得到 window.TIMELINE_DATA'));
+        if (Array.isArray(window[varName])) resolve(window[varName]);
+        else reject(new Error('已加载 ' + url + '，但没有得到 window.' + varName));
       };
       script.onerror = function () { reject(new Error('无法加载数据文件：' + url)); };
       document.head.appendChild(script);
     });
+  }
+
+  function loadData() {
+    return loadScriptVar('../data/timeline.js', 'TIMELINE_DATA');
+  }
+
+  function loadSnapshots() {
+    if (SNAPSHOTS.length) return Promise.resolve(SNAPSHOTS);
+    return loadScriptVar('../data/snapshots.js', 'TIMELINE_SNAPSHOTS').then(function (rows) {
+      SNAPSHOTS = rows;
+      return rows;
+    }).catch(function () { return []; });
   }
 
   /* ---------- 统计 ---------- */
@@ -495,9 +509,35 @@
       if (close) close.addEventListener('click', closeModal);
     }
 
+    var capsuleBtn = $('capsuleBtn');
+    if (capsuleBtn) capsuleBtn.addEventListener('click', openCapsule);
+
+    var capsuleModal = $('capsuleModal');
+    if (capsuleModal) {
+      capsuleModal.addEventListener('click', function (event) {
+        if (event.target === capsuleModal) closeCapsule();
+      });
+      var capsuleClose = $('capsuleClose');
+      if (capsuleClose) capsuleClose.addEventListener('click', closeCapsule);
+    }
+
+    var capsuleTabs = $('capsuleTabs');
+    if (capsuleTabs) {
+      capsuleTabs.addEventListener('click', function (event) {
+        var btn = event.target.closest ? event.target.closest('[data-capsule-filter]') : null;
+        if (!btn) return;
+        capsuleFilter = btn.getAttribute('data-capsule-filter');
+        Array.prototype.forEach.call(capsuleTabs.querySelectorAll('.pill'), function (p) {
+          p.classList.toggle('active', p === btn);
+        });
+        renderCapsule();
+      });
+    }
+
     document.addEventListener('keydown', function (event) {
       if (event.key === 'Escape') {
         closeModal();
+        closeCapsule();
       } else if (event.key === '/' && document.activeElement &&
           !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) {
         event.preventDefault();
@@ -505,6 +545,54 @@
         if (searchEl) searchEl.focus();
       }
     });
+  }
+
+  /* ---------- 时光胶囊 ---------- */
+
+  function statusBadgeClass(status) {
+    if (status === 'confirmed') return 'badge-open';
+    if (status === 'reversed') return 'badge-closed';
+    return 'badge-cat';
+  }
+
+  function renderCapsule() {
+    var list = $('capsuleList');
+    if (!list) return;
+    var rows = SNAPSHOTS.filter(function (s) {
+      if (capsuleFilter === 'pending') return s.status === 'pending';
+      if (capsuleFilter === 'reviewed') return s.status !== 'pending';
+      return true;
+    });
+    if (!rows.length) {
+      list.innerHTML = '<div class="empty-state">暂无时光胶囊记录。</div>';
+      return;
+    }
+    list.innerHTML = rows.map(function (s) {
+      var revPrefix = s.reviewedAt ? '<strong>[' + esc(s.reviewedAt) + ' 复盘]</strong> ' : '<strong>[待验证]</strong> ';
+      return '<div class="capsule-card">' +
+        '<div class="capsule-card-head">' +
+          '<span class="capsule-topic">' + esc(s.topic) + '</span>' +
+          '<div class="capsule-meta">' +
+            '<span class="badge badge-other">封存 ' + esc(s.capturedAt) + '</span>' +
+            '<span class="badge ' + statusBadgeClass(s.status) + '">' + esc(s.statusLabel) + '</span>' +
+          '</div>' +
+        '</div>' +
+        '<div class="capsule-quote"><strong>当时原话：</strong>' + esc(s.originalView) + '</div>' +
+        '<div class="capsule-retro">' + revPrefix + esc(s.retrospective) + '</div>' +
+      '</div>';
+    }).join('');
+  }
+
+  function openCapsule() {
+    var modal = $('capsuleModal');
+    if (!modal) return;
+    modal.classList.add('active');
+    loadSnapshots().then(renderCapsule);
+  }
+
+  function closeCapsule() {
+    var modal = $('capsuleModal');
+    if (modal) modal.classList.remove('active');
   }
 
   /* ---------- 启动 ---------- */

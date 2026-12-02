@@ -13,7 +13,10 @@
 <body>
 
   <header>
-    <button class="theme-toggle" id="themeBtn" type="button">☀️ 切换明亮</button>
+    <div class="header-actions">
+      <button class="theme-toggle" id="capsuleBtn" type="button" title="查看各历史时期封存的观点与后日复盘">🕰️ 时光胶囊</button>
+      <button class="theme-toggle" id="themeBtn" type="button">☀️ 切换明亮</button>
+    </div>
     <h1>LLM Evolution Atlas</h1>
     <div class="subtitle">
       从 Transformer 与 GPT-1 到 System 2 深度推理与具身世界 —— 全球大语言模型演进全景谱系与时间线
@@ -132,6 +135,28 @@
         <div class="tag-container" id="modalTags"></div>
         <a id="modalDocLink" class="btn-doc" href="#" target="_blank" rel="noopener">📖 在 GitHub 阅读对应章节</a>
         <a id="modalSource" class="modal-source" href="#" target="_blank" rel="noopener" style="display:none">🔗 参考来源</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="capsuleModal">
+    <div class="modal-content capsule-modal-content" role="dialog" aria-modal="true" aria-labelledby="capsuleTitle">
+      <button class="modal-close" id="capsuleClose" type="button" aria-label="关闭">&times;</button>
+      <div class="modal-header" style="margin-bottom:1rem;">
+        <span class="card-date">TIME CAPSULE · APPEND-ONLY ARCHIVE</span>
+        <h2 class="card-title" id="capsuleTitle" style="font-size:1.5rem; margin-top:0.25rem;">🕰️ 时光胶囊：历史预言与当下封存</h2>
+        <p style="font-size:0.88rem; color:var(--text-muted); margin-top:0.35rem;">
+          保留每个时代真实的观点与判断（只追加、不覆写），让未来的自己与读者随时回看“当年怎么想”与“后来怎么了”。
+        </p>
+      </div>
+      <div class="capsule-tabs" id="capsuleTabs">
+        <button class="pill active" type="button" data-capsule-filter="all">全部切片</button>
+        <button class="pill" type="button" data-capsule-filter="pending">⏳ 2026-12 当下封存（待验证）</button>
+        <button class="pill" type="button" data-capsule-filter="reviewed">🔍 2023–2024 旧日预言复盘</button>
+      </div>
+      <div class="capsule-list" id="capsuleList"></div>
+      <div style="margin-top:1rem;">
+        <a class="btn-doc" style="margin-top:0;" href="https://github.com/TranslationSacrifice/llm-evolution-timeline/blob/main/docs/11-time-capsule-and-verdicts.md" target="_blank" rel="noopener">📖 在 GitHub 阅读完整《第十一章：时光胶囊档案》</a>
       </div>
     </div>
   </div>

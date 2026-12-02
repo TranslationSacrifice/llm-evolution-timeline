@@ -12,10 +12,11 @@
 
 ## 📖 项目定位与导读
 
-本项目系统梳理了从 2017 年至今大语言模型（LLM）领域的全景发展脉络。全书分为**十章深度专题**、**一套收录 330 个关键模型（另含 75 条架构、基础设施、产品与协议条目，共 405 条记录）的结构化历史数据库**，以及一个**支持 GitHub Pages 与开箱即用的前端可视化时间线交互系统**。
+本项目系统梳理了从 2017 年至今大语言模型（LLM）领域的全景发展脉络。全书分为**十一章深度专题**、**一套收录 330 个关键模型（另含 75 条架构、基础设施、产品与协议条目，共 405 条记录）的结构化历史数据库**、**一套“只追加不覆写”的时代观点时光胶囊档案**，以及一个**支持 GitHub Pages 与开箱即用的前端可视化时间线交互系统**。
 
 ### 核心亮点
 - **四层立体结构**：清晰划分“模型家族 (model)”、“架构与算法 (architecture)”、“推理基础设施 (infrastructure)”与“产品协议 (product/protocol)”。
+- **🕰️ 时光胶囊与时代观点回溯（Append-Only）**：设立 [第十一章](docs/11-time-capsule-and-verdicts.md) 与 [`data/snapshots.json`](data/snapshots.json)，永久封存各历史时期的真实预言与主流共识（只追加、不篡改），并在未来不断补充“后日复盘”，让项目跨越多年仍可前后对照。
 - **时间主线清晰**：从序列建模危机、预训练范式奠基，到千亿尺度定律、对齐革命，再到 MoE、多模态、System 2 慢思考与 System 1 决策特化。
 - **中美欧企业全景**：系统梳理 39 家顶级机构演进历程，深度拆解 9 大核心企业演进树（OpenAI, Anthropic, Google, Meta, DeepSeek, 阿里通义千问, 字节跳动豆包, Mistral, xAI）。
 - **底层架构全覆盖**：全面收录 Transformer 之外的状态空间（Mamba / Mamba-2）、循环网络（RWKV-7, xLSTM）、线性注意力（Gated DeltaNet, KDA）、神经长期记忆（Titans）、扩散语言模型（LLaDA, Mercury）与原生低比特（BitNet b1.58）。
@@ -197,6 +198,7 @@ Grok-0 (2023.07) ──> Grok-1 (2023.11 / 2024.03 开源 314B 稀疏 MoE, Apach
 | [第八章：未来展望与未解挑战](docs/08-future-horizons-and-challenges.md) | SSM/Mamba, 具身智能, 世界模型, 能源墙 | 后 Transformer 骨干网络、通用工具协议、物理模拟与合成数据陷阱 |
 | [第九章：前沿裂变与范式重构 (2025-2026)](docs/09-frontier-2025-2026-and-system1-decision.md) | GPT-5/6, Claude 5/Mythos, Gemini 4 (Argon/Carbon/Hydrogen/Neon), Gemma 4 31B, Muse Spark/Glimmer, Qwen3.8-27B, Nemotron 3.5 Super VL, Inkling 2 Mini, Jev, Decision 3.0, 具身/世界模型 | 旗舰内生统一、Gemini 4化学元素矩阵、Meta闭源转向与端侧开源、Jev“智能 if 语句”决策模型破局、具身控制与世界仿真分流 |
 | [第十章：智能体、MCP 与工具生态演进史](docs/10-agent-mcp-and-tools-ecosystem.md) | Codex, Copilot, Cline, Nous Hermes 3, CodeGeeX, 通义灵码, 文心快码, Devin, Cursor, Trae, Claude Code, OpenCode, Pi, oh-my-pi, Factory Droid, OpenClaw, DeepSeek Harness, Google Antigravity, MCP, A2A | 从单步代码补全到完全自主软件工程、AI-Native IDE、终端极简 CLI / TUI 智能体、解耦式 Agent Harness 运行时与分布式多智能体协同平台 |
+| [第十一章：时光胶囊与时代观点档案](docs/11-time-capsule-and-verdicts.md) | 2023–2024 历史预言复盘、2026-12 六大待验证预言 | **只追加不覆写**的时代现场切片：封存当下主流判断与争议（Looped Transformer、System 1、Harness 寿命、Sim-RL），供未来逐年验证对照 |
 
 ---
 
@@ -273,6 +275,7 @@ Grok-0 (2023.07) ──> Grok-1 (2023.11 / 2024.03 开源 314B 稀疏 MoE, Apach
 - **结构化历史数据**（字段定义见 `data/schema.md`，校验脚本 `tools/validate.py`）：
   - `data/timeline.json`：收录 330 个关键模型（另含 75 条架构、底层基础设施、产品与协议/事件条目，共 405 条记录）的完整元数据（模型名、机构、发布年月、国别、开源/闭源、参数规模、上下文窗口、关键技术点与历史意义）。
   - `data/timeline.js`：适配浏览器本地离线运行的轻量数据载体。
+  - `data/snapshots.json` & `data/snapshots.js`：时代观点封存与后日复盘档案（支撑网页“🕰️ 时光胶囊”视图）。
   - `data/company-profiles.json`：39 家全球顶尖大模型研发机构与企业的战略定位、算力集群与产品矩阵。
 - **可视化时间线交互界面**：
   - `index.html`（根目录直出，直接支持 GitHub Pages）与 `visualizer/index.html`。

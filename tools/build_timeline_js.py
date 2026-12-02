@@ -11,28 +11,38 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JSON_PATH = os.path.join(ROOT, "data", "timeline.json")
 JS_PATH = os.path.join(ROOT, "data", "timeline.js")
-HEADER = "// 由 tools/build_timeline_js.py 从 timeline.json 自动生成，请勿手工编辑。\n"
+SNAP_JSON_PATH = os.path.join(ROOT, "data", "snapshots.json")
+SNAP_JS_PATH = os.path.join(ROOT, "data", "snapshots.js")
+HEADER = "// 由 tools/build_timeline_js.py 自动生成，请勿手工编辑。\n"
 
 
-def render() -> str:
-    rows = json.load(open(JSON_PATH, encoding="utf-8"))
+def render(json_path: str, var_name: str) -> str:
+    rows = json.load(open(json_path, encoding="utf-8"))
     body = json.dumps(rows, ensure_ascii=False, indent=2)
-    return HEADER + "window.TIMELINE_DATA = " + body + ";\n"
+    return HEADER + f"window.{var_name} = " + body + ";\n"
 
 
 def main() -> int:
-    content = render()
+    targets = [(JSON_PATH, JS_PATH, "TIMELINE_DATA")]
+    if os.path.exists(SNAP_JSON_PATH):
+        targets.append((SNAP_JSON_PATH, SNAP_JS_PATH, "TIMELINE_SNAPSHOTS"))
+
     check = "--check" in sys.argv
     if check:
-        current = open(JS_PATH, encoding="utf-8").read() if os.path.exists(JS_PATH) else ""
-        if current != content:
-            print("data/timeline.js 与 timeline.json 不同步，请运行 python tools/build_timeline_js.py")
-            return 1
-        print("timeline.js 已是最新")
+        for jp, jsp, var_name in targets:
+            content = render(jp, var_name)
+            current = open(jsp, encoding="utf-8").read() if os.path.exists(jsp) else ""
+            if current != content:
+                print(f"{os.path.relpath(jsp, ROOT)} 与 {os.path.relpath(jp, ROOT)} 不同步，请运行 python tools/build_timeline_js.py")
+                return 1
+        print("timeline.js 与 snapshots.js 均已是最新")
         return 0
-    with open(JS_PATH, "w", encoding="utf-8", newline="\n") as f:
-        f.write(content)
-    print("wrote", os.path.relpath(JS_PATH, ROOT))
+
+    for jp, jsp, var_name in targets:
+        content = render(jp, var_name)
+        with open(jsp, "w", encoding="utf-8", newline="\n") as f:
+            f.write(content)
+        print("wrote", os.path.relpath(jsp, ROOT))
     return 0
 
 
