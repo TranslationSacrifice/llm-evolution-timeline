@@ -393,11 +393,29 @@
 
   /* ---------- 机构图谱视图 ---------- */
 
+  var COMPANY_SEARCH_KEY = {
+    'alibaba': 'Alibaba',
+    'google-deepmind': 'Google',
+    'meta': 'Meta',
+    'bytedance': '字节跳动',
+    'zhipu-ai': '智谱',
+    'moonshot-ai': '月之暗面',
+    'internlm-shanghai': '上海人工智能',
+    '360-ai': '360',
+    'allen-ai': 'Allen',
+    'kunlun-tech': '昆仑'
+  };
+
+  function queryKeyForCompany(profile) {
+    return COMPANY_SEARCH_KEY[profile.id] || profile.name.split('/')[0].trim();
+  }
+
   function countForCompany(profile) {
-    var aliases = [profile.name, profile.chineseName.split(' ')[0]].filter(Boolean);
+    var key = queryKeyForCompany(profile).toLowerCase();
+    var cnFirst = profile.chineseName.split('(')[0].split(' ')[0].trim().toLowerCase();
     return DATA.filter(function (r) {
       var c = (r.company || '').toLowerCase();
-      return aliases.some(function (a) { return c.indexOf(a.toLowerCase()) !== -1; });
+      return c.indexOf(key) !== -1 || (cnFirst && c.indexOf(cnFirst) !== -1);
     }).length;
   }
 
@@ -415,11 +433,18 @@
           if (cg !== state.country) return false;
         }
         if (state.search) {
-          var hay = [p.name, p.chineseName, p.coreStrengths, p.openSourceStrategy]
+          var arc = p.evolutionArc || {};
+          var hay = [p.name, p.chineseName, p.coreStrengths, p.openSourceStrategy,
+            arc.essence, arc.origin, arc.pivot, arc.now]
             .concat(p.flagshipModels || []).join(' ').toLowerCase();
           if (hay.indexOf(state.search) === -1) return false;
         }
         return true;
+      });
+
+      // 把具备深度路线演进提炼（evolutionArc）的核心机构排在前面
+      filtered.sort(function (a, b) {
+        return (b.evolutionArc ? 1 : 0) - (a.evolutionArc ? 1 : 0);
       });
 
       setText('matchCount', filtered.length + ' / ' + profiles.length + ' 家机构');
@@ -430,11 +455,24 @@
 
       wrap.innerHTML = '<div class="companies-grid">' + filtered.map(function (p) {
         var cg = (p.country === 'US' || p.country === 'CN' || p.country === 'EU') ? p.country : 'other';
-        var queryKey = p.name.split('/')[0].trim();
+        var queryKey = queryKeyForCompany(p);
         var count = countForCompany(p);
-        var chips = (p.flagshipModels || []).slice(0, 6).map(function (m) {
+        var chips = (p.flagshipModels || []).slice(0, 5).map(function (m) {
           return '<span class="tech-tag">' + esc(m) + '</span>';
         }).join('');
+
+        var arcHtml = '';
+        if (p.evolutionArc) {
+          var a = p.evolutionArc;
+          arcHtml = '<div class="company-arc-box">' +
+            '<div class="arc-essence">💡 <strong>本质破局：</strong>' + esc(a.essence) + '</div>' +
+            '<div class="arc-steps">' +
+              '<div class="arc-step"><span class="arc-label">起点</span><span>' + esc(a.origin) + '</span></div>' +
+              '<div class="arc-step"><span class="arc-label">演变</span><span>' + esc(a.pivot) + '</span></div>' +
+              '<div class="arc-step"><span class="arc-label">今朝</span><span>' + esc(a.now) + '</span></div>' +
+            '</div>' +
+          '</div>';
+        }
 
         return '<div class="company-card">' +
           '<div class="company-card-head">' +
@@ -445,7 +483,7 @@
             (count ? '<span class="year-count-badge">' + count + ' 条记录</span>' : '') +
           '</div>' +
           '<div class="company-strategy">' + esc(p.openSourceStrategy || '') + '</div>' +
-          '<div class="company-desc">' + esc(p.coreStrengths || '') + '</div>' +
+          (arcHtml || '<div class="company-desc">' + esc(p.coreStrengths || '') + '</div>') +
           '<div class="tag-container">' + chips + '</div>' +
           '<button type="button" class="company-action-btn" data-filter-company="' + esc(queryKey) + '">' +
             '查看该机构时间线 →' +

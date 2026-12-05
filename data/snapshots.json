@@ -108,5 +108,25 @@
     "statusLabel": "⏳ 写给未来 (2026-12)",
     "reviewedAt": null,
     "retrospective": "待未来验证：随着千兆瓦级算力集群（如 Stargate、Trainium3SR）与下一代 万亿美元级训练投入拉开序幕，开源阵营能否继续守住 2–5 个月的代差红线？"
+  },
+  {
+    "id": "snap-2026-12-cn-wedges-flywheel",
+    "capturedAt": "2026-12",
+    "topic": "中国四强“错位破局”路线能否跑通终局？",
+    "originalView": "截至 2026 年底，中国四大路线呈现出极清晰的‘起点错位’：字节豆包另辟蹊径以拟真语音与‘厘时代’吞吐吃下下沉国民 App 再反哺基座（Seed 2.1/小豆）；DeepSeek 死磕 MLA/FP8 与纯 RL CoT 推理并坚持 MIT 平权；Kimi 用 200 万字长文本单刀刺穿后再转入 KDA 线注意力与 2.8T MoE 开源；阿里 Qwen 则靠全尺寸 Apache 2.0 生态铺满全球水电煤。",
+    "status": "pending",
+    "statusLabel": "⏳ 写给未来 (2026-12)",
+    "reviewedAt": null,
+    "retrospective": "待 2027–2029 年回看：是字节这种‘超级入口流量飞轮反哺基座’笑到最后，还是 DeepSeek/Qwen 这种‘底层算法/全栈开源标准制定者’建立更深的护城河，抑或各自在不同商业层形成稳定分工？"
+  },
+  {
+    "id": "snap-2026-12-cloud-open-chip-leverage",
+    "capturedAt": "2026-12",
+    "topic": "巨头新打法：用免费开源前沿模型拉动自研算力芯片消耗",
+    "originalView": "2026 年 12 月 AWS re:Invent 出现耐人寻味的一幕：亚马逊放出 1.1T 前沿开源模型 Amazon Ergo，并与自研 Trainium3SR 深度耦合跑出 400–2200 tok/s；Google 也一边闭源 Gemini 4、一边用 Apache 2.0 开源 Gemma 4 31B 铺开发者生态。当下本质：云巨头已看透‘单靠卖封闭模型权重难持久，用顶级开源权重引爆自研芯片推理吞吐才是终极杠杆’。",
+    "status": "pending",
+    "statusLabel": "⏳ 写给未来 (2026-12)",
+    "reviewedAt": null,
+    "retrospective": "待未来验证：2027–2028 年，这一‘开源前沿模型 × 自研 ASIC 芯片’飞轮是否会倒逼其他云巨头与 Meta 再次调整开源策略？"
   }
 ]
