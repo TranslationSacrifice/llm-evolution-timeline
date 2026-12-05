@@ -8959,6 +8959,31 @@
     "era": "超级模型与具身 2026"
   },
   {
+    "id": "phai-a1-2026",
+    "date": "2026-11",
+    "name": "Phai-A1 (35B-1M)",
+    "company": "Phancy Group / PhaiModelLab",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (Apache 2.0)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "代码专精",
+    "parameters": "35B MoE（基于 Qwen3.6-35B-A3B）",
+    "contextWindow": "1M",
+    "highlight": "港股公司 Phancy 于 2026 年 11 月 18 日发布并开源的编码与智能体模型，基于 Qwen3.6-35B-A3B 全流程在华为昇腾 NPU 上完成 SFT 与 4000 沙盒 GRPO 强化学习，支持 1M 上下文与单卡消费级 GPU 本地部署。",
+    "keyTech": [
+      "Qwen3.6 Base",
+      "Huawei Ascend NPU",
+      "4K Sandbox GRPO",
+      "1M Context",
+      "Apache 2.0"
+    ],
+    "source": "https://huggingface.co/PhaiModelLab/Phai-A1-35B-1M",
+    "docLink": "docs/07-us-cn-and-open-closed-matrix.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
     "id": "amazon-ergo-2026",
     "date": "2026-12",
     "name": "Amazon Ergo",
@@ -9052,6 +9077,103 @@
       "Vulnerability Patching"
     ],
     "source": "https://openai.com/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "minimax-m4-2026",
+    "date": "2026-12",
+    "name": "MiniMax M4",
+    "company": "MiniMax",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Proprietary / Open Weights Planned",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "2.74T MoE（激活 66B）",
+    "contextWindow": "1M",
+    "highlight": "MiniMax 于 2026 年 12 月 3 日发布的旗舰原生多模态 MoE 模型（2.74T 总参数 / 66B 激活），支持文本、图像、视频输入与深度思考/工具调用输出，具备 1M 上下文，后续计划开放权重。",
+    "keyTech": [
+      "2.74T MoE",
+      "66B Active",
+      "1M Context",
+      "Native Multimodal"
+    ],
+    "source": "https://www.minimax.io/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "molmo3-2026",
+    "date": "2026-12",
+    "name": "Molmo 3 (4B / 8B)",
+    "company": "Allen Institute for AI (AI2)",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Open Weights (Apache 2.0)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "4B / 8B",
+    "contextWindow": "128K",
+    "highlight": "AI2 于 2026 年 12 月 3 日以 Apache 2.0 开源的 3D 空间感知多模态视觉语言模型，直接输出度量深度、法线估计、自然语言指代 3D 边界框、分割掩码与跨视角目标追踪。",
+    "keyTech": [
+      "3D Grounding",
+      "Metric Depth",
+      "Cross-View Tracking",
+      "Apache 2.0"
+    ],
+    "source": "https://huggingface.co/allenai",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "sov-omni-1-mini-2026",
+    "date": "2026-12",
+    "name": "Salesforce SOV-Omni-1-Mini",
+    "company": "Salesforce (Missionforce Sovereign AI)",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Open Weights (Apache 2.0)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "语音 / 音频",
+    "parameters": "31.4B（Whisper-v3-turbo + Gemma 4 31B）",
+    "contextWindow": "128K",
+    "highlight": "Salesforce 于 2026 年 12 月 3 日以 Apache 2.0 开源的语音原生理解与行动（Speech-to-Action）模型，直接输入连续音频特征驱动工具调用与 CRM 工作流，登顶 τ-Voice 2.0 开源榜首。",
+    "keyTech": [
+      "Audio-Native",
+      "Speech-to-Action",
+      "Gemma 4 31B",
+      "Apache 2.0"
+    ],
+    "source": "https://huggingface.co/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "qwen4-35b-a3b-2026",
+    "date": "2026-12",
+    "name": "Qwen4-35B-A3B",
+    "company": "阿里巴巴 (Alibaba)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (Apache 2.0)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "35B 核心 MoE（激活仅 3B + 20B N-gram 嵌入）",
+    "contextWindow": "1M",
+    "highlight": "阿里巴巴于 2026 年 12 月 4 日发布的 Qwen4 世代首个开源权重模型（Apache 2.0），仅激活 3B 参数即实现原生文本/图像/视频三模态与 1M 上下文，支持四档思考强度调节与消费级单卡部署。",
+    "keyTech": [
+      "35B-A3B MoE",
+      "20B N-gram Embedding",
+      "1M Context",
+      "Apache 2.0",
+      "MTP Head"
+    ],
+    "source": "https://huggingface.co/Qwen",
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
     "era": "超级模型与具身 2026"
   }

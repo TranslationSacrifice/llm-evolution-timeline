@@ -94,8 +94,14 @@ graph TD
 
 - **xAI Grok 4.5 / 4.6（2026.07 - 08）**：
   - 基于孟菲斯持续扩容的超算中心，提供 `low / medium / high / xhigh` 四档显式推理计算开关，在终端 Agentic 自动化操作（CLI / OS 自动化执行）上具备极强统治力。
-- **阿里巴巴 Qwen4-Max（2026.11.16）**：
-  - 通义千问第四代闭源旗舰，采用 2.4T 稀疏 MoE 骨干 + 328B N-gram 嵌入架构，单步激活仅 71B（较 Qwen3.8-Max 减少约 25%），支持 1M 全模态上下文与默认思考模式，企业长任务成本大幅下降 60%。
+- **阿里巴巴 Qwen4-Max（2026.11.16）与 Qwen4-35B-A3B（2026.12.04）**：
+  - **Qwen4-Max** 采用 2.4T 稀疏 MoE 骨干 + 328B N-gram 嵌入架构，单步激活仅 71B（较 Qwen3.8-Max 减少约 25%），支持 1M 全模态上下文，长任务成本降 60%；**Qwen4-35B-A3B** 作为 Qwen4 世代首个 Apache 2.0 开源权重模型，激活仅 **3B** 参数即提供原生文本/图像/视频三模态与 1M 上下文，单张消费级 GPU 即可运行。
+- **MiniMax M4（2026.12.03）**：
+  - 2.74T 总参数 / 66B 激活的原生多模态 MoE（1M 上下文），支持深度思考与工具调用输出，计划分阶段开放权重。
+- **Phancy Phai-A1-35B-1M（2026.11.18）**：
+  - 基于 Qwen3.6-35B-A3B，全流程在**华为昇腾 NPU** 上通过 4000 沙盒环境完成 GRPO 强化学习与 1M 上下文扩展（Apache 2.0 开源），成为纯国产算力后训练推理代码智能体代表。
+- **Allen AI Molmo 3（2026.12.03）与 Salesforce SOV-Omni-1-Mini（2026.12.03）**：
+  - 均以 Apache 2.0 开源：**Molmo 3 (4B/8B)** 将度量深度、表面法线与跨视角 3D 空间追踪引入开源 VLM；**SOV-Omni-1-Mini (31.4B)** 将 Whisper 与 Gemma 4 31B 融为语音原生 Speech-to-Action 模型，登顶 τ-Voice 2.0 开源榜首。
 - **智谱 GLM-5.4（2026.11.23）**：
   - 引入全新权重共享循环迭代架构（**Loop Transformer**），以约 750B 实体参数基座实现媲美 2T–3T 模型的通用编程与深度推理，与同期开源的 Inkling 2 Mini 共同引爆循环深度计算浪潮。
 - **月之暗面 Kimi K3 / K3.1 Pro（2026.07 - 11）**：
@@ -140,14 +146,16 @@ graph LR
 | **Amazon (AWS)** | **Amazon Ergo (1.1T-A55B)** | **Ergo 开放权重许可** | 2026-12 AWS re:Invent 重磅开源，专注软件工程与长程 Agent，1M 上下文 + MXFP4/8 |
 | **DeepSeek (深度求索)** | **V4.1-Flash / V4 Pro** | **MIT 许可证** (完全自由) | 继 R1 引爆推理浪潮后，在低显存推理与超高性价比 Agent 编码领域持续作为全球开源标杆 |
 | **美团 (Meituan)** | **LongCat-2.5 (1.6T-A48B)** | **MIT 许可证** (完全自由) | 2026-11 全量开源（含 W4A4），离散视觉 Token 统一多模态流，专注长程 Agent |
-| **Qwen (阿里通义)** | **Qwen3.8-27B / Qwen3.8-MoE** | **Apache 2.0** (27B) / 专属开源 | 27B 稠密版以 Apache 2.0 开源，衍生出 **Ternary Bonsai 2.5（1.76-bit 三值化压缩至 5.93GB）** |
+| **Qwen (阿里通义)** | **Qwen4-35B-A3B / Qwen3.8-27B** | **Apache 2.0** (完全自由) | 2026-12 Qwen4-35B-A3B 仅激活 **3B** 实现三模态与 1M 上下文；27B 衍生出 **Ternary Bonsai 2.5（5.93GB）** |
+| **Phancy / 港股开源** | **Phai-A1 (35B-1M)** | **Apache 2.0** (完全自由) | 基于 Qwen3.6 在华为昇腾 NPU 完成 4000 沙盒 GRPO 训练，专注代码与 1M 上下文 Agent |
 | **Gemma (Google)** | **Gemma 4 31B / E4B / 12B** | **Apache 2.0** (全面宽松开源) | 31B 稠密基座源自 Gemini 3 技术底座，内置思考模式与函数调用，支持 140+ 语言与单卡部署 |
 | **Meta 开源分支** | **Muse Glimmer (30B)** | **Apache 2.0** (端侧开源专精) | 在主干转向闭源后，由 Superintelligence Labs 开源的 30B 端侧 Agentic 模型，原生适配 MCP |
 | **Thinking Machines** | **Inkling 2 Mini (26.4B) / Small (594B)** | **Apache 2.0** (完全自由) | Mini 首创 Looped Transformer；Small 为 594B-A17B 稀疏多模态 MoE，支持 1M 上下文 |
-| **AI2 (Allen AI)** | **DR Tulu 2 (4B) / OLMo 3** | **Apache 2.0** (全链路开源) | 2026-12 发布 Deep Research 智能体与 DR-Anything 仿真训练环境，摆脱商业搜索 API 依赖 |
+| **AI2 (Allen AI)** | **Molmo 3 (4B/8B) / DR Tulu 2** | **Apache 2.0** (全链路开源) | 2026-12 连续开源深度研究智能体 DR Tulu 2 与 3D 空间感知多模态视觉模型 Molmo 3 |
+| **Salesforce** | **SOV-Omni-1-Mini (31.4B)** | **Apache 2.0** (企业语音开源) | Whisper + Gemma 4 31B 音频原生 Speech-to-Action 模型，登顶 τ-Voice 2.0 |
 | **NVIDIA** | **Nemotron 3.5 Super VL / CodonFM 5B** | 开放模型许可 (Open Model) | 120B-A12B 多模态长程 Agent（单卡 5× 吞吐）及密码子分辨率 RNA 生命科学基座 CodonFM 5B |
 | **GLM (智谱 AI)** | **GLM-5.3-Flash / GLM-5.3** | Flash 为 **MIT**；大尺寸为自定义商业许可 | 清华工程传承，Flash 版成为端侧与学术首选，大尺寸版兼顾企业级商业化定制 |
-| **MiniMax (稀宇科技)** | **M3 / M3.1-Flash / H3-Image** | 开放权重商业许可 | 428B-A23B 多模态 MoE 与 10 秒 4K 图像生成开源模型 H3-Image |
+| **MiniMax (稀宇科技)** | **M4 (2.74T) / M3 / H3-Image** | 开放权重商业许可 | 2026-12 M4（2.74T-A66B）升级百万原生多模态，配套 10 秒 4K 图像模型 H3-Image |
 | **Mistral AI** | **Mistral Large 4 / Small 4** | Apache 2.0 / 商业双轨 | 欧洲人工智能代表，1T MoE (52B 激活) 开放权重，主打欧洲数据主权 |
 | **OpenAI gpt-oss** | **gpt-oss-20b / 120b** | 开放权重许可 (2025.08 启动) | OpenAI 迫于开源生态压力，通过 Ollama 等渠道开放的部分蒸馏权重 |
 | **Kimi (月之暗面)** | **Kimi K3 / K3.1 Pro** | 社区开放权重 | 2.8T MoE（1M 上下文）在 Hugging Face 全量开源，联合 vLLM 实现 Day-Zero 部署 |

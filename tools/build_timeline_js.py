@@ -13,6 +13,8 @@ JSON_PATH = os.path.join(ROOT, "data", "timeline.json")
 JS_PATH = os.path.join(ROOT, "data", "timeline.js")
 SNAP_JSON_PATH = os.path.join(ROOT, "data", "snapshots.json")
 SNAP_JS_PATH = os.path.join(ROOT, "data", "snapshots.js")
+PROF_JSON_PATH = os.path.join(ROOT, "data", "company-profiles.json")
+PROF_JS_PATH = os.path.join(ROOT, "data", "company-profiles.js")
 HEADER = "// 由 tools/build_timeline_js.py 自动生成，请勿手工编辑。\n"
 
 
@@ -26,6 +28,8 @@ def main() -> int:
     targets = [(JSON_PATH, JS_PATH, "TIMELINE_DATA")]
     if os.path.exists(SNAP_JSON_PATH):
         targets.append((SNAP_JSON_PATH, SNAP_JS_PATH, "TIMELINE_SNAPSHOTS"))
+    if os.path.exists(PROF_JSON_PATH):
+        targets.append((PROF_JSON_PATH, PROF_JS_PATH, "TIMELINE_COMPANIES"))
 
     check = "--check" in sys.argv
     if check:

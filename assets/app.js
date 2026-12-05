@@ -1,10 +1,9 @@
-/* LLM Evolution Atlas — 交互逻辑
+/* LLM Evolution Atlas — 交互逻辑（多视图 + 年份智能折叠 + 时光胶囊）
  *
  * 数据契约见 data/schema.md。每条记录至少包含：
  *   licenseType : open | closed | other
- *   entryType   : model | product | protocol | event | infrastructure
+ *   entryType   : model | architecture | infrastructure | product | protocol | event
  *   countryGroup: CN | US | EU | other
- * 页面只按枚举筛选，不再猜测 license 字符串；缺失字段时自动回退到旧行为。
  */
 (function () {
   'use strict';
@@ -19,14 +18,41 @@
     event: '事件'
   };
   var FLAGS = { CN: '🇨🇳', US: '🇺🇸', EU: '🇪🇺' };
-  var URL_KEYS = { country: 'c', license: 'l', type: 't', cat: 'cat', search: 'q', sort: 's' };
+  var ERA_LABELS = {
+    '2026': '超级模型、端侧压缩与具身爆发',
+    '2025': '深度推理、MCP 与自主智能体元年',
+    '2024': 'MoE 能效革命、长上下文与原生多模态',
+    '2023': 'GPT-4、开源星火与中美百模大战',
+    '2022': '尺度修正与 ChatGPT 对齐引爆',
+    '2021': '千亿竞赛与多模态萌芽',
+    '2020': 'Scaling Laws 与 GPT-3 涌现',
+    '2019': 'Zero-Shot 探索与 T5 大一统',
+    '2018': 'GPT-1 与 BERT 双范式奠基',
+    '2017': 'Transformer 架构起源'
+  };
+  var URL_KEYS = { country: 'c', license: 'l', type: 't', cat: 'cat', search: 'q', sort: 's', view: 'v' };
   var FILTER_GROUPS = ['country', 'license', 'type', 'cat'];
   var THEME_KEY = 'llm-atlas-theme';
+  var INITIAL_PER_YEAR = 18;
 
   var DATA = [];
   var SNAPSHOTS = [];
+  var COMPANIES = [];
   var capsuleFilter = 'all';
-  var state = { country: 'all', license: 'all', type: 'all', cat: 'all', search: '', sort: 'asc' };
+  var drawerOpen = false;
+  var expandedYears = {};
+  var showAllInYear = {};
+  var allYearsExpanded = false;
+
+  var state = {
+    country: 'all',
+    license: 'all',
+    type: 'all',
+    cat: 'all',
+    search: '',
+    sort: 'desc',
+    view: 'grid'
+  };
 
   function $(id) { return document.getElementById(id); }
 
@@ -44,6 +70,11 @@
   function hasDigit(value) { return /\d/.test(String(value == null ? '' : value)); }
   function typeOf(record) { return record.entryType || 'model'; }
   function groupOf(record) { return record.countryGroup || 'other'; }
+
+  function hasActiveFilters() {
+    return state.country !== 'all' || state.license !== 'all' ||
+      state.type !== 'all' || state.cat !== 'all' || !!state.search;
+  }
 
   /* ---------- 数据加载 ---------- */
 
@@ -77,7 +108,15 @@
     }).catch(function () { return []; });
   }
 
-  /* ---------- 统计 ---------- */
+  function loadCompanies() {
+    if (COMPANIES.length) return Promise.resolve(COMPANIES);
+    return loadScriptVar('../data/company-profiles.js', 'TIMELINE_COMPANIES').then(function (rows) {
+      COMPANIES = rows;
+      return rows;
+    }).catch(function () { return []; });
+  }
+
+  /* ---------- 统计与工具栏状态 ---------- */
 
   function modelsOnly(rows) {
     return rows.filter(function (row) { return typeOf(row) === 'model'; });
@@ -97,12 +136,50 @@
     setText('openRatio', ratio);
 
     var others = DATA.length - models.length;
-    setText('dataNote', '时间线共 ' + DATA.length + ' 条：' + models.length + ' 个模型' +
-      (others ? '，另含 ' + others + ' 条架构 / 基础设施 / 产品 / 协议 / 事件' : '') +
-      '；开源比例仅按有明确授权属性的模型计算。');
+    setText('dataNote', '总计 ' + DATA.length + ' 条：' + models.length + ' 个模型' +
+      (others ? ' + ' + others + ' 条架构 / 基建 / 产品 / 协议' : '') +
+      ' · 默认按年份智能折叠最新优先，可自由切换网格 / 时间轴 / 机构视图');
   }
 
-  /* ---------- 筛选 ---------- */
+  function renderActiveFilterChips() {
+    var bar = $('activeFiltersBar');
+    var toggleBtn = $('filterToggleBtn');
+    var activeCount = 0;
+    var chips = [];
+
+    FILTER_GROUPS.forEach(function (group) {
+      if (state[group] !== 'all') {
+        activeCount += 1;
+        var pill = document.querySelector('.pill[data-filter="' + group + '"][data-val="' + state[group] + '"]');
+        var label = pill ? pill.textContent.trim() : state[group];
+        chips.push('<button type="button" class="active-chip" data-clear-group="' + esc(group) + '" title="点击清除此筛选">' +
+          esc(label) + ' ✕</button>');
+      }
+    });
+
+    if (state.search) {
+      chips.push('<button type="button" class="active-chip" data-clear-group="search" title="点击清除搜索词">🔍 “' +
+        esc(state.search) + '” ✕</button>');
+    }
+
+    if (toggleBtn) {
+      toggleBtn.textContent = (drawerOpen ? '🎛️ 收起筛选' : '🎛️ 筛选维度') + (activeCount ? ' (' + activeCount + ')' : '');
+      toggleBtn.classList.toggle('active-btn', drawerOpen || activeCount > 0);
+      toggleBtn.setAttribute('aria-expanded', drawerOpen ? 'true' : 'false');
+    }
+
+    if (bar) {
+      if (chips.length) {
+        bar.innerHTML = '<span class="filter-label" style="min-width:auto;">已激活:</span>' + chips.join('');
+        bar.style.display = 'flex';
+      } else {
+        bar.innerHTML = '';
+        bar.style.display = 'none';
+      }
+    }
+  }
+
+  /* ---------- 筛选匹配 ---------- */
 
   function matches(record) {
     if (state.country !== 'all' && groupOf(record) !== state.country) return false;
@@ -126,7 +203,7 @@
     return true;
   }
 
-  /* ---------- 渲染 ---------- */
+  /* ---------- 卡片 HTML 生成 ---------- */
 
   function licenseBadge(record) {
     if (record.licenseType === 'open') return '<span class="badge badge-open">开源权重</span>';
@@ -134,7 +211,7 @@
     return '<span class="badge badge-other">协议 / 论文</span>';
   }
 
-  function cardHtml(record) {
+  function cardInnerHtml(record) {
     var type = typeOf(record);
     var specs = [];
     if (record.parameters && record.parameters !== 'N/A') {
@@ -146,48 +223,93 @@
     if (type !== 'model') {
       specs.push('<span><strong>类型:</strong> ' + esc(TYPE_LABELS[type] || type) + '</span>');
     }
-    var tags = (record.keyTech || []).slice(0, 6).map(function (tag) {
+    var tags = (record.keyTech || []).slice(0, 5).map(function (tag) {
       return '<span class="tech-tag">' + esc(tag) + '</span>';
     }).join('');
+    var licCls = record.licenseType === 'open' ? 'lic-open' : record.licenseType === 'closed' ? 'lic-closed' : 'lic-other';
 
-    return '<div class="timeline-dot" aria-hidden="true"></div>' +
-      '<div class="card" role="button" tabindex="0" data-id="' + esc(record.id) + '">' +
-        '<div class="card-header">' +
-          '<span class="card-date">' + esc(record.date) + '</span>' +
-          '<div><span class="badge badge-cat">' + esc(record.category) + '</span>' +
-          licenseBadge(record) + '</div>' +
-        '</div>' +
-        '<div class="card-title">' + esc(record.name) + '</div>' +
-        '<div class="card-company">' + (FLAGS[groupOf(record)] || '🌐') + ' ' + esc(record.company) + '</div>' +
-        (specs.length ? '<div class="card-specs">' + specs.join('') + '</div>' : '') +
-        '<div class="card-highlight">' + esc(record.highlight) + '</div>' +
-        (tags ? '<div class="tag-container">' + tags + '</div>' : '') +
-      '</div>';
+    return '<div class="card ' + licCls + '" role="button" tabindex="0" data-id="' + esc(record.id) + '">' +
+      '<div class="card-header">' +
+        '<span class="card-date">' + esc(record.date) + '</span>' +
+        '<div class="card-badges"><span class="badge badge-cat">' + esc(record.category) + '</span>' +
+        licenseBadge(record) + '</div>' +
+      '</div>' +
+      '<div class="card-title">' + esc(record.name) + '</div>' +
+      '<div class="card-company">' + (FLAGS[groupOf(record)] || '🌐') + ' ' + esc(record.company) + '</div>' +
+      (specs.length ? '<div class="card-specs">' + specs.join('') + '</div>' : '') +
+      '<div class="card-highlight">' + esc(record.highlight) + '</div>' +
+      (tags ? '<div class="tag-container">' + tags + '</div>' : '') +
+    '</div>';
   }
 
-  function renderTimeline() {
+  /* ---------- 主渲染调度 ---------- */
+
+  function renderMain() {
+    renderActiveFilterChips();
+    updateViewTabs();
+    updateSortButton();
+    updateExpandAllButton();
+
+    if (state.view === 'companies') {
+      renderCompaniesView();
+      return;
+    }
+    renderYearGroupedView();
+  }
+
+  function updateViewTabs() {
+    Array.prototype.forEach.call(document.querySelectorAll('.view-tab'), function (tab) {
+      tab.classList.toggle('active', tab.getAttribute('data-view') === state.view);
+    });
+    var sortBtn = $('sortBtn');
+    var expBtn = $('expandAllBtn');
+    var showTimelineControls = state.view !== 'companies';
+    if (sortBtn) sortBtn.style.display = showTimelineControls ? '' : 'none';
+    if (expBtn) expBtn.style.display = showTimelineControls ? '' : 'none';
+  }
+
+  function updateSortButton() {
+    var btn = $('sortBtn');
+    if (!btn) return;
+    btn.textContent = state.sort === 'desc' ? '⬆️ 最新优先' : '⬇️ 从旧到新';
+  }
+
+  function updateExpandAllButton() {
+    var btn = $('expandAllBtn');
+    if (!btn) return;
+    btn.textContent = allYearsExpanded ? '📁 仅展首年' : '📂 展开全部';
+  }
+
+  function renderYearGroupedView() {
     var wrap = $('timelineContainer');
     if (!wrap) return;
-    Array.prototype.slice.call(wrap.querySelectorAll('.timeline-item, .year-marker, .empty-state'))
-      .forEach(function (node) { node.remove(); });
+    wrap.innerHTML = '';
 
     var rows = DATA.filter(matches);
-    if (state.sort === 'desc') {
-      rows = rows.slice().reverse();
-    }
-    setText('matchCount', '显示 ' + rows.length + ' / ' + DATA.length + ' 条');
+    if (state.sort === 'desc') rows = rows.slice().reverse();
+    setText('matchCount', rows.length + ' / ' + DATA.length + ' 条');
+
+    var yearOrder = [];
+    var groups = {};
+    rows.forEach(function (record) {
+      var y = String(record.date || '').slice(0, 4) || '未知';
+      if (!groups[y]) {
+        groups[y] = [];
+        yearOrder.push(y);
+      }
+      groups[y].push(record);
+    });
+
+    var filtering = hasActiveFilters();
 
     var yearNavRow = $('yearNavRow');
     var yearNav = $('yearNav');
     if (yearNav && yearNavRow) {
-      var years = [];
-      rows.forEach(function (record) {
-        var y = String(record.date || '').slice(0, 4);
-        if (y && years.indexOf(y) === -1) years.push(y);
-      });
-      if (years.length > 1) {
-        yearNav.innerHTML = years.map(function (y) {
-          return '<button class="year-pill" type="button" data-jump-year="' + esc(y) + '">' + esc(y) + '</button>';
+      if (yearOrder.length > 1) {
+        yearNav.innerHTML = yearOrder.map(function (y, idx) {
+          var isExp = filtering || allYearsExpanded || (y in expandedYears ? expandedYears[y] : idx === 0);
+          return '<button class="year-pill' + (isExp ? ' expanded' : '') + '" type="button" data-jump-year="' +
+            esc(y) + '">' + esc(y) + ' (' + groups[y].length + ')</button>';
         }).join('');
         yearNavRow.style.display = 'flex';
       } else {
@@ -197,35 +319,140 @@
     }
 
     if (!rows.length) {
-      var empty = document.createElement('div');
-      empty.className = 'empty-state';
-      empty.textContent = '没有找到符合当前筛选条件的模型，试试放宽条件或点击"重置"。';
-      wrap.appendChild(empty);
+      wrap.innerHTML = '<div class="empty-state">没有找到符合当前筛选条件的模型，试试放宽条件或点击“重置”。</div>';
       return;
     }
 
     var fragment = document.createDocumentFragment();
-    var previousYear = '';
-    var index = 0;
+    yearOrder.forEach(function (year, idx) {
+      var list = groups[year];
+      var isExpanded = filtering || allYearsExpanded || (year in expandedYears ? expandedYears[year] : idx === 0);
+      var showAll = filtering || allYearsExpanded || !!showAllInYear[year];
+      var visibleList = showAll ? list : list.slice(0, INITIAL_PER_YEAR);
+      var hiddenCount = list.length - visibleList.length;
 
-    rows.forEach(function (record) {
-      var year = String(record.date || '').slice(0, 4);
-      if (year !== previousYear) {
-        previousYear = year;
-        var marker = document.createElement('div');
-        marker.className = 'year-marker';
-        marker.setAttribute('data-year', year);
-        marker.innerHTML = '<span>' + esc(year) + '</span>';
-        fragment.appendChild(marker);
+      var section = document.createElement('section');
+      section.className = 'year-section';
+      section.setAttribute('data-year', year);
+
+      var previews = list.slice(0, 3).map(function (item) {
+        return '<span class="year-preview-chip">' + esc(item.name) + '</span>';
+      }).join('');
+
+      var headerBtn = document.createElement('button');
+      headerBtn.type = 'button';
+      headerBtn.className = 'year-header-bar';
+      headerBtn.setAttribute('data-toggle-year', year);
+      headerBtn.setAttribute('aria-expanded', isExpanded ? 'true' : 'false');
+      headerBtn.innerHTML =
+        '<div class="year-header-left">' +
+          '<span class="year-title-num">' + esc(year) + '</span>' +
+          '<span class="year-count-badge">' + list.length + ' 条</span>' +
+          (ERA_LABELS[year] ? '<span class="year-era-tag">' + esc(ERA_LABELS[year]) + '</span>' : '') +
+        '</div>' +
+        (!isExpanded ? '<div class="year-preview-strip">' + previews + '</div>' : '') +
+        '<span class="year-chevron">' + (isExpanded ? '▴ 收起' : '▾ 展开') + '</span>';
+
+      section.appendChild(headerBtn);
+
+      if (isExpanded) {
+        var body = document.createElement('div');
+        body.className = 'year-body';
+
+        if (state.view === 'timeline') {
+          var spineWrap = document.createElement('div');
+          spineWrap.className = 'timeline-spine-wrap';
+          spineWrap.innerHTML = '<div class="timeline-line"></div>' + visibleList.map(function (record, i) {
+            return '<div class="timeline-item ' + (i % 2 === 0 ? 'left' : 'right') + '">' +
+              '<div class="timeline-dot" aria-hidden="true"></div>' + cardInnerHtml(record) + '</div>';
+          }).join('');
+          body.appendChild(spineWrap);
+        } else {
+          var grid = document.createElement('div');
+          grid.className = 'cards-grid';
+          grid.innerHTML = visibleList.map(cardInnerHtml).join('');
+          body.appendChild(grid);
+        }
+
+        if (hiddenCount > 0) {
+          var moreWrap = document.createElement('div');
+          moreWrap.className = 'year-more-wrap';
+          moreWrap.innerHTML = '<button type="button" class="btn-show-more" data-show-year-all="' + esc(year) + '">' +
+            '展开 ' + esc(year) + ' 年剩余 ' + hiddenCount + ' 条记录（共 ' + list.length + ' 条）</button>';
+          body.appendChild(moreWrap);
+        }
+
+        section.appendChild(body);
       }
-      var item = document.createElement('div');
-      item.className = 'timeline-item ' + (index % 2 === 0 ? 'left' : 'right');
-      item.innerHTML = cardHtml(record);
-      fragment.appendChild(item);
-      index += 1;
+
+      fragment.appendChild(section);
     });
 
     wrap.appendChild(fragment);
+  }
+
+  /* ---------- 机构图谱视图 ---------- */
+
+  function countForCompany(profile) {
+    var aliases = [profile.name, profile.chineseName.split(' ')[0]].filter(Boolean);
+    return DATA.filter(function (r) {
+      var c = (r.company || '').toLowerCase();
+      return aliases.some(function (a) { return c.indexOf(a.toLowerCase()) !== -1; });
+    }).length;
+  }
+
+  function renderCompaniesView() {
+    var wrap = $('timelineContainer');
+    var yearNavRow = $('yearNavRow');
+    if (yearNavRow) yearNavRow.style.display = 'none';
+    if (!wrap) return;
+
+    wrap.innerHTML = '<div class="empty-state">正在加载 39 家机构档案…</div>';
+    loadCompanies().then(function (profiles) {
+      var filtered = profiles.filter(function (p) {
+        if (state.country !== 'all') {
+          var cg = (p.country === 'US' || p.country === 'CN' || p.country === 'EU') ? p.country : 'other';
+          if (cg !== state.country) return false;
+        }
+        if (state.search) {
+          var hay = [p.name, p.chineseName, p.coreStrengths, p.openSourceStrategy]
+            .concat(p.flagshipModels || []).join(' ').toLowerCase();
+          if (hay.indexOf(state.search) === -1) return false;
+        }
+        return true;
+      });
+
+      setText('matchCount', filtered.length + ' / ' + profiles.length + ' 家机构');
+      if (!filtered.length) {
+        wrap.innerHTML = '<div class="empty-state">没有匹配的研发机构，请尝试调整国别或关键词。</div>';
+        return;
+      }
+
+      wrap.innerHTML = '<div class="companies-grid">' + filtered.map(function (p) {
+        var cg = (p.country === 'US' || p.country === 'CN' || p.country === 'EU') ? p.country : 'other';
+        var queryKey = p.name.split('/')[0].trim();
+        var count = countForCompany(p);
+        var chips = (p.flagshipModels || []).slice(0, 6).map(function (m) {
+          return '<span class="tech-tag">' + esc(m) + '</span>';
+        }).join('');
+
+        return '<div class="company-card">' +
+          '<div class="company-card-head">' +
+            '<div>' +
+              '<div class="company-name">' + (FLAGS[cg] || '🌐') + ' ' + esc(p.chineseName) + '</div>' +
+              '<div class="company-sub">' + esc(p.name) + ' · ' + esc(p.type || '') + '</div>' +
+            '</div>' +
+            (count ? '<span class="year-count-badge">' + count + ' 条记录</span>' : '') +
+          '</div>' +
+          '<div class="company-strategy">' + esc(p.openSourceStrategy || '') + '</div>' +
+          '<div class="company-desc">' + esc(p.coreStrengths || '') + '</div>' +
+          '<div class="tag-container">' + chips + '</div>' +
+          '<button type="button" class="company-action-btn" data-filter-company="' + esc(queryKey) + '">' +
+            '查看该机构时间线 →' +
+          '</button>' +
+        '</div>';
+      }).join('') + '</div>';
+    });
   }
 
   /* ---------- 详情弹窗 ---------- */
@@ -244,8 +471,8 @@
     var company = $('modalCompany');
     if (company) {
       company.innerHTML = (FLAGS[groupOf(record)] || '🌐') + ' ' + esc(record.company) +
-        ' <span class="badge ' + badgeClass + '" style="margin-left:0.5rem">' + esc(record.license) + '</span>' +
-        (typeOf(record) !== 'model' ? ' <span class="badge badge-other" style="margin-left:0.4rem">' + esc(TYPE_LABELS[typeOf(record)]) + '</span>' : '');
+        ' <span class="badge ' + badgeClass + '" style="margin-left:0.4rem">' + esc(record.license) + '</span>' +
+        (typeOf(record) !== 'model' ? ' <span class="badge badge-other" style="margin-left:0.35rem">' + esc(TYPE_LABELS[typeOf(record)]) + '</span>' : '');
     }
 
     var specs = $('modalSpecs');
@@ -294,6 +521,54 @@
     if (modal) modal.classList.remove('active');
   }
 
+  /* ---------- 时光胶囊 ---------- */
+
+  function statusBadgeClass(status) {
+    if (status === 'confirmed') return 'badge-open';
+    if (status === 'reversed') return 'badge-closed';
+    return 'badge-cat';
+  }
+
+  function renderCapsule() {
+    var list = $('capsuleList');
+    if (!list) return;
+    var rows = SNAPSHOTS.filter(function (s) {
+      if (capsuleFilter === 'pending') return s.status === 'pending';
+      if (capsuleFilter === 'reviewed') return s.status !== 'pending';
+      return true;
+    });
+    if (!rows.length) {
+      list.innerHTML = '<div class="empty-state">暂无时光胶囊记录。</div>';
+      return;
+    }
+    list.innerHTML = rows.map(function (s) {
+      var revPrefix = s.reviewedAt ? '<strong>[' + esc(s.reviewedAt) + ' 复盘]</strong> ' : '<strong>[待验证]</strong> ';
+      return '<div class="capsule-card">' +
+        '<div class="capsule-card-head">' +
+          '<span class="capsule-topic">' + esc(s.topic) + '</span>' +
+          '<div class="capsule-meta">' +
+            '<span class="badge badge-other">封存 ' + esc(s.capturedAt) + '</span>' +
+            '<span class="badge ' + statusBadgeClass(s.status) + '">' + esc(s.statusLabel) + '</span>' +
+          '</div>' +
+        '</div>' +
+        '<div class="capsule-quote"><strong>当时原话：</strong>' + esc(s.originalView) + '</div>' +
+        '<div class="capsule-retro">' + revPrefix + esc(s.retrospective) + '</div>' +
+      '</div>';
+    }).join('');
+  }
+
+  function openCapsule() {
+    var modal = $('capsuleModal');
+    if (!modal) return;
+    modal.classList.add('active');
+    loadSnapshots().then(renderCapsule);
+  }
+
+  function closeCapsule() {
+    var modal = $('capsuleModal');
+    if (modal) modal.classList.remove('active');
+  }
+
   /* ---------- 交互与 URL 状态 ---------- */
 
   function setFilter(event) {
@@ -308,14 +583,14 @@
     }
     el.classList.add('active');
     state[group] = value;
-    renderTimeline();
+    renderMain();
     syncUrl();
   }
 
   function applyFilters() {
     var input = $('searchInput');
     state.search = input ? input.value.trim().toLowerCase() : '';
-    renderTimeline();
+    renderMain();
     syncUrl();
   }
 
@@ -325,44 +600,49 @@
     state.type = 'all';
     state.cat = 'all';
     state.search = '';
-    state.sort = 'asc';
+    state.sort = 'desc';
+    allYearsExpanded = false;
+    expandedYears = {};
+    showAllInYear = {};
     var input = $('searchInput');
     if (input) input.value = '';
-    updateSortButton();
-    Array.prototype.forEach.call(document.querySelectorAll('.pill'), function (pill) {
+    Array.prototype.forEach.call(document.querySelectorAll('.filter-drawer .pill'), function (pill) {
       pill.classList.toggle('active', pill.getAttribute('data-val') === 'all');
     });
-    renderTimeline();
+    renderMain();
     syncUrl();
-  }
-
-  function updateSortButton() {
-    var btn = $('sortBtn');
-    if (!btn) return;
-    btn.textContent = state.sort === 'desc' ? '⬆️ 最新优先' : '⬇️ 从旧到新';
   }
 
   function toggleSort() {
-    state.sort = state.sort === 'asc' ? 'desc' : 'asc';
-    updateSortButton();
-    renderTimeline();
+    state.sort = state.sort === 'desc' ? 'asc' : 'desc';
+    expandedYears = {};
+    renderMain();
     syncUrl();
+  }
+
+  function toggleExpandAll() {
+    allYearsExpanded = !allYearsExpanded;
+    if (!allYearsExpanded) {
+      expandedYears = {};
+      showAllInYear = {};
+    }
+    renderMain();
   }
 
   function syncUrl() {
     try {
       var params = new URLSearchParams();
-      Object.keys(URL_KEYS).forEach(function (key) {
-        if (key === 'sort') {
-          if (state.sort === 'desc') params.set(URL_KEYS.sort, 'desc');
-        } else if (state[key] && state[key] !== 'all') {
-          params.set(URL_KEYS[key], state[key]);
-        }
-      });
+      if (state.country !== 'all') params.set(URL_KEYS.country, state.country);
+      if (state.license !== 'all') params.set(URL_KEYS.license, state.license);
+      if (state.type !== 'all') params.set(URL_KEYS.type, state.type);
+      if (state.cat !== 'all') params.set(URL_KEYS.cat, state.cat);
+      if (state.search) params.set(URL_KEYS.search, state.search);
+      if (state.sort === 'asc') params.set(URL_KEYS.sort, 'asc');
+      if (state.view !== 'grid') params.set(URL_KEYS.view, state.view);
       var query = params.toString();
       history.replaceState(null, '', query ? location.pathname + '?' + query : location.pathname);
     } catch (err) {
-      /* file:// 或不支持 history API 的环境直接忽略 */
+      /* ignore */
     }
   }
 
@@ -374,11 +654,12 @@
     state.type = params.get(URL_KEYS.type) || 'all';
     state.cat = params.get(URL_KEYS.cat) || 'all';
     state.search = (params.get(URL_KEYS.search) || '').toLowerCase();
-    state.sort = params.get(URL_KEYS.sort) === 'desc' ? 'desc' : 'asc';
-    updateSortButton();
+    state.sort = params.get(URL_KEYS.sort) === 'asc' ? 'asc' : 'desc';
+    var v = params.get(URL_KEYS.view);
+    state.view = (v === 'timeline' || v === 'companies') ? v : 'grid';
 
     FILTER_GROUPS.forEach(function (group) {
-      var pills = document.querySelectorAll('.pill[data-filter="' + group + '"]');
+      var pills = document.querySelectorAll('.filter-drawer .pill[data-filter="' + group + '"]');
       var wanted = state[group];
       var found = false;
       Array.prototype.forEach.call(pills, function (pill) {
@@ -411,26 +692,47 @@
     try {
       var saved = localStorage.getItem(THEME_KEY);
       if (saved === 'light' || saved === 'dark') applyTheme(saved);
-    } catch (err) {
-      /* ignore */
-    }
+    } catch (err) { /* ignore */ }
   }
 
   function toggleTheme() {
     var root = document.documentElement;
     var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
     applyTheme(next);
-    try {
-      localStorage.setItem(THEME_KEY, next);
-    } catch (err) {
-      /* ignore */
-    }
+    try { localStorage.setItem(THEME_KEY, next); } catch (err) { /* ignore */ }
   }
 
   function bindEvents() {
     var wrap = $('timelineContainer');
     if (wrap) {
       wrap.addEventListener('click', function (event) {
+        var yearBtn = event.target.closest ? event.target.closest('[data-toggle-year]') : null;
+        if (yearBtn) {
+          var y = yearBtn.getAttribute('data-toggle-year');
+          var currentlyOpen = yearBtn.getAttribute('aria-expanded') === 'true';
+          expandedYears[y] = !currentlyOpen;
+          if (allYearsExpanded && currentlyOpen) allYearsExpanded = false;
+          renderMain();
+          return;
+        }
+        var moreBtn = event.target.closest ? event.target.closest('[data-show-year-all]') : null;
+        if (moreBtn) {
+          showAllInYear[moreBtn.getAttribute('data-show-year-all')] = true;
+          renderMain();
+          return;
+        }
+        var compBtn = event.target.closest ? event.target.closest('[data-filter-company]') : null;
+        if (compBtn) {
+          var kw = compBtn.getAttribute('data-filter-company');
+          state.view = 'grid';
+          state.search = kw.toLowerCase();
+          var input = $('searchInput');
+          if (input) input.value = kw;
+          renderMain();
+          syncUrl();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return;
+        }
         var card = event.target.closest ? event.target.closest('.card') : null;
         if (card) openModal(card.getAttribute('data-id'));
       });
@@ -443,7 +745,46 @@
       });
     }
 
-    Array.prototype.forEach.call(document.querySelectorAll('.pill'), function (pill) {
+    Array.prototype.forEach.call(document.querySelectorAll('.view-tab'), function (tab) {
+      tab.addEventListener('click', function () {
+        state.view = tab.getAttribute('data-view') || 'grid';
+        renderMain();
+        syncUrl();
+      });
+    });
+
+    var filterToggle = $('filterToggleBtn');
+    var drawer = $('filterDrawer');
+    if (filterToggle && drawer) {
+      filterToggle.addEventListener('click', function () {
+        drawerOpen = !drawerOpen;
+        drawer.style.display = drawerOpen ? 'flex' : 'none';
+        renderActiveFilterChips();
+      });
+    }
+
+    var activeBar = $('activeFiltersBar');
+    if (activeBar) {
+      activeBar.addEventListener('click', function (event) {
+        var chip = event.target.closest ? event.target.closest('[data-clear-group]') : null;
+        if (!chip) return;
+        var g = chip.getAttribute('data-clear-group');
+        if (g === 'search') {
+          state.search = '';
+          var input = $('searchInput');
+          if (input) input.value = '';
+        } else {
+          state[g] = 'all';
+          Array.prototype.forEach.call(document.querySelectorAll('.filter-drawer .pill[data-filter="' + g + '"]'), function (p) {
+            p.classList.toggle('active', p.getAttribute('data-val') === 'all');
+          });
+        }
+        renderMain();
+        syncUrl();
+      });
+    }
+
+    Array.prototype.forEach.call(document.querySelectorAll('.filter-drawer .pill'), function (pill) {
       pill.addEventListener('click', setFilter);
       pill.addEventListener('keydown', function (event) {
         if (event.key !== 'Enter' && event.key !== ' ') return;
@@ -461,13 +802,18 @@
     var sort = $('sortBtn');
     if (sort) sort.addEventListener('click', toggleSort);
 
+    var expandAllBtn = $('expandAllBtn');
+    if (expandAllBtn) expandAllBtn.addEventListener('click', toggleExpandAll);
+
     var yearNav = $('yearNav');
     if (yearNav) {
       yearNav.addEventListener('click', function (event) {
         var btn = event.target.closest ? event.target.closest('[data-jump-year]') : null;
         if (!btn) return;
         var y = btn.getAttribute('data-jump-year');
-        var target = document.querySelector('.year-marker[data-year="' + y + '"]');
+        expandedYears[y] = true;
+        renderMain();
+        var target = document.querySelector('.year-section[data-year="' + y + '"]');
         if (target && target.scrollIntoView) {
           target.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
@@ -483,6 +829,7 @@
         var searchEl = $('searchInput');
         if (searchEl) searchEl.value = kw;
         closeModal();
+        if (state.view === 'companies') state.view = 'grid';
         applyFilters();
       });
     }
@@ -493,7 +840,7 @@
     var backToTop = $('backToTop');
     if (backToTop) {
       window.addEventListener('scroll', function () {
-        backToTop.classList.toggle('visible', window.scrollY > 500);
+        backToTop.classList.toggle('visible', window.scrollY > 450);
       }, { passive: true });
       backToTop.addEventListener('click', function () {
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -547,63 +894,13 @@
     });
   }
 
-  /* ---------- 时光胶囊 ---------- */
-
-  function statusBadgeClass(status) {
-    if (status === 'confirmed') return 'badge-open';
-    if (status === 'reversed') return 'badge-closed';
-    return 'badge-cat';
-  }
-
-  function renderCapsule() {
-    var list = $('capsuleList');
-    if (!list) return;
-    var rows = SNAPSHOTS.filter(function (s) {
-      if (capsuleFilter === 'pending') return s.status === 'pending';
-      if (capsuleFilter === 'reviewed') return s.status !== 'pending';
-      return true;
-    });
-    if (!rows.length) {
-      list.innerHTML = '<div class="empty-state">暂无时光胶囊记录。</div>';
-      return;
-    }
-    list.innerHTML = rows.map(function (s) {
-      var revPrefix = s.reviewedAt ? '<strong>[' + esc(s.reviewedAt) + ' 复盘]</strong> ' : '<strong>[待验证]</strong> ';
-      return '<div class="capsule-card">' +
-        '<div class="capsule-card-head">' +
-          '<span class="capsule-topic">' + esc(s.topic) + '</span>' +
-          '<div class="capsule-meta">' +
-            '<span class="badge badge-other">封存 ' + esc(s.capturedAt) + '</span>' +
-            '<span class="badge ' + statusBadgeClass(s.status) + '">' + esc(s.statusLabel) + '</span>' +
-          '</div>' +
-        '</div>' +
-        '<div class="capsule-quote"><strong>当时原话：</strong>' + esc(s.originalView) + '</div>' +
-        '<div class="capsule-retro">' + revPrefix + esc(s.retrospective) + '</div>' +
-      '</div>';
-    }).join('');
-  }
-
-  function openCapsule() {
-    var modal = $('capsuleModal');
-    if (!modal) return;
-    modal.classList.add('active');
-    loadSnapshots().then(renderCapsule);
-  }
-
-  function closeCapsule() {
-    var modal = $('capsuleModal');
-    if (modal) modal.classList.remove('active');
-  }
-
   /* ---------- 启动 ---------- */
 
   function showError(message) {
     var wrap = $('timelineContainer');
     if (!wrap) return;
-    var banner = document.createElement('div');
-    banner.className = 'err-banner';
-    banner.textContent = '数据加载失败：' + message + '。请确认 data/timeline.js 存在（或通过本地静态服务器打开）。';
-    wrap.parentNode.insertBefore(banner, wrap);
+    wrap.innerHTML = '<div class="err-banner">数据加载失败：' + esc(message) +
+      '。请确认 data/timeline.js 存在（或通过本地静态服务器打开）。</div>';
   }
 
   function init() {
@@ -612,7 +909,7 @@
       DATA = rows;
       readUrl();
       renderStats();
-      renderTimeline();
+      renderMain();
       bindEvents();
       syncUrl();
       return rows;

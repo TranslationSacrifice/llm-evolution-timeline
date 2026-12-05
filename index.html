@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>LLM Evolution Atlas | 大模型演进全景谱系与时间线</title>
-  <meta name="description" content="从 2017 年 Transformer 到 2026 年前沿模型的中美欧大模型演进时间线：405 条结构化条目（330 个模型）、18 类技术范式、可筛选可检索的交互式图谱。">
+  <meta name="description" content="从 2017 年 Transformer 到 2026 年前沿模型的中美欧大模型演进全景图谱：410 条结构化条目（335 个模型）、39 家机构图谱、时光胶囊档案与多维交互探索。">
   <meta property="og:title" content="LLM Evolution Atlas | 大模型演进全景图谱">
-  <meta property="og:description" content="2017–2026 全球大语言模型演进时间线，405 条结构化条目，支持范式、国别、授权属性交叉筛选与最新倒序浏览。">
+  <meta property="og:description" content="2017–2026 全球大语言模型演进图谱，410 条结构化条目，支持网格/时间轴/机构图谱三视图与年份折叠探索。">
   <meta property="og:type" content="website">
   <link rel="stylesheet" href="assets/style.css">
 </head>
@@ -19,7 +19,7 @@
     </div>
     <h1>LLM Evolution Atlas</h1>
     <div class="subtitle">
-      从 Transformer 与 GPT-1 到 System 2 深度推理与具身世界 —— 全球大语言模型演进全景谱系与时间线
+      从 Transformer 与 GPT-1 到 System 2 深度推理与具身世界 —— 全球大语言模型演进全景谱系（2017–2026）
     </div>
 
     <div class="stats-container">
@@ -29,11 +29,11 @@
       </div>
       <div class="stat-card">
         <div class="stat-val" id="cnModelsCount">0</div>
-        <div class="stat-label">中国模型 (CN)</div>
+        <div class="stat-label">中国 (CN)</div>
       </div>
       <div class="stat-card">
         <div class="stat-val" id="usModelsCount">0</div>
-        <div class="stat-label">美国模型 (US)</div>
+        <div class="stat-label">美国 (US)</div>
       </div>
       <div class="stat-card">
         <div class="stat-val" id="openRatio">0%</div>
@@ -48,74 +48,87 @@
   </noscript>
 
   <div class="controls">
-    <div class="filter-group-row">
-      <div class="search-box" style="flex:1 1 360px;">
-        <input type="text" id="searchInput" placeholder="搜索模型、机构或技术关键词（按 / 快速聚焦，如 GPT-6.2、Qwen4、RLHF、MCP）…" aria-label="搜索">
+    <div class="toolbar-main">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="按 / 搜索模型、机构或技术词（如 Qwen4、Phai-A1、Ergo、RLHF、MCP）…" aria-label="搜索">
       </div>
-      <span class="match-count" id="matchCount"></span>
-      <button class="btn-reset" id="sortBtn" type="button" title="切换时间线正序/倒序">⬇️ 从旧到新</button>
-      <button class="btn-reset" id="resetBtn" type="button">重置筛选</button>
+
+      <div class="view-switcher" role="group" aria-label="浏览视图">
+        <button class="view-tab active" type="button" data-view="grid" title="紧凑多列卡片，一屏浏览更多">🍱 紧凑网格</button>
+        <button class="view-tab" type="button" data-view="timeline" title="经典中轴交错时间线">📜 时间轴</button>
+        <button class="view-tab" type="button" data-view="companies" title="按 39 家研发机构浏览">🏢 机构图谱</button>
+      </div>
+
+      <div class="toolbar-actions">
+        <button class="btn-reset" id="filterToggleBtn" type="button" aria-expanded="false">🎛️ 筛选维度</button>
+        <button class="btn-reset" id="sortBtn" type="button" title="切换时间排序">⬆️ 最新优先</button>
+        <button class="btn-reset" id="expandAllBtn" type="button" title="展开或折叠全部年份">📂 展开全部</button>
+        <span class="match-count" id="matchCount"></span>
+        <button class="btn-reset" id="resetBtn" type="button">重置</button>
+      </div>
     </div>
 
-    <div class="filter-group-row">
-      <span class="filter-label">国别归属:</span>
-      <div class="pill active" data-filter="country" data-val="all" role="button" tabindex="0">全部</div>
-      <div class="pill" data-filter="country" data-val="CN" role="button" tabindex="0">🇨🇳 中国 (CN)</div>
-      <div class="pill" data-filter="country" data-val="US" role="button" tabindex="0">🇺🇸 美国 (US)</div>
-      <div class="pill" data-filter="country" data-val="EU" role="button" tabindex="0">🇪🇺 欧洲 (EU)</div>
-      <div class="pill" data-filter="country" data-val="other" role="button" tabindex="0">🌐 其他</div>
+    <div class="active-filters-bar" id="activeFiltersBar" style="display:none;"></div>
+
+    <div class="filter-drawer" id="filterDrawer" style="display:none;">
+      <div class="filter-group-row">
+        <span class="filter-label">国别归属:</span>
+        <div class="pill active" data-filter="country" data-val="all" role="button" tabindex="0">全部</div>
+        <div class="pill" data-filter="country" data-val="CN" role="button" tabindex="0">🇨🇳 中国 (CN)</div>
+        <div class="pill" data-filter="country" data-val="US" role="button" tabindex="0">🇺🇸 美国 (US)</div>
+        <div class="pill" data-filter="country" data-val="EU" role="button" tabindex="0">🇪🇺 欧洲 (EU)</div>
+        <div class="pill" data-filter="country" data-val="other" role="button" tabindex="0">🌐 其他</div>
+      </div>
+
+      <div class="filter-group-row">
+        <span class="filter-label">开放属性:</span>
+        <div class="pill active" data-filter="license" data-val="all" role="button" tabindex="0">全部</div>
+        <div class="pill" data-filter="license" data-val="open" role="button" tabindex="0">🟢 开源权重</div>
+        <div class="pill" data-filter="license" data-val="closed" role="button" tabindex="0">🔒 专有闭源</div>
+        <div class="pill" data-filter="license" data-val="other" role="button" tabindex="0">📄 协议 / 论文</div>
+      </div>
+
+      <div class="filter-group-row">
+        <span class="filter-label">条目类型:</span>
+        <div class="pill active" data-filter="type" data-val="all" role="button" tabindex="0">全部</div>
+        <div class="pill" data-filter="type" data-val="model" role="button" tabindex="0">模型</div>
+        <div class="pill" data-filter="type" data-val="architecture" role="button" tabindex="0">架构 / 算法</div>
+        <div class="pill" data-filter="type" data-val="infrastructure" role="button" tabindex="0">基础设施</div>
+        <div class="pill" data-filter="type" data-val="product" role="button" tabindex="0">产品 / 工具</div>
+        <div class="pill" data-filter="type" data-val="meta" role="button" tabindex="0">协议 / 事件</div>
+      </div>
+
+      <div class="filter-group-row">
+        <span class="filter-label">技术范式:</span>
+        <div class="pill active" data-filter="cat" data-val="all" role="button" tabindex="0">全部</div>
+        <div class="pill" data-filter="cat" data-val="Foundation" role="button" tabindex="0">🏛️ 基础理论</div>
+        <div class="pill" data-filter="cat" data-val="Dense LLM" role="button" tabindex="0">⚡ 稠密基座</div>
+        <div class="pill" data-filter="cat" data-val="MoE" role="button" tabindex="0">🧩 混合专家 (MoE)</div>
+        <div class="pill" data-filter="cat" data-val="Reasoning" role="button" tabindex="0">🧠 深度推理</div>
+        <div class="pill" data-filter="cat" data-val="System 1 / 决策特化" role="button" tabindex="0">🎯 System 1 决策</div>
+        <div class="pill" data-filter="cat" data-val="Multimodal" role="button" tabindex="0">👁️ 原生多模态</div>
+        <div class="pill" data-filter="cat" data-val="Agent / 工具生态" role="button" tabindex="0">🛠️ 智能体 / 工具</div>
+        <div class="pill" data-filter="cat" data-val="代码专精" role="button" tabindex="0">💻 代码专精</div>
+        <div class="pill" data-filter="cat" data-val="文生视频" role="button" tabindex="0">🎬 文生视频</div>
+        <div class="pill" data-filter="cat" data-val="图像生成" role="button" tabindex="0">🎨 图像生成</div>
+        <div class="pill" data-filter="cat" data-val="语音 / 音频" role="button" tabindex="0">🎙️ 语音音频</div>
+        <div class="pill" data-filter="cat" data-val="具身智能" role="button" tabindex="0">🤖 具身智能</div>
+        <div class="pill" data-filter="cat" data-val="世界模型" role="button" tabindex="0">🌐 世界模型</div>
+        <div class="pill" data-filter="cat" data-val="Efficiency/Edge" role="button" tabindex="0">📱 极致效率 / 端侧</div>
+        <div class="pill" data-filter="cat" data-val="领域特化" role="button" tabindex="0">🧬 垂直特化</div>
+        <div class="pill" data-filter="cat" data-val="Embedding / 检索" role="button" tabindex="0">🔍 向量检索</div>
+        <div class="pill" data-filter="cat" data-val="安全与对齐" role="button" tabindex="0">🛡️ 安全与对齐</div>
+        <div class="pill" data-filter="cat" data-val="Infrastructure" role="button" tabindex="0">🏗️ 算力基础设施</div>
+      </div>
     </div>
 
-    <div class="filter-group-row">
-      <span class="filter-label">开放属性:</span>
-      <div class="pill active" data-filter="license" data-val="all" role="button" tabindex="0">全部</div>
-      <div class="pill" data-filter="license" data-val="open" role="button" tabindex="0">🟢 开源权重</div>
-      <div class="pill" data-filter="license" data-val="closed" role="button" tabindex="0">🔒 专有闭源</div>
-      <div class="pill" data-filter="license" data-val="other" role="button" tabindex="0">📄 协议 / 论文</div>
-    </div>
-
-    <div class="filter-group-row">
-      <span class="filter-label">条目类型:</span>
-      <div class="pill active" data-filter="type" data-val="all" role="button" tabindex="0">全部</div>
-      <div class="pill" data-filter="type" data-val="model" role="button" tabindex="0">模型</div>
-      <div class="pill" data-filter="type" data-val="architecture" role="button" tabindex="0">架构 / 算法</div>
-      <div class="pill" data-filter="type" data-val="infrastructure" role="button" tabindex="0">基础设施</div>
-      <div class="pill" data-filter="type" data-val="product" role="button" tabindex="0">产品 / 工具</div>
-      <div class="pill" data-filter="type" data-val="meta" role="button" tabindex="0">协议 / 事件</div>
-    </div>
-
-    <div class="filter-group-row">
-      <span class="filter-label">技术范式:</span>
-      <div class="pill active" data-filter="cat" data-val="all" role="button" tabindex="0">全部</div>
-      <div class="pill" data-filter="cat" data-val="Foundation" role="button" tabindex="0">🏛️ 基础理论</div>
-      <div class="pill" data-filter="cat" data-val="Dense LLM" role="button" tabindex="0">⚡ 稠密基座</div>
-      <div class="pill" data-filter="cat" data-val="MoE" role="button" tabindex="0">🧩 混合专家 (MoE)</div>
-      <div class="pill" data-filter="cat" data-val="Reasoning" role="button" tabindex="0">🧠 深度推理</div>
-      <div class="pill" data-filter="cat" data-val="System 1 / 决策特化" role="button" tabindex="0">🎯 System 1 决策</div>
-      <div class="pill" data-filter="cat" data-val="Multimodal" role="button" tabindex="0">👁️ 原生多模态</div>
-      <div class="pill" data-filter="cat" data-val="Agent / 工具生态" role="button" tabindex="0">🛠️ 智能体 / 工具</div>
-      <div class="pill" data-filter="cat" data-val="代码专精" role="button" tabindex="0">💻 代码专精</div>
-      <div class="pill" data-filter="cat" data-val="文生视频" role="button" tabindex="0">🎬 文生视频</div>
-      <div class="pill" data-filter="cat" data-val="图像生成" role="button" tabindex="0">🎨 图像生成</div>
-      <div class="pill" data-filter="cat" data-val="语音 / 音频" role="button" tabindex="0">🎙️ 语音音频</div>
-      <div class="pill" data-filter="cat" data-val="具身智能" role="button" tabindex="0">🤖 具身智能</div>
-      <div class="pill" data-filter="cat" data-val="世界模型" role="button" tabindex="0">🌐 世界模型</div>
-      <div class="pill" data-filter="cat" data-val="Efficiency/Edge" role="button" tabindex="0">📱 极致效率 / 端侧</div>
-      <div class="pill" data-filter="cat" data-val="领域特化" role="button" tabindex="0">🧬 垂直特化</div>
-      <div class="pill" data-filter="cat" data-val="Embedding / 检索" role="button" tabindex="0">🔍 向量检索</div>
-      <div class="pill" data-filter="cat" data-val="安全与对齐" role="button" tabindex="0">🛡️ 安全与对齐</div>
-      <div class="pill" data-filter="cat" data-val="Infrastructure" role="button" tabindex="0">🏗️ 算力基础设施</div>
-    </div>
-
-    <div class="filter-group-row" id="yearNavRow" style="display:none;">
-      <span class="filter-label">快速跳转:</span>
+    <div class="year-strip" id="yearNavRow" style="display:none;">
+      <span class="filter-label" style="min-width:auto;">年份定位:</span>
       <div class="year-nav" id="yearNav"></div>
     </div>
   </div>
 
-  <main class="timeline-wrapper" id="timelineContainer">
-    <div class="timeline-line"></div>
-  </main>
+  <main class="atlas-main" id="timelineContainer"></main>
 
   <button class="back-to-top" id="backToTop" type="button" aria-label="回到顶部" title="回到顶部">↑ 顶部</button>
 
@@ -124,17 +137,19 @@
       <button class="modal-close" id="modalClose" type="button" aria-label="关闭">&times;</button>
       <div class="modal-header">
         <span class="card-date" id="modalDate"></span>
-        <h2 class="card-title" id="modalTitle" style="font-size:1.6rem; margin-top:0.3rem;"></h2>
+        <h2 class="card-title" id="modalTitle" style="font-size:1.55rem; margin-top:0.3rem;"></h2>
         <div class="card-company" id="modalCompany" style="font-size:1rem; margin-top:0.3rem;"></div>
       </div>
       <div class="modal-body">
         <div class="card-specs" id="modalSpecs"></div>
         <h4>核心创新与突破动机</h4>
-        <p id="modalHighlight" style="color:var(--text-main); font-size:1rem;"></p>
-        <h4>关键技术标签</h4>
+        <p id="modalHighlight" style="color:var(--text-main); font-size:0.98rem;"></p>
+        <h4>关键技术标签（点击可联动搜索）</h4>
         <div class="tag-container" id="modalTags"></div>
-        <a id="modalDocLink" class="btn-doc" href="#" target="_blank" rel="noopener">📖 在 GitHub 阅读对应章节</a>
-        <a id="modalSource" class="modal-source" href="#" target="_blank" rel="noopener" style="display:none">🔗 参考来源</a>
+        <div style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap; margin-top:1.4rem;">
+          <a id="modalDocLink" class="btn-doc" style="margin-top:0;" href="#" target="_blank" rel="noopener">📖 在 GitHub 阅读对应章节</a>
+          <a id="modalSource" class="modal-source" style="margin-top:0;" href="#" target="_blank" rel="noopener">🔗 参考来源</a>
+        </div>
       </div>
     </div>
   </div>
@@ -164,7 +179,7 @@
   <footer>
     <p>LLM Evolution Atlas · MIT License · 数据与文档均开源在 <a href="https://github.com/TranslationSacrifice/llm-evolution-timeline" target="_blank" rel="noopener">GitHub</a></p>
     <p style="margin-top:0.4rem; font-size:0.8rem;">
-      时间线覆盖 2017–2026；每条记录的字段定义见 data/schema.md，核对情况见 docs/references.md
+      时间线覆盖 2017–2026；字段规范见 data/schema.md，时光胶囊原则见 CONTRIBUTING.md
     </p>
   </footer>
 

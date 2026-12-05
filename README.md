@@ -3,8 +3,8 @@
 > **从 2017 年 Transformer 与 2018 年 GPT-1 起源，全面梳理全球大模型技术脉络、中美科技企业竞争格局、开源与闭源博弈、智能体 MCP 生态及未来智能范式展望（覆盖至 2026 年底）。**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Tracked Models: 330+](https://img.shields.io/badge/Tracked%20Models-330%2B-blueviolet.svg)](#-交互式时间线与数据资产)
-[![Total Entries: 405](https://img.shields.io/badge/Total%20Entries-405-success.svg)](#-交互式时间线与数据资产)
+[![Tracked Models: 335+](https://img.shields.io/badge/Tracked%20Models-335%2B-blueviolet.svg)](#-交互式时间线与数据资产)
+[![Total Entries: 410](https://img.shields.io/badge/Total%20Entries-410-success.svg)](#-交互式时间线与数据资产)
 [![Awesome](https://awesome.re/badge.svg)](https://github.com)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -12,7 +12,7 @@
 
 ## 📖 项目定位与导读
 
-本项目系统梳理了从 2017 年至今大语言模型（LLM）领域的全景发展脉络。全书分为**十一章深度专题**、**一套收录 330 个关键模型（另含 75 条架构、基础设施、产品与协议条目，共 405 条记录）的结构化历史数据库**、**一套“只追加不覆写”的时代观点时光胶囊档案**，以及一个**支持 GitHub Pages 与开箱即用的前端可视化时间线交互系统**。
+本项目系统梳理了从 2017 年至今大语言模型（LLM）领域的全景发展脉络。全书分为**十一章深度专题**、**一套收录 335 个关键模型（另含 75 条架构、基础设施、产品与协议条目，共 410 条记录）的结构化历史数据库**、**一套“只追加不覆写”的时代观点时光胶囊档案**，以及一个**支持 GitHub Pages 与开箱即用的前端可视化交互系统（支持多列紧凑网格、可折叠年份时间轴与 39 家机构谱系视图）**。
 
 ### 核心亮点
 - **四层立体结构**：清晰划分“模型家族 (model)”、“架构与算法 (architecture)”、“推理基础设施 (infrastructure)”与“产品协议 (product/protocol)”。
@@ -141,7 +141,8 @@ Qwen-7B / 14B / 72B (2023.08-11) ──> Qwen 1.5 (2024.02) ──> Qwen 2 (2024
                 │
                 ├──> Qwen3.8-27B (2026.08, Apache 2.0, 原生高保真多模态)
                 ├──> Qwen3-Coder (2025.07, 480B-A35B, Agentic 编码基座)
-                └──> Qwen4-Max (2026.11, 2.4T MoE + 328B N-gram 旗舰)
+                ├──> Qwen4-Max (2026.11, 2.4T MoE + 328B N-gram 旗舰)
+                └──> Qwen4-35B-A3B (2026.12, Apache 2.0, 仅激活 3B 三模态 1M)
 ```
 
 ### 7. 字节跳动 豆包 / ByteDance (中国 · 流量吞吐、极低单价与 Seed 全模态)
@@ -273,15 +274,14 @@ Grok-0 (2023.07) ──> Grok-1 (2023.11 / 2024.03 开源 314B 稀疏 MoE, Apach
 仓库提供完整、结构化的大模型历史数据库与开箱即用的前端交互式系统：
 
 - **结构化历史数据**（字段定义见 `data/schema.md`，校验脚本 `tools/validate.py`）：
-  - `data/timeline.json`：收录 330 个关键模型（另含 75 条架构、底层基础设施、产品与协议/事件条目，共 405 条记录）的完整元数据（模型名、机构、发布年月、国别、开源/闭源、参数规模、上下文窗口、关键技术点与历史意义）。
-  - `data/timeline.js`：适配浏览器本地离线运行的轻量数据载体。
-  - `data/snapshots.json` & `data/snapshots.js`：时代观点封存与后日复盘档案（支撑网页“🕰️ 时光胶囊”视图）。
+  - `data/timeline.json`：收录 335 个关键模型（另含 75 条架构、底层基础设施、产品与协议/事件条目，共 410 条记录）的完整元数据（模型名、机构、发布年月、国别、开源/闭源、参数规模、上下文窗口、关键技术点与历史意义）。
+  - `data/timeline.js`、`data/snapshots.js` & `data/company-profiles.js`：适配浏览器本地离线运行的轻量数据载体。
+  - `data/snapshots.json`：时代观点封存与后日复盘档案（支撑网页“🕰️ 时光胶囊”视图）。
   - `data/company-profiles.json`：39 家全球顶尖大模型研发机构与企业的战略定位、算力集群与产品矩阵。
-- **可视化时间线交互界面**：
-  - `index.html`（根目录直出，直接支持 GitHub Pages）与 `visualizer/index.html`。
-  - **18 种技术范式筛选**：基础理论 (Foundation)、稠密基座 (Dense)、混合专家 (MoE)、深度推理 (Reasoning)、System 1 纯决策 (Jev)、原生多模态 (Multimodal)、智能体/工具 (Agent/MCP)、代码专精、文生视频、图像生成、语音音频、具身智能、世界模型、极致效率端侧 (SLM)、垂直特化 (Science/Bio)、向量检索 (Embedding)、安全与对齐、算力基础设施。
-  - **国别与授权过滤**：中国 (CN) / 美国 (US) / 欧洲 (EU) / 其他，以及开源权重、专有闭源、协议论文三类授权属性交叉分析。
-  - **高效探索交互**：支持年份快速跳转导航、时间正序/最新优先一键切换、实时匹配计数、全文实时检索（按 `/` 快捷聚焦）与技术标签点击联动过滤。
+- **可视化交互界面**（`index.html` 与 `visualizer/index.html`）：
+  - **三大浏览视图**：**🍱 紧凑网格（默认）**、**📜 经典时间轴** 与 **🏢 39 家机构图谱**，支持一键切换；
+  - **年份智能手风琴**：按年份分组折叠/展开（默认聚焦最新年份，搜索与筛选自动展开匹配年份），彻底解决长列表冗长难扫问题；
+  - **18 种技术范式 + 国别 + 授权多维交叉筛选**、**时光胶囊观点回溯弹窗**、按 `/` 快捷检索与一键点击标签联动。
 
 ### 运行方式
 - **GitHub Pages 在线访问**：[https://translationsacrifice.github.io/llm-evolution-timeline/](https://translationsacrifice.github.io/llm-evolution-timeline/)
