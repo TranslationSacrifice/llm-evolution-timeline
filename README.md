@@ -3,7 +3,7 @@
 > **从 2017 年 Transformer 与 2018 年 GPT-1 起源，全面梳理全球大模型技术脉络、中美科技企业竞争格局、开源与闭源博弈、智能体 MCP 生态及未来智能范式展望（覆盖至 2026 年底）。**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Tracked Models: 335+](https://img.shields.io/badge/Tracked%20Models-335%2B-blueviolet.svg)](#-交互式时间线与数据资产)
+[![Tracked Models: 331+](https://img.shields.io/badge/Tracked%20Models-331%2B-blueviolet.svg)](#-交互式时间线与数据资产)
 [![Total Entries: 410](https://img.shields.io/badge/Total%20Entries-410-success.svg)](#-交互式时间线与数据资产)
 [![Awesome](https://awesome.re/badge.svg)](https://github.com)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -12,7 +12,7 @@
 
 ## 📖 项目定位与导读
 
-本项目系统梳理了从 2017 年至今大语言模型（LLM）领域的全景发展脉络。全书分为**十一章深度专题**、**一套收录 335 个关键模型（另含 75 条架构、基础设施、产品与协议条目，共 410 条记录）的结构化历史数据库**、**一套“只追加不覆写”的时代观点时光胶囊档案**，以及一个**支持 GitHub Pages 与开箱即用的前端可视化交互系统（支持多列紧凑网格、可折叠年份时间轴与 39 家机构谱系视图）**。
+本项目系统梳理了从 2017 年至今大语言模型（LLM）领域的全景发展脉络。全书分为**十一章深度专题**、**一套收录 331 个关键模型（另含 79 条架构、基础设施、产品与协议条目，共 410 条记录）的结构化历史数据库**、**一套“只追加不覆写”的时代观点时光胶囊档案**，以及一个**支持 GitHub Pages 与开箱即用的前端可视化交互系统（支持多列紧凑网格、可折叠年份时间轴与 39 家机构谱系视图）**。
 
 ### 核心亮点
 - **四层立体结构**：清晰划分“模型家族 (model)”、“架构与算法 (architecture)”、“推理基础设施 (infrastructure)”与“产品协议 (product/protocol)”。
@@ -195,11 +195,11 @@ Grok-0 (2023.07) ──> Grok-1 (2023.11 / 2024.03 开源 314B 稀疏 MoE, Apach
 | [第四章：寒武纪大爆发与搜索战 (2023)](docs/04-cambrian-explosion-2023.md) | GPT-4, LLaMA 1/2, New Bing, Bard, Phi, ChatGLM, 文心, 通义 | 搜索入口白刃战、Prometheus RAG、万亿 MoE、小模型 SLM、百模大战 |
 | [第五章：架构能效与长上下文 (2023末-2024中)](docs/05-moe-long-context-efficiency.md) | Gemini 1.5, GPT-4o, Claude 3.5, LLaMA 3.1, DeepSeek-V2 | 百万 Token 大海捞针、端到端语音交互、MLA 低显存压缩与降本 |
 | [第六章：深度推理与后训练强化 (2024末-2025)](docs/06-reasoning-and-o1-r1-era.md) | OpenAI o1/o3, DeepSeek-V3, DeepSeek-R1, QwQ | 数据墙危机、Test-Time Compute 慢思考、GRPO 与纯 RL 顿悟涌现 |
-| [第七章：中美双雄与开源/闭源演进矩阵](docs/07-us-cn-and-open-closed-matrix.md) | 中美欧企业战略阵型、21家科技公司全景矩阵 | 算力供给差异下的系统工程突破、代差收敛周期、私有化落地 |
+| [第七章：中美双雄与开源/闭源演进矩阵](docs/07-us-cn-and-open-closed-matrix.md) | 中美欧企业战略阵型、39 家机构档案（含 15 家深度演化拆解） | 算力供给差异下的系统工程突破、代差收敛周期、私有化落地 |
 | [第八章：未来展望与未解挑战](docs/08-future-horizons-and-challenges.md) | SSM/Mamba, 具身智能, 世界模型, 能源墙 | 后 Transformer 骨干网络、通用工具协议、物理模拟与合成数据陷阱 |
 | [第九章：前沿裂变与范式重构 (2025-2026)](docs/09-frontier-2025-2026-and-system1-decision.md) | GPT-5/6, Claude 5/Mythos, Gemini 4 (Argon/Carbon/Hydrogen/Neon), Gemma 4 31B, Muse Spark/Glimmer, Qwen3.8-27B, Nemotron 3.5 Super VL, Inkling 2 Mini, Jev, Decision 3.0, 具身/世界模型 | 旗舰内生统一、Gemini 4化学元素矩阵、Meta闭源转向与端侧开源、Jev“智能 if 语句”决策模型破局、具身控制与世界仿真分流 |
 | [第十章：智能体、MCP 与工具生态演进史](docs/10-agent-mcp-and-tools-ecosystem.md) | Codex, Copilot, Cline, Nous Hermes 3, CodeGeeX, 通义灵码, 文心快码, Devin, Cursor, Trae, Claude Code, OpenCode, Pi, oh-my-pi, Factory Droid, OpenClaw, DeepSeek Harness, Google Antigravity, MCP, A2A | 从单步代码补全到完全自主软件工程、AI-Native IDE、终端极简 CLI / TUI 智能体、解耦式 Agent Harness 运行时与分布式多智能体协同平台 |
-| [第十一章：时光胶囊与时代观点档案](docs/11-time-capsule-and-verdicts.md) | 2023–2024 历史预言复盘、2026-12 六大待验证预言 | **只追加不覆写**的时代现场切片：封存当下主流判断与争议（Looped Transformer、System 1、Harness 寿命、Sim-RL），供未来逐年验证对照 |
+| [第十一章：时光胶囊与时代观点档案](docs/11-time-capsule-and-verdicts.md) | 2023–2024 历史预言复盘、2026-12 八大待验证预言 | **只追加不覆写**的时代现场切片：封存当下主流判断与争议（Looped Transformer、System 1、Harness 寿命、Sim-RL），供未来逐年验证对照 |
 
 ---
 
@@ -274,7 +274,7 @@ Grok-0 (2023.07) ──> Grok-1 (2023.11 / 2024.03 开源 314B 稀疏 MoE, Apach
 仓库提供完整、结构化的大模型历史数据库与开箱即用的前端交互式系统：
 
 - **结构化历史数据**（字段定义见 `data/schema.md`，校验脚本 `tools/validate.py`）：
-  - `data/timeline.json`：收录 335 个关键模型（另含 75 条架构、底层基础设施、产品与协议/事件条目，共 410 条记录）的完整元数据（模型名、机构、发布年月、国别、开源/闭源、参数规模、上下文窗口、关键技术点与历史意义）。
+  - `data/timeline.json`：收录 331 个关键模型（另含 79 条架构、底层基础设施、产品与协议/事件条目，共 410 条记录）的完整元数据（模型名、机构、发布年月、国别、开源/闭源、参数规模、上下文窗口、关键技术点与历史意义）。
   - `data/timeline.js`、`data/snapshots.js` & `data/company-profiles.js`：适配浏览器本地离线运行的轻量数据载体。
   - `data/snapshots.json`：时代观点封存与后日复盘档案（支撑网页“🕰️ 时光胶囊”视图）。
   - `data/company-profiles.json`：39 家全球顶尖大模型研发机构与企业的战略定位、算力集群与产品矩阵。

@@ -39,7 +39,7 @@ def main() -> int:
             if current != content:
                 print(f"{os.path.relpath(jsp, ROOT)} 与 {os.path.relpath(jp, ROOT)} 不同步，请运行 python tools/build_timeline_js.py")
                 return 1
-        print("timeline.js 与 snapshots.js 均已是最新")
+        print("timeline.js、snapshots.js 与 company-profiles.js 均已是最新")
         return 0
 
     for jp, jsp, var_name in targets:

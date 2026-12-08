@@ -425,7 +425,7 @@
     if (yearNavRow) yearNavRow.style.display = 'none';
     if (!wrap) return;
 
-    wrap.innerHTML = '<div class="empty-state">正在加载 39 家机构档案…</div>';
+    wrap.innerHTML = '<div class="empty-state">正在加载机构档案…</div>';
     loadCompanies().then(function (profiles) {
       var filtered = profiles.filter(function (p) {
         if (state.country !== 'all') {

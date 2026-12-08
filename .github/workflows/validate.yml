@@ -6,18 +6,28 @@ on:
   pull_request:
 
 jobs:
-  data:
+  data-and-frontend:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      # 结构 / 枚举 / 排序 / docLink 是否存在的校验都在 validate.py 里
-      - name: 校验数据结构与枚举
-        run: python tools/validate.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
 
-      - name: 校验 timeline.js 与 timeline.json 同步
+      - name: 校验数据结构、枚举同步、文档计数与时光胶囊 Append-Only
+        run: python tools/validate.py --strict --check-append-only
+
+      - name: 校验 .js 产物与 .json 同步
         run: python tools/build_timeline_js.py --check
+
+      - name: 前端语法检查与零依赖单元测试
+        run: |
+          node --check assets/app.js
+          node --test tests/frontend.test.mjs
