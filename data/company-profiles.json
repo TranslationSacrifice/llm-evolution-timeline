@@ -18,7 +18,7 @@
       "GPT-4.1",
       "GPT-5 (大一统内生推理)",
       "GPT-5.6 (Luna/Terra/Sol)",
-      "GPT-6 / 6.1 / 6.2 (Astra/Sol/Cyber)",
+      "GPT-6 / 6.1 / 6.2 / 6.3 Astra",
       "GPT Image 2.6 (Flare / Sunburst)",
       "gpt-oss-20b/120b",
       "Sora 2",
@@ -50,7 +50,8 @@
       "Gemini 1.0/1.5/2.0/2.5",
       "Gemini 3 Pro / Deep Think",
       "Gemini 4 (Hydrogen/Carbon/Argon/Neon)",
-      "Gemma 1/2/3/3n/4",
+      "Gemma 1/2/3/3n/4 & MedGemma 2",
+      "Nano Banana 3 & Gemini Transcribe 1",
       "AlphaFold 2/3",
       "AlphaProof / AlphaGeometry (IMO 银牌)",
       "AlphaProteo / AlphaChip",
@@ -111,7 +112,7 @@
       "Llama 4 (Scout/Maverick/Behemoth)",
       "SAM / SAM 2",
       "ImageBind / SeamlessM4T",
-      "Muse Spark / Glimmer / Wonder / Ember"
+      "Muse Spark / Glimmer / Wonder / Ember 1.1"
     ],
     "coreStrengths": "开源基础设施事实标准提供者、极高质量海量预训练、400B+ 超大尺寸开源攻坚、全球社区繁荣度、2026 开启开源与商业闭源双轨路线分化",
     "computeEcosystem": "NVIDIA H100 万卡分布式训练集群 (最高超 24,000 张 GPU 单一集群)",
@@ -166,7 +167,8 @@
       "DeepSeek-V3",
       "DeepSeek-R1 / R1-Zero",
       "DeepSeek-V4 (Flash / Pro)",
-      "V4.1-Flash (MIT 宽松许可)"
+      "V4.1-Flash (MIT 宽松许可)",
+      "DeepInfer (昇腾生产级推理引擎)"
     ],
     "coreStrengths": "第一性原理架构重构、MLA 压缩显存 93.3%、DeepSeekMoE 细粒度路由、FP8 全流程训练、纯 RL 顿悟涌现、极致性价比",
     "computeEcosystem": "中等规模 NVIDIA H800 集群 (工程极致调优，突破算力外部限制)",
@@ -195,6 +197,7 @@
       "Qwen3-Coder (Agentic 编码)",
       "Qwen4-Max (2.4T MoE + 328B N-gram 旗舰)",
       "Qwen4-35B-A3B (3B 激活 Apache 2.0 开源)",
+      "HappyWan (Wan 4.0 · 45秒视频)",
       "通义灵码 (TONGYI Lingma)"
     ],
     "coreStrengths": "全球尺寸覆盖最全的开源模型库、18T 顶级多语言清洗语料、代码与数学专业基座标杆、阿里云全球算力支撑",
@@ -328,7 +331,8 @@
       "Mixtral 8x7B",
       "Mixtral 8x22B",
       "Mistral Large",
-      "Codestral"
+      "Codestral",
+      "Mistral Large 4 / Small 4 & Crashtral"
     ],
     "coreStrengths": "欧洲 AI 希望之星、稀疏 MoE 架构先行者、SWA 滑动窗口注意力、极高能效比与严谨工程规范",
     "computeEcosystem": "欧洲超算中心与 Snowflake / 微软 Azure 全球云伙伴",
@@ -364,7 +368,7 @@
       "Grok-2 / 2 mini (LMSYS 前列 + FLUX 绘图)",
       "Grok 3 (Colossus 10万卡超算预训练 + DeepSearch)",
       "Grok 4 / 4 Fast (2M 上下文与 Agentic 工具调用)",
-      "Grok 4.6 (low-xhigh 四档算力自适应推理)"
+      "Grok 4.6 / 4.7 (500K 编码与自验证主力)"
     ],
     "coreStrengths": "算力暴力美学、田纳西孟菲斯 Colossus 10万+ GPU 单一超算集群、X (Twitter) 独家实时全球数据流、强悍终端执行与 $2/$6 极致性价比",
     "computeEcosystem": "全球最大规模物理 GPU 集群之一 (Colossus 100k H100/H200/B200 超算)",
@@ -386,6 +390,7 @@
       "Command R / R+ (企业级 RAG 旗舰)",
       "Command A (111B 企业级 MoE)",
       "Aya 23 / Aya Expanse (多语言开源标杆)",
+      "Cohere Transcribe 2.0 / Nano (Apache 2.0 语音)",
       "Embed v3 / Rerank"
     ],
     "coreStrengths": "专注企业级可信 RAG、高准确率文档引用、私有化多云部署 (AWS/GCP/OCI)、卓越的多语言跨文化理解",
@@ -482,7 +487,8 @@
       "MiniMax M2 (回归 Full Attention)",
       "海螺 AI (Video-01 / 02)",
       "MiniMax M3 / M3.1-Flash / H3-Image",
-      "MiniMax M4 (2.74T-A66B 多模态 MoE)"
+      "MiniMax M4 (2.74T-A66B 多模态 MoE)",
+      "MFlashKV (SSD KV-Cache 加速)"
     ],
     "coreStrengths": "自研 MoE 架构先锋、Lightning Attention 4M 上下文探索、高拟真语音合成与海螺文生视频",
     "computeEcosystem": "异构算力集群与公有云协同",

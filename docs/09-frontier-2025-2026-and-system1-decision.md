@@ -37,8 +37,8 @@ graph TD
   - **Luna**：轻量高频档，针对低延迟日常会话与简单任务；
   - **Terra**：主力均衡档，兼顾深度代码构建与复杂知识分析；
   - **Sol**：顶级超算档，专供科学定理证明、跨学科突破与复杂多智能体编排。
-- **GPT-6 / GPT-6.1 / GPT-6.2 (2026.09 - 12)**：
-  - 延续 Astra / Terra / Sol 架构分层；**GPT-6.2 Astra & Sol（2026.11.17）** 引入 105 万上下文，显著提升法律/金融/会计模板遵循度与输出 Token 效率，刷新 Terminal-Bench-Science 与 ARC-AGI-2 记录；**GPT-6.2 Cyber（2026.12.01 AWS re:Invent）** 接入 Amazon Bedrock 与 AWS Continuum 深化网络安全攻防；**GPT Image 2.6（Flare / Sunburst，2026.11.04）** 实现 SVG 矢量导出、GIF 动图与涂鸦局部编辑。
+- **GPT-6 / GPT-6.1 / GPT-6.2 / GPT-6.3 Astra (2026.09 - 12)**：
+  - 延续 Astra / Terra / Sol 架构分层；**GPT-6.2 Astra & Sol（2026.11.17）** 引入 105 万上下文，刷新 Terminal-Bench-Science 与 ARC-AGI-2 记录；**GPT-6.2 Cyber（2026.12.01）** 接入 Amazon Bedrock 深化网络安全攻防；**GPT Image 2.6（Flare / Sunburst，2026.11.04）** 实现 SVG 矢量导出、GIF 动图与涂鸦局部编辑；**GPT-6.3 Astra（2026.12.11）** 首次赋予 Astra 系列原生音视频流理解并引入长程 Persistent 模式（Terminal-Bench 4.1 达 67.3%），同日 OpenAI 下线 GPT-5 与 o3 旧 API。
 
 ### 1.2 Anthropic：编码统治力、自适应思考与 Claude 5 体系
 
@@ -53,7 +53,7 @@ graph TD
 - **Claude 5.x 细化矩阵 (2026 下半年)**：
   - **Opus 4.7（2026.04）/ Opus 4.8（2026.05）**：Claude 5 前夕的 4.x 收官迭代，正式开启 1M 上下文并强化 ASL-3 长程自主执行；
   - **Opus 5.5 / Sonnet 5.5（2026.09）/ Haiku 5.5（2026.10）**：覆盖端侧极速响应到重载 Agentic 决策；
-  - **Fable 5.2 / Mythos 5.2（2026.11.09）**：Fable 5.2 面向公众并内置高风险域降级，Mythos 5.2 继续走受限访问；**Claude Ship & Claude Design（2026.11.23–24）** 进一步将代码审查与原型生成纳入自动化协同流水线。
+  - **Fable 5.2 / Mythos 5.2（2026.11.09）**：Fable 5.2 面向公众并内置高风险域降级，Mythos 5.2 继续走受限访问；**Claude Ship & Claude Design（2026.11.23–24）** 进一步将代码审查与原型生成纳入自动化协同流水线；**12 月 10 日 Anthropic 更新前沿风险报告披露未公开内部模型 Model 7 已触发自动化研发（Automated R&D）安全阈值**，暂缓下一代预训练并发表递归自改进经济论文。
 
 ### 1.3 Google DeepMind：Gemini 3/4 与全模态流式交互
 
@@ -65,8 +65,8 @@ graph TD
     - **Gemini 4 Carbon（2026-11-10 官方 Model Card）**：重型高算力旗舰，专攻最困难的多步骤长程推演与跨领域验证；
     - **Gemini 4 Hydrogen（2026-11-12 官方 Model Card）**：极致轻量与超低延迟模型，首创毫秒级原生流式多模态，服务于高并发 API 与边缘端侧；
     - **Gemini 4 Neon（2026-11-18）**：前沿代码与高阶分析智能体，介于 Carbon 与 Hydrogen 之间。具备 1M 上下文，支持 Low / Medium / High / XHigh 四档自适应动态思考（Adaptive Thinking），原生深度集成入 Google Antigravity、Gemini API 与企业开发套件。
-- **Gemini Omni & Gemini Omni 1.2 Flash (2026.05 - 11)**：
-  - 任意模态输入生成视频的原生全模态模型；**Gemini Omni 1.2 Flash（2026.11.05 正式 GA）** 支持最长 15 秒 4K 原生配音视频生成、对话式多轮局部编辑与跨镜头主体一致性，API 单价直降 30%。
+- **Gemini Omni & 12 月多模态工具矩阵 (2026.05 - 12)**：
+  - **Gemini Omni 1.2 Flash（2026.11.05）** 支持最长 15 秒 4K 原生配音视频生成；**Nano Banana 3（2026.12.08）** 将图像编辑推进至对象隔离、自动图层拆解、透明背景与可编辑 SVG；**Gemini Transcribe 1 / Live 1（2026.12.10）** 支持单次 8 小时批处理与 8kHz 嘈杂电话实时转写。
 
 ### 1.4 Meta 的路线大转向：从开源领袖到 Muse Spark 闭源商业化
 
@@ -87,13 +87,13 @@ graph TD
 1. **Llama 4 Scout / Maverick (2025 - 2026)**：
    - 维持开放权重传统，作为开源社区抵抗商业闭源大厂的顶梁柱；
 2. **路线转向：Muse Spark / Wonder / Ember (2026.04 - 11)**：
-   - 作为 Llama 5 原定继任项目，Meta 核心层基于算力摊销、资本回报率（ROI）与前沿对齐安全的综合考量，**把旗舰线转向闭源专有商业化 API**。代号 Avocado 在 2025-12 至 2026-03 的媒体报道中广泛出现，最终以 **Muse Spark** 之名发布；后续扩展出 **Muse Wonder**（重载推演）与 **Muse Ember（2026.11.09）**（$0.10/$0.50 per 1M tokens 的极低成本子智能体高频执行层）；
+   - 作为 Llama 5 原定继任项目，Meta 核心层基于算力摊销、资本回报率（ROI）与前沿对齐安全的综合考量，**把旗舰线转向闭源专有商业化 API**。代号 Avocado 最终以 **Muse Spark** 之名发布；后续扩展出 **Muse Wonder**（重载推演）与 **Muse Ember 1.0/1.1（2026.11 - 12.08）**（1.1 版 1M 上下文均价统一降至 $0.07/$0.35 每百万 Token 并取消长文本溢价）；
    - 同时保留了由 Superintelligence Labs 开源的端侧 **Muse Glimmer（30B, Apache 2.0）** 作为端侧开源探索分支。
 
 ### 1.5 xAI、阿里通义与月之暗面 (2026 年底最新迭代)
 
-- **xAI Grok 4.5 / 4.6（2026.07 - 08）**：
-  - 基于孟菲斯持续扩容的超算中心，提供 `low / medium / high / xhigh` 四档显式推理计算开关，在终端 Agentic 自动化操作（CLI / OS 自动化执行）上具备极强统治力。
+- **xAI Grok 4.5 / 4.6 / 4.7（2026.07 - 09）**：
+  - 基于孟菲斯持续扩容的超算中心，提供 `low / medium / high / xhigh` 四档显式推理计算开关；**Grok 4.7（2026.09.21）** 引入 500K 上下文与自我验证纠错，截至 12 月仍是 xAI 在编码与 Agent 工作流中的主力商用版本。
 - **阿里巴巴 Qwen4-Max（2026.11.16）与 Qwen4-35B-A3B（2026.12.04）**：
   - **Qwen4-Max** 采用 2.4T 稀疏 MoE 骨干 + 328B N-gram 嵌入架构，单步激活仅 71B（较 Qwen3.8-Max 减少约 25%），支持 1M 全模态上下文，长任务成本降 60%；**Qwen4-35B-A3B** 作为 Qwen4 世代首个 Apache 2.0 开源权重模型，激活仅 **3B** 参数即提供原生文本/图像/视频三模态与 1M 上下文，单张消费级 GPU 即可运行。
 - **MiniMax M4（2026.12.03）**：
@@ -226,7 +226,8 @@ Decision 3.0 系列。但流传较广的若干轻量型号名——`Laya`、`Dif
 
 ### 4.2 医疗、金融与细分设计小特化
 
-- **医疗特化**：以 **Meditron** 等为代表，结合循证医学指南与真实临床病历开展多阶段对齐微调；
+- **医疗与生物计算**：**Meditron** 等多阶段循证微调模型之外，Google 于 **2026 年 12 月 3 日发布基于 Gemma 4 的 MedGemma 2（26B MoE / E4B）**，支持医疗工具调用、多步临床推理与离线端侧部署；
+- **工业物理与语音特化**：Mistral AI 于 **2026 年 12 月 10 日推出首款碰撞动力学物理基础模型 Crashtral**；Cohere Labs 于 **12 月 7 日以 Apache 2.0 开源 Transcribe 2.0（2B）与 Nano（450M）**（NVIDIA 同期推出 2GB 端侧语音助手模型 **Nemotron 3.5 Bolt**）；
 - **金融特化**：**FinGPT** 持续深耕量化时序情感抽取、金融图谱推理与多因子投资逻辑审计；
 - **小特化潮流（Small Specialized Models）**：
   - **VibeThinker (WeiboAI)** 与 **AesCoder**（利用 GRPO 强化学习针对 Web 界面视觉美感与前端工程代码开展专项优化），代表了 2025-2026 年利用后训练技术打造“小而美、领域天花板”的鲜明技术流派。
@@ -281,7 +282,7 @@ Decision 3.0 系列。但流传较广的若干轻量型号名——`Laya`、`Dif
 - **专业影视与消费社交阵营**：
   - **Runway Gen-4.5 / Aleph**：专攻分镜一致性与专业影视级精准局部重绘（Inpainting）；
   - **Pika 2.5**：主打 5 秒极速渲染与病毒式社交特效；
-  - **中国视频模型梯队**：快手 **可灵 (Kling 3.0)**、MiniMax **海螺 (Hailuo 02)**、阿里 **万相 (Wan 2.7)** 与字节跳动 **即梦 AI** 在运镜控制、物理刚体运动与人物面部真实度上在全球消费市场稳居领先席位；
+  - **中国视频模型梯队**：快手 **可灵 (Kling 3.0)**、MiniMax **海螺 (Hailuo 02)**、阿里 **万相 / HappyWan（Wan 4.0，2026.12 率先支持 45 秒单次 1080p 直出与 70 路多模态参考）** 与字节跳动 **即梦 AI** 在运镜控制、物理刚体运动与人物面部真实度上稳居全球前列；
   - **Google Veo 3.1 & Gemini Omni**：融合 YouTube 高清多模态语料，推动多模态实时交互创作。
 
 ---
