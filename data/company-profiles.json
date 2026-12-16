@@ -167,7 +167,7 @@
       "DeepSeek-V3",
       "DeepSeek-R1 / R1-Zero",
       "DeepSeek-V4 (Flash / Pro)",
-      "V4.1-Flash (MIT 宽松许可)",
+      "V4.1-Flash / 1214 (GPU+昇腾联合训练)",
       "DeepInfer (昇腾生产级推理引擎)"
     ],
     "coreStrengths": "第一性原理架构重构、MLA 压缩显存 93.3%、DeepSeekMoE 细粒度路由、FP8 全流程训练、纯 RL 顿悟涌现、极致性价比",
@@ -288,7 +288,7 @@
       "豆包 2.1 Pro (2026-06, 编程与复杂 Agent 质变)",
       "Seed-TTS 2.0 (亚秒级拟真语音合成)",
       "Seedream 5.0 (豆包文生图底座)",
-      "Seedance 2.0 (多镜头电影级视频生成)",
+      "Seedance 2.0 / 2.6 (45秒原生4K视频生成)",
       "Trae (AI-Native IDE)",
       "扣子 / Coze (Agent 编排平台)",
       "豆包代码 MarsCode"
@@ -598,6 +598,7 @@
       "Olmo Hybrid (混合线性架构)",
       "DR Tulu 2 (4B 开源深度研究智能体)",
       "Molmo 3 (4B/8B 3D 空间感知开源 VLM)",
+      "MolmoWeb2 (4B/9B/27B 开源网页智能体)",
       "Dolma (3T 开放数据集)"
     ],
     "coreStrengths": "全网唯一坚持科学研究全链路‘真开源’的灯塔机构，为学术界提供可验证、可审计的大模型科学实验范本",

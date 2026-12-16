@@ -100,8 +100,10 @@ graph TD
   - 2.74T 总参数 / 66B 激活的原生多模态 MoE（1M 上下文），支持深度思考与工具调用输出，计划分阶段开放权重。
 - **Phancy Phai-A1-35B-1M（2026.11.18）**：
   - 基于 Qwen3.6-35B-A3B，全流程在**华为昇腾 NPU** 上通过 4000 沙盒环境完成 GRPO 强化学习与 1M 上下文扩展（Apache 2.0 开源），成为纯国产算力后训练推理代码智能体代表。
-- **Allen AI Molmo 3（2026.12.03）与 Salesforce SOV-Omni-1-Mini（2026.12.03）**：
-  - 均以 Apache 2.0 开源：**Molmo 3 (4B/8B)** 将度量深度、表面法线与跨视角 3D 空间追踪引入开源 VLM；**SOV-Omni-1-Mini (31.4B)** 将 Whisper 与 Gemma 4 31B 融为语音原生 Speech-to-Action 模型，登顶 τ-Voice 2.0 开源榜首。
+- **Allen AI Molmo 3 / MolmoWeb2（2026.12.02–03）与 Salesforce SOV-Omni-1-Mini（2026.12.03）**：
+  - 均以 Apache 2.0 开源：**Molmo 3 (4B/8B)** 将度量深度、表面法线与跨视角 3D 空间追踪引入开源 VLM；**MolmoWeb2 (4B/9B/27B)** 基于 Qwen3.5 轨迹与 GRPO 强化学习打造 262K 网页智能体；**SOV-Omni-1-Mini (31.4B)** 将 Whisper 与 Gemma 4 31B 融为语音原生 Speech-to-Action 模型，登顶 τ-Voice 2.0 开源榜首。
+- **DeepSeek-V4.1-Flash-1214（2026.12.14）与 Fish Audio Realtime1-Mini（2026.12.14）**：
+  - DeepSeek 以 MIT 协议开源 **V4.1-Flash-1214（763B-A8B/16B CED MoE / 1M 上下文）**，首次公开确认采用 NVIDIA GPU 与华为昇腾 950DT 联合训练；**Realtime1-Mini（35B-A3B MoE + 4.86B ATD）** 将 262K 上下文全双工实时打断语音能力推向开源社区。
 - **智谱 GLM-5.4（2026.11.23）**：
   - 引入全新权重共享循环迭代架构（**Loop Transformer**），以约 750B 实体参数基座实现媲美 2T–3T 模型的通用编程与深度推理，与同期开源的 Inkling 2 Mini 共同引爆循环深度计算浪潮。
 - **月之暗面 Kimi K3 / K3.1 Pro（2026.07 - 11）**：
@@ -197,8 +199,8 @@ Decision 3.0 系列。但流传较广的若干轻量型号名——`Laya`、`Dif
 `Bespoke Nimble`、`SemIf`、`THX-01`、`One Gemma`——在公开检索与本地 Wikipedia 语料中
 均未找到痕迹，本仓库暂不收录，列此待证（欢迎补充一手来源后恢复）。
 
-1. **开源对应物：Decision 3.0 系列（vLLM Semantic Router，2026.10）**：
-   - 覆盖 d3 / d3-flash / d3-mini 等尺寸，权重开源于 Hugging Face；
+1. **开源对应物：Decision 3.0 系列（vLLM Semantic Router，2026.10）与 NVIDIA Nemotron 3.5 Decision（2026.12.15）**：
+   - Decision 3.0 覆盖 d3 / d3-flash / d3-mini 等尺寸；NVIDIA 于 12 月 15 日以 OpenMDW 1.1 协议开源 **Nemotron 3.5 Decision (8.49B / 128K 上下文)**，专攻智能体高速工具选择与路由分流，刷新 10B 以下决策模型榜首；
    - 定位与 Jev 一致：把"该调哪个工具 / 该走哪个分支"从通用 LLM 中剥离，交给更小、更确定、更低延迟的模型完成。
 2. **设计取向收敛**：非自回归单步输出、强类型枚举、校准置信度——这三条正在成为"决策模型"的事实标准。
 
@@ -227,7 +229,7 @@ Decision 3.0 系列。但流传较广的若干轻量型号名——`Laya`、`Dif
 ### 4.2 医疗、金融与细分设计小特化
 
 - **医疗与生物计算**：**Meditron** 等多阶段循证微调模型之外，Google 于 **2026 年 12 月 3 日发布基于 Gemma 4 的 MedGemma 2（26B MoE / E4B）**，支持医疗工具调用、多步临床推理与离线端侧部署；
-- **工业物理与语音特化**：Mistral AI 于 **2026 年 12 月 10 日推出首款碰撞动力学物理基础模型 Crashtral**；Cohere Labs 于 **12 月 7 日以 Apache 2.0 开源 Transcribe 2.0（2B）与 Nano（450M）**（NVIDIA 同期推出 2GB 端侧语音助手模型 **Nemotron 3.5 Bolt**）；
+- **工业物理、结构化表格与语音特化**：Mistral AI 于 **2026 年 12 月 10 日推出首款碰撞动力学物理基础模型 Crashtral**；NVIDIA 联合 Kumo.AI 于 **12 月 15 日开源表格语言预测模型 Kumo-Labs TLP**（将表格基础模型编码器原生融入 Nemotron 3 Nano 4B）；Cohere Labs 于 **12 月 7 日以 Apache 2.0 开源 Transcribe 2.0（2B）与 Nano（450M）**（NVIDIA 同期推出 2GB 端侧语音助手模型 **Nemotron 3.5 Bolt**）；
 - **金融特化**：**FinGPT** 持续深耕量化时序情感抽取、金融图谱推理与多因子投资逻辑审计；
 - **小特化潮流（Small Specialized Models）**：
   - **VibeThinker (WeiboAI)** 与 **AesCoder**（利用 GRPO 强化学习针对 Web 界面视觉美感与前端工程代码开展专项优化），代表了 2025-2026 年利用后训练技术打造“小而美、领域天花板”的鲜明技术流派。
@@ -282,7 +284,7 @@ Decision 3.0 系列。但流传较广的若干轻量型号名——`Laya`、`Dif
 - **专业影视与消费社交阵营**：
   - **Runway Gen-4.5 / Aleph**：专攻分镜一致性与专业影视级精准局部重绘（Inpainting）；
   - **Pika 2.5**：主打 5 秒极速渲染与病毒式社交特效；
-  - **中国视频模型梯队**：快手 **可灵 (Kling 3.0)**、MiniMax **海螺 (Hailuo 02)**、阿里 **万相 / HappyWan（Wan 4.0，2026.12 率先支持 45 秒单次 1080p 直出与 70 路多模态参考）** 与字节跳动 **即梦 AI** 在运镜控制、物理刚体运动与人物面部真实度上稳居全球前列；
+  - **中国视频模型梯队**：快手 **可灵 (Kling 3.0)**、MiniMax **海螺 (Hailuo 02)**、阿里 **万相 / HappyWan（Wan 4.0，2026.12 率先支持 45 秒单次 1080p 直出）** 与字节跳动 **即梦 AI / Seedance 2.6（2026.12.16 FORCE 大会发布，旗舰版支持原生 4K 与 45 秒长镜头、70 项图文音视频多模态参考）** 在运镜控制、物理刚体运动与人物面部真实度上稳居全球前列；
   - **Google Veo 3.1 & Gemini Omni**：融合 YouTube 高清多模态语料，推动多模态实时交互创作。
 
 ---
