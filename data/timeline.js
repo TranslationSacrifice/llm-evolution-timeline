@@ -46,6 +46,29 @@ window.TIMELINE_DATA = [
     "era": "范式奠基 2017–2019"
   },
   {
+    "id": "openai-five-2018",
+    "date": "2018-06",
+    "name": "OpenAI Five (Dota 2 强化学习系统)",
+    "company": "OpenAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Research",
+    "licenseType": "closed",
+    "entryType": "architecture",
+    "category": "Foundation",
+    "parameters": "N/A",
+    "contextWindow": "N/A",
+    "highlight": "大规模分布式自博弈 PPO 强化学习系统，利用 Rapid 框架在 5v5 复杂不完全信息长程博弈 Dota 2 中击败世界冠军战队，为后续大规模 RLHF 与推理强化训练积累关键工程经验。",
+    "keyTech": [
+      "Distributed PPO",
+      "Self-Play RL",
+      "Long-Horizon Planning",
+      "Multi-Agent"
+    ],
+    "source": "https://openai.com/index/openai-five/",
+    "era": "范式奠基 2017–2019"
+  },
+  {
     "id": "bert-2018",
     "date": "2018-10",
     "name": "BERT (Bidirectional Encoder Representations)",
@@ -131,6 +154,29 @@ window.TIMELINE_DATA = [
       "Pre-training Dynamics"
     ],
     "docLink": "docs/02-scaling-laws-and-gpt3.md",
+    "era": "尺度定律与对齐 2020–2022"
+  },
+  {
+    "id": "jukebox-2020",
+    "date": "2020-04",
+    "name": "OpenAI Jukebox (原始音频音乐生成)",
+    "company": "OpenAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Open Source (MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "语音 / 音频",
+    "parameters": "5B (Top-level VQ-VAE)",
+    "contextWindow": "连续原始音频序列",
+    "highlight": "分层 VQ-VAE + 稀疏 Transformer 音乐生成模型，直接从原始波形生成带歌词演唱与多种风格的完整乐曲，开启端到端原始音频生成先河。",
+    "keyTech": [
+      "VQ-VAE",
+      "Raw Audio Generation",
+      "Sparse Transformer",
+      "Singing Synthesis"
+    ],
+    "source": "https://openai.com/index/jukebox/",
     "era": "尺度定律与对齐 2020–2022"
   },
   {
@@ -367,6 +413,30 @@ window.TIMELINE_DATA = [
       "Fill-in-the-Middle",
       "Copilot Engine"
     ],
+    "era": "尺度定律与对齐 2020–2022"
+  },
+  {
+    "id": "triton-2021",
+    "date": "2021-07",
+    "name": "OpenAI Triton (开源 GPU Kernel 语言)",
+    "company": "OpenAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Open Source (MIT)",
+    "licenseType": "open",
+    "entryType": "infrastructure",
+    "category": "Infrastructure",
+    "parameters": "N/A",
+    "contextWindow": "N/A",
+    "highlight": "开源类 Python GPU 编程语言与编译器，让研究者无需编写复杂 CUDA C++ 即可生成媲美手写优化的块级（Tile-level）算子，后成为 PyTorch 2.0 torch.compile 与现代推理栈核心底座。",
+    "keyTech": [
+      "GPU Compiler",
+      "Tile-level Kernel",
+      "PyTorch 2.0 Backend",
+      "MIT License"
+    ],
+    "source": "https://openai.com/index/introducing-triton/",
+    "docLink": "docs/02-scaling-laws-and-gpt3.md",
     "era": "尺度定律与对齐 2020–2022"
   },
   {
@@ -700,6 +770,29 @@ window.TIMELINE_DATA = [
       "Self-Critique"
     ],
     "docLink": "docs/03-chatgpt-and-alignment.md",
+    "era": "尺度定律与对齐 2020–2022"
+  },
+  {
+    "id": "point-e-2022",
+    "date": "2022-12",
+    "name": "Point-E (文本生成 3D 点云)",
+    "company": "OpenAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Open Source (MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "图像生成",
+    "parameters": "未公开",
+    "contextWindow": "3D 点云 / RGB-D",
+    "highlight": "两阶段条件扩散系统：先由文本生成合成视角图像，再经点云扩散模型在单张 GPU 上仅用 1–2 分钟生成 3D 彩色点云，大幅降低 3D 生成算力门槛。",
+    "keyTech": [
+      "3D Point Cloud",
+      "Diffusion Model",
+      "Text-to-3D",
+      "MIT License"
+    ],
+    "source": "https://openai.com/index/point-e/",
     "era": "尺度定律与对齐 2020–2022"
   },
   {
@@ -1227,6 +1320,29 @@ window.TIMELINE_DATA = [
       "The Stack Dataset",
       "Open Source Code LLM"
     ],
+    "era": "寒武纪爆发 2023"
+  },
+  {
+    "id": "shap-e-2023",
+    "date": "2023-05",
+    "name": "Shap-E (文本/图生 3D 隐式函数)",
+    "company": "OpenAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Open Source (MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "图像生成",
+    "parameters": "未公开",
+    "contextWindow": "3D 隐式神经表征",
+    "highlight": "Point-E 的继任开源工作，直接生成隐式函数（NeRF / SDF）参数，一次性同时支持纹理网格与神经辐射场渲染，加速 3D 资产生成。",
+    "keyTech": [
+      "Implicit Neural Function",
+      "NeRF & Mesh",
+      "Text-to-3D",
+      "MIT License"
+    ],
+    "source": "https://github.com/openai/shap-e",
     "era": "寒武纪爆发 2023"
   },
   {
@@ -2920,6 +3036,29 @@ window.TIMELINE_DATA = [
       "One-Click Deploy",
       "Enterprise"
     ],
+    "era": "多模态与效率 2024"
+  },
+  {
+    "id": "voice-engine-2024",
+    "date": "2024-03",
+    "name": "OpenAI Voice Engine (15 秒声音克隆)",
+    "company": "OpenAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Restricted Preview",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "语音 / 音频",
+    "parameters": "未公开",
+    "contextWindow": "15 秒音频样本",
+    "highlight": "仅需 15 秒原声样本即可生成高度逼真且跨语种保留说话人音色与情感的自然语音（底层亦服务 ChatGPT 语音与 TTS API），因声纹滥用风险采取克制受限预览。",
+    "keyTech": [
+      "15s Voice Cloning",
+      "Cross-Lingual TTS",
+      "Audio Safety",
+      "Watermarking"
+    ],
+    "source": "https://openai.com/index/voice-engine/",
     "era": "多模态与效率 2024"
   },
   {
@@ -4865,6 +5004,30 @@ window.TIMELINE_DATA = [
     "era": "多模态与效率 2024"
   },
   {
+    "id": "chatgpt-canvas-2024",
+    "date": "2024-10",
+    "name": "ChatGPT Canvas (交互式写作与代码画布)",
+    "company": "OpenAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Product",
+    "licenseType": "closed",
+    "entryType": "product",
+    "category": "Agent / 工具生态",
+    "parameters": "N/A",
+    "contextWindow": "N/A",
+    "highlight": "基于 GPT-4o 训练的双栏交互协同工作区，支持行级划词批注、局部重写、代码审阅与一键切换语言，将大模型从线性对话推向持久化协作画布。",
+    "keyTech": [
+      "Side-by-Side Workspace",
+      "Inline Editing",
+      "Code Review",
+      "Human-AI Co-editing"
+    ],
+    "source": "https://openai.com/index/introducing-canvas/",
+    "docLink": "docs/10-agent-mcp-and-tools-ecosystem.md",
+    "era": "多模态与效率 2024"
+  },
+  {
     "id": "mcp-2024",
     "date": "2024-11",
     "name": "MCP (Model Context Protocol) 发布",
@@ -5710,6 +5873,30 @@ window.TIMELINE_DATA = [
       "Terminal Execution",
       "Auto-fix"
     ],
+    "era": "推理革命与智能体 2024Q4–2025"
+  },
+  {
+    "id": "deep-research-2025",
+    "date": "2025-02",
+    "name": "OpenAI Deep Research (自主深度研究)",
+    "company": "OpenAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Product",
+    "licenseType": "closed",
+    "entryType": "product",
+    "category": "Agent / 工具生态",
+    "parameters": "N/A",
+    "contextWindow": "N/A",
+    "highlight": "基于端到端强化学习优化网页浏览与数据分析的推理模型驱动，可连续 5–30 分钟自主跨网搜集、交叉核验多模态资料并产出带完整引文的研究员级长报告。",
+    "keyTech": [
+      "Autonomous Web Research",
+      "Multi-Step Synthesis",
+      "Citations",
+      "End-to-End RL"
+    ],
+    "source": "https://openai.com/index/introducing-deep-research/",
+    "docLink": "docs/10-agent-mcp-and-tools-ecosystem.md",
     "era": "推理革命与智能体 2024Q4–2025"
   },
   {
@@ -6964,6 +7151,30 @@ window.TIMELINE_DATA = [
     "era": "推理革命与智能体 2024Q4–2025"
   },
   {
+    "id": "gpt51-codex-2025",
+    "date": "2025-11",
+    "name": "GPT-5.1 / GPT-5.1-Codex-Max",
+    "company": "OpenAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "未公开",
+    "contextWindow": "400K (Compaction 跨百万)",
+    "highlight": "GPT-5.1 引入自适应推理速度与可调对话性格；11 月 19 日发布 GPT-5.1-Codex-Max，原生引入跨上下文压缩（Compaction）以支撑超长周期自主工程开发。",
+    "keyTech": [
+      "Adaptive Reasoning",
+      "Context Compaction",
+      "Long-Horizon Coding",
+      "Codex-Max"
+    ],
+    "source": "https://openai.com/index/gpt-5-1-a-smarter-more-conversational-chatgpt/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "前沿演进 2025"
+  },
+  {
     "id": "amazon-nova2-2025",
     "date": "2025-12",
     "name": "Amazon Nova 2 (全能企业级多模态)",
@@ -7337,6 +7548,30 @@ window.TIMELINE_DATA = [
     "era": "超级模型与具身 2026"
   },
   {
+    "id": "gpt53-codex-2026",
+    "date": "2026-02",
+    "name": "GPT-5.3-Codex / Codex-Spark",
+    "company": "OpenAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "代码专精",
+    "parameters": "未公开",
+    "contextWindow": "400K (输出 128K)",
+    "highlight": "2026 年 2 月 5 日发布（融合前沿编码与 GPT-5 专业知识栈且提速 25%）；随后推出纯文本极速轻量分支 GPT-5.3-Codex-Spark，全面增强终端与 IDE 实时工程体验。",
+    "keyTech": [
+      "400K Context",
+      "Agentic Coding",
+      "25% Faster",
+      "Codex-Spark"
+    ],
+    "source": "https://openai.com/index/introducing-gpt-5-3-codex/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
     "id": "amazon-nova25-sonic-2026",
     "date": "2026-03",
     "name": "Amazon Nova 2.5 Sonic (端到端低时延语音)",
@@ -7493,6 +7728,30 @@ window.TIMELINE_DATA = [
       "Multi-shot Coherence",
       "Cinematic Motion"
     ],
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "gpt54-2026",
+    "date": "2026-03",
+    "name": "GPT-5.4 (Thinking / Pro / mini / nano)",
+    "company": "OpenAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "未公开",
+    "contextWindow": "1M",
+    "highlight": "2026 年 3 月发布（mini/nano 紧随上市），首次将 Codex 级软件工程、原生 Computer Use 屏幕操控、工具搜索与 1M 上下文统一进通用推理主力矩阵。",
+    "keyTech": [
+      "1M Context",
+      "Native Computer Use",
+      "Tool Search",
+      "Codex Unification"
+    ],
+    "source": "https://openai.com/index/introducing-gpt-5-4/",
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
     "era": "超级模型与具身 2026"
   },
@@ -7659,6 +7918,30 @@ window.TIMELINE_DATA = [
       "Long-horizon Autonomy",
       "ASL-3 Compliance"
     ],
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "gpt55-2026",
+    "date": "2026-04",
+    "name": "GPT-5.5 (Spud)",
+    "company": "OpenAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "未公开",
+    "contextWindow": "1.05M",
+    "highlight": "内部代号 Spud，于 2026 年 4 月 23 日推出的全面重训基座模型（1.05M 上下文），专为长程自主智能体工作流、复杂多步研究与大规模工具编排而构建。",
+    "keyTech": [
+      "1.05M Context",
+      "Retrained Base",
+      "Long-Horizon Agents",
+      "Tool Orchestration"
+    ],
+    "source": "https://openai.com/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
     "era": "超级模型与具身 2026"
   },
   {
@@ -9666,6 +9949,30 @@ window.TIMELINE_DATA = [
     ],
     "source": "https://www.volcengine.com",
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "openai-skydive-2026",
+    "date": "2026-12",
+    "name": "OpenAI Skydive (实时语音桌面操控)",
+    "company": "OpenAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Product",
+    "licenseType": "closed",
+    "entryType": "product",
+    "category": "Agent / 工具生态",
+    "parameters": "N/A",
+    "contextWindow": "N/A",
+    "highlight": "2026 年 12 月 14–15 日在 ChatGPT macOS 桌面端发布的实时语音+文字桌面操控界面，看屏幕、动鼠标与跨应用执行大幅提速，覆盖邮件、日程与 3D/修图操作。",
+    "keyTech": [
+      "Voice Desktop Control",
+      "Real-Time Computer Use",
+      "macOS Native",
+      "Cross-App Automation"
+    ],
+    "source": "https://openai.com/index/meet-skydive/",
+    "docLink": "docs/10-agent-mcp-and-tools-ecosystem.md",
     "era": "超级模型与具身 2026"
   }
 ];

@@ -7,6 +7,7 @@
     "type": "AI Research Lab / Tech Giant",
     "openSourceStrategy": "Closed API (早期开源基座，后全面闭源商业化)",
     "flagshipModels": [
+      "OpenAI Five / Triton (GPU Kernel)",
       "GPT-1",
       "GPT-2",
       "GPT-3",
@@ -17,6 +18,7 @@
       "o3",
       "GPT-4.1",
       "GPT-5 (大一统内生推理)",
+      "GPT-5.1–5.5 / 5.3-Codex",
       "GPT-5.6 (Luna/Terra/Sol)",
       "GPT-6 / 6.1 / 6.2 / 6.3 Astra",
       "GPT Image 2.6 (Flare / Sunburst)",
@@ -24,7 +26,8 @@
       "Sora 2",
       "Codex (代码基座)",
       "Codex Agent",
-      "Operator (浏览器操控)"
+      "Operator & Skydive (桌面/浏览器操控)",
+      "Deep Research / ChatGPT Canvas"
     ],
     "coreStrengths": "尺度定律拓荒者、逻辑推理强化学习、多模态端到端、前沿研究资本化与商业生态",
     "computeEcosystem": "微软 Azure 深度绑定、数万张 NVIDIA A100/H100/GB200 集群",

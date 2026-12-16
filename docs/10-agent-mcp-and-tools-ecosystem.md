@@ -285,11 +285,13 @@ timeline
 | **2024.06** | **Claude Artifacts** | Anthropic | 美 | 交互画布 | 在右侧独立画布实现前端代码、图表与文档实时动态渲染 |
 | **2024.08** | **Nous Hermes 3** | Nous Research | 美 | 智能体基座 | 开源界最强可操纵基座，主导复杂系统提示词与函数调用微调 |
 | **2024.09** | **Qwen2.5-Coder** | 阿里巴巴 | 中 | 代码基座 | 18T 语料打造的开源代码顶流，全球开源 Agent 核心底座 |
+| **2024.10** | **ChatGPT Canvas** | OpenAI | 美 | 双栏协同画布 | 支持行级划词批注、局部重写与代码审阅，重构写作与编码协作界面 |
 | **2024.10** | **Claude Computer Use**| Anthropic | 美 | 屏幕操控 Agent | 视觉截图+键盘鼠标模拟，直接接管任意桌面 GUI 软件 |
 | **2024.11** | **MCP 协议开源** | Anthropic | 美 | 工具连接标准 | AI 领域的 USB-C 接口，一统模型与外部工具连接规范 |
 | **2025.01** | **Trae AI IDE** | 字节跳动 | 中 | AI-Native IDE | 推出 Builder 模式全自主跨文件工程构建、Web 预览与智能路由 |
 | **2025.01** | **Factory Droid** | Factory.ai | 美 | 自主工程平台 | 企业级全流程研发自主软件工程师，支持 Missions 调度 |
 | **2025.01** | **OpenAI Operator** | OpenAI | 美 | 浏览器操控 Agent | 自主规划完成网页预订、表单流转与跨站点自动化办公 |
+| **2025.02** | **OpenAI Deep Research**| OpenAI | 美 | 自主研究 Agent | 5–30 分钟跨网深度搜集与核验，输出带引文的研究员级长报告 |
 | **2025.02** | **Claude Code** | Anthropic | 美 | 终端自主智能体 | 扎根 Bash 命令行，自主查错、编译、测试并提交 PR |
 | **2025.02** | **Pi Coding Agent** | Mario Zechner | 欧 | 极简终端 Agent | 极简主义四原语核心架构与差分终端 UI 工具包 |
 | **2025.04** | **Google A2A 协议** | Google | 美 | 智能体协作协议 | 标准化 Agent 之间的任务委托、身份鉴权与协作结算 |
@@ -299,6 +301,7 @@ timeline
 | **2026.01** | **OpenClaw** | OpenClaw 社区 | 美 | 持久化个人 Agent | 打通 WhatsApp/Telegram/Discord，手机发消息指挥本地电脑自主干活 |
 | **2026.02** | **oh-my-pi (omp)** | can1357 | 美 | 电池级终端外壳 | 内置 LSP 诊断、调试器、哈希锚定修改与 Git worktree 并行子智能体 |
 | **2026.04** | **DeepSeek Harness**| 深度求索 | 中 | 模块化 Agent 外壳 | 开源极简模块化运行时 dsh，确立“外壳架构与模型权重同等关键”共识 |
+| **2026.12** | **OpenAI Skydive** | OpenAI | 美 | 实时语音桌面操控 | ChatGPT 桌面端看屏幕动鼠标执行跨应用操作，实时交互大幅提速 |
 
 ---
 

@@ -3,8 +3,8 @@
 > **从 2017 年 Transformer 与 2018 年 GPT-1 起源，全面梳理全球大模型技术脉络、中美科技企业竞争格局、开源与闭源博弈、智能体 MCP 生态及未来智能范式展望（覆盖至 2026 年底）。**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Tracked Models: 347+](https://img.shields.io/badge/Tracked%20Models-347%2B-blueviolet.svg)](#-交互式时间线与数据资产)
-[![Total Entries: 430](https://img.shields.io/badge/Total%20Entries-430-success.svg)](#-交互式时间线与数据资产)
+[![Tracked Models: 355+](https://img.shields.io/badge/Tracked%20Models-355%2B-blueviolet.svg)](#-交互式时间线与数据资产)
+[![Total Entries: 443](https://img.shields.io/badge/Total%20Entries-443-success.svg)](#-交互式时间线与数据资产)
 [![Awesome](https://awesome.re/badge.svg)](https://github.com)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -12,7 +12,7 @@
 
 ## 📖 项目定位与导读
 
-本项目系统梳理了从 2017 年至今大语言模型（LLM）领域的全景发展脉络。全书分为**十一章深度专题**、**一套收录 347 个关键模型（另含 83 条架构、基础设施、产品与协议条目，共 430 条记录）的结构化历史数据库**、**一套“只追加不覆写”的时代观点时光胶囊档案**，以及一个**支持 GitHub Pages 与开箱即用的前端可视化交互系统（支持多列紧凑网格、可折叠年份时间轴与 39 家机构谱系视图）**。
+本项目系统梳理了从 2017 年至今大语言模型（LLM）领域的全景发展脉络。全书分为**十一章深度专题**、**一套收录 355 个关键模型（另含 88 条架构、基础设施、产品与协议条目，共 443 条记录）的结构化历史数据库**、**一套“只追加不覆写”的时代观点时光胶囊档案**，以及一个**支持 GitHub Pages 与开箱即用的前端可视化交互系统（支持多列紧凑网格、可折叠年份时间轴与 39 家机构谱系视图）**。
 
 ### 核心亮点
 - **四层立体结构**：清晰划分“模型家族 (model)”、“架构与算法 (architecture)”、“推理基础设施 (infrastructure)”与“产品协议 (product/protocol)”。
@@ -64,9 +64,9 @@ GPT-1 (2018.06) ──> GPT-2 (2019.02) ──> GPT-3 (2020.05) ──> Instruct
          │
          ├──> GPT-4.1 (2025.04, 1M 上下文编码)
          │
-         └──> GPT-5 (2025.08, 内生自适应推理统一) ──> gpt-oss (2025.08, 本地权重)
+         └──> GPT-5 (2025.08, 内生自适应推理统一) ──> GPT-5.1–5.5 / 5.3-Codex (2025.11-2026.04) ──> gpt-oss (2025.08, 本地权重)
                 │
-                └──> GPT-5.6 (2026.07) ──> GPT-6 / 6.1 (2026.09-11) ──> GPT-6.2 Astra & Sol (2026.11) ──> GPT-6.3 Astra (2026.12)
+                └──> GPT-5.6 (2026.07) ──> GPT-6 / 6.1 (2026.09-11) ──> GPT-6.2 / 6.3 Astra (2026.11-12) & Skydive (桌面操控)
 ```
 
 ### 2. Anthropic (美国 · 宪政对齐与代码王座)
@@ -274,7 +274,7 @@ Grok-0 (2023.07) ──> Grok-1 (2023.11 / 2024.03 开源 314B 稀疏 MoE, Apach
 仓库提供完整、结构化的大模型历史数据库与开箱即用的前端交互式系统：
 
 - **结构化历史数据**（字段定义见 `data/schema.md`，校验脚本 `tools/validate.py`）：
-  - `data/timeline.json`：收录 347 个关键模型（另含 83 条架构、底层基础设施、产品与协议/事件条目，共 430 条记录）的完整元数据（模型名、机构、发布年月、国别、开源/闭源、参数规模、上下文窗口、关键技术点与历史意义）。
+  - `data/timeline.json`：收录 355 个关键模型（另含 88 条架构、底层基础设施、产品与协议/事件条目，共 443 条记录）的完整元数据（模型名、机构、发布年月、国别、开源/闭源、参数规模、上下文窗口、关键技术点与历史意义）。
   - `data/timeline.js`、`data/snapshots.js` & `data/company-profiles.js`：适配浏览器本地离线运行的轻量数据载体。
   - `data/snapshots.json`：时代观点封存与后日复盘档案（支撑网页“🕰️ 时光胶囊”视图）。
   - `data/company-profiles.json`：39 家全球顶尖大模型研发机构与企业的战略定位、算力集群与产品矩阵。
