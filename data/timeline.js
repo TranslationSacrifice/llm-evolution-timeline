@@ -10214,5 +10214,101 @@ window.TIMELINE_DATA = [
     "source": "https://openai.com/index/introducing-gpt-6-2-cyber-and-cyber-critical-models-in-daybreak/",
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
     "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "claude-conjectures-2026",
+    "date": "2026-12",
+    "name": "Claude Conjectures (AI 科学发现图谱)",
+    "company": "Anthropic",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Open Catalog / $100M Grants",
+    "licenseType": "other",
+    "entryType": "product",
+    "category": "领域特化",
+    "parameters": "N/A",
+    "contextWindow": "N/A",
+    "highlight": "Anthropic 于 2026 年 12 月 17 日推出的开放科学目录，收录 Claude 从公开科研数据集中挖掘出的数万条生物与科学假设规律，并配套最高 1 亿美元科研验证资助。",
+    "keyTech": [
+      "AI for Science",
+      "Hypothesis Discovery",
+      "$100M Research Grants",
+      "Open Science"
+    ],
+    "source": "https://www.anthropic.com/news/introducing-claude-conjectures",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "claude-opus56-2026",
+    "date": "2026-12",
+    "name": "Claude Opus 5.6",
+    "company": "Anthropic",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "未公开",
+    "contextWindow": "1M",
+    "highlight": "Anthropic 于 2026 年 12 月 21 日发布的旗舰更新（$4/$20 每百万 Token 保持 Opus 5.5 同价），大幅强化视觉与空间理解，引入“3D Builds”交互 3D 建模与高风险领域过滤。",
+    "keyTech": [
+      "3D Builds Artifacts",
+      "Spatial Awareness",
+      "1M Context",
+      "Agentic Coding"
+    ],
+    "source": "https://www.anthropic.com/news/introducing-claude-opus-5-6-and-claude-sonnet-5-6",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "claude-sonnet56-2026",
+    "date": "2026-12",
+    "name": "Claude Sonnet 5.6",
+    "company": "Anthropic",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Dense LLM",
+    "parameters": "未公开",
+    "contextWindow": "1M",
+    "highlight": "Anthropic 于 2026 年 12 月 21 日发布的主力模型（$2/$10 每百万 Token），成为 Claude 免费档全新默认模型，采用常驻自适应思考（默认中档）兼顾高频编码与日常分析。",
+    "keyTech": [
+      "Always-On Thinking",
+      "1M Context",
+      "Free Tier Default",
+      "Balanced Coding"
+    ],
+    "source": "https://www.anthropic.com/news/introducing-claude-opus-5-6-and-claude-sonnet-5-6",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "claude-constitution-v2-2026",
+    "date": "2026-12",
+    "name": "Constitutional AI v2 & 自改进限速政策",
+    "company": "Anthropic",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Open Governance Framework",
+    "licenseType": "other",
+    "entryType": "event",
+    "category": "安全与对齐",
+    "parameters": "N/A",
+    "contextWindow": "N/A",
+    "highlight": "2026 年 12 月 21 日 Anthropic 发布新版 Claude 宪法（明确自主性、人格与多智能体协作原则）及 AI 递归自改进等待期/限速政策，同步强化对外部大模型预训练与生科威胁的拦截。",
+    "keyTech": [
+      "Constitution v2",
+      "Multi-Agent Alignment",
+      "RSI Speed Limit",
+      "RSP Governance"
+    ],
+    "source": "https://www.anthropic.com/news/updating-claude-s-constitution",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
   }
 ];

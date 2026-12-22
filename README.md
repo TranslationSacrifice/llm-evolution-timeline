@@ -3,8 +3,8 @@
 > **从 2017 年 Transformer 与 2018 年 GPT-1 起源，全面梳理全球大模型技术脉络、中美科技企业竞争格局、开源与闭源博弈、智能体 MCP 生态及未来智能范式展望（覆盖至 2026 年底）。**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Tracked Models: 364+](https://img.shields.io/badge/Tracked%20Models-364%2B-blueviolet.svg)](#-交互式时间线与数据资产)
-[![Total Entries: 453](https://img.shields.io/badge/Total%20Entries-453-success.svg)](#-交互式时间线与数据资产)
+[![Tracked Models: 366+](https://img.shields.io/badge/Tracked%20Models-366%2B-blueviolet.svg)](#-交互式时间线与数据资产)
+[![Total Entries: 457](https://img.shields.io/badge/Total%20Entries-457-success.svg)](#-交互式时间线与数据资产)
 [![Awesome](https://awesome.re/badge.svg)](https://github.com)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -12,7 +12,7 @@
 
 ## 📖 项目定位与导读
 
-本项目系统梳理了从 2017 年至今大语言模型（LLM）领域的全景发展脉络。全书分为**十一章深度专题**、**一套收录 364 个关键模型（另含 89 条架构、基础设施、产品与协议条目，共 453 条记录）的结构化历史数据库**、**一套“只追加不覆写”的时代观点时光胶囊档案**，以及一个**支持 GitHub Pages 与开箱即用的前端可视化交互系统（支持多列紧凑网格、可折叠年份时间轴与 39 家机构谱系视图）**。
+本项目系统梳理了从 2017 年至今大语言模型（LLM）领域的全景发展脉络。全书分为**十一章深度专题**、**一套收录 366 个关键模型（另含 91 条架构、基础设施、产品与协议条目，共 457 条记录）的结构化历史数据库**、**一套“只追加不覆写”的时代观点时光胶囊档案**，以及一个**支持 GitHub Pages 与开箱即用的前端可视化交互系统（支持多列紧凑网格、可折叠年份时间轴与 39 家机构谱系视图）**。
 
 ### 核心亮点
 - **四层立体结构**：清晰划分“模型家族 (model)”、“架构与算法 (architecture)”、“推理基础设施 (infrastructure)”与“产品协议 (product/protocol)”。
@@ -83,7 +83,7 @@ Claude 1.0 (2023.03) ──> Claude 2 / 2.1 (2023, 100k-200k) ──> Claude 3 (
                        │
                        └──> Claude Opus 5 (2026.07) ──> Opus 5.5 / Sonnet 5.5 / Haiku 5.5 (2026.09-10)
                               │
-                              └──> Fable 5.2 / Mythos 5.2 (2026.11)
+                              └──> Fable 5.2 / Mythos 5.2 (2026.11) ──> Opus 5.6 / Sonnet 5.6 (2026.12, 3D Builds & 常驻思考)
 ```
 
 ### 3. Google / Google DeepMind (美国 · 全栈硬件与原生多模态)
@@ -275,7 +275,7 @@ Grok-0 (2023.07) ──> Grok-1 (2023.11 / 2024.03 开源 314B 稀疏 MoE, Apach
 仓库提供完整、结构化的大模型历史数据库与开箱即用的前端交互式系统：
 
 - **结构化历史数据**（字段定义见 `data/schema.md`，校验脚本 `tools/validate.py`）：
-  - `data/timeline.json`：收录 364 个关键模型（另含 89 条架构、底层基础设施、产品与协议/事件条目，共 453 条记录）的完整元数据（模型名、机构、发布年月、国别、开源/闭源、参数规模、上下文窗口、关键技术点与历史意义）。
+  - `data/timeline.json`：收录 366 个关键模型（另含 91 条架构、底层基础设施、产品与协议/事件条目，共 457 条记录）的完整元数据（模型名、机构、发布年月、国别、开源/闭源、参数规模、上下文窗口、关键技术点与历史意义）。
   - `data/timeline.js`、`data/snapshots.js` & `data/company-profiles.js`：适配浏览器本地离线运行的轻量数据载体。
   - `data/snapshots.json`：时代观点封存与后日复盘档案（支撑网页“🕰️ 时光胶囊”视图）。
   - `data/company-profiles.json`：39 家全球顶尖大模型研发机构与企业的战略定位、算力集群与产品矩阵。

@@ -55,7 +55,7 @@ graph TD
 - **Claude 5.x 细化矩阵 (2026 下半年)**：
   - **Opus 4.7（2026.04）/ Opus 4.8（2026.05）**：Claude 5 前夕的 4.x 收官迭代，正式开启 1M 上下文并强化 ASL-3 长程自主执行；
   - **Opus 5.5 / Sonnet 5.5（2026.09）/ Haiku 5.5（2026.10）**：覆盖端侧极速响应到重载 Agentic 决策；
-  - **Fable 5.2 / Mythos 5.2（2026.11.09）**：Fable 5.2 面向公众并内置高风险域降级，Mythos 5.2 继续走受限访问；**Claude Ship & Claude Design（2026.11.23–24）** 进一步将代码审查与原型生成纳入自动化协同流水线；**12 月 10 日 Anthropic 更新前沿风险报告披露未公开内部模型 Model 7 已触发自动化研发（Automated R&D）安全阈值**，暂缓下一代预训练并发表递归自改进经济论文。
+  - **Fable 5.2 / Mythos 5.2（2026.11.09）**：Fable 5.2 面向公众并内置高风险域降级，Mythos 5.2 继续走受限访问；**Claude Ship & Claude Design（2026.11.23–24）** 进一步将代码审查与原型生成纳入自动化协同流水线；**12 月 10 日 Anthropic 更新前沿风险报告披露内部模型 Model 7 已触发自动化研发（Automated R&D）安全阈值**，暂缓下一代预训练；**12 月 17 日上线科学发现目录 Claude Conjectures（配套 1 亿美元资助）**；**12 月 21 日正式推出 Claude Opus 5.6 与 Claude Sonnet 5.6**（保持 `$4/$20` 与 `$2/$10` 原价与 1M 上下文，强化视觉空间感知并新增交互式 **3D Builds** Artifacts，Sonnet 5.6 成为免费档默认模型），同步发布 **Constitutional AI v2** 新版宪法与自改进限速政策。
 
 ### 1.3 Google DeepMind：Gemini 3/4 与全模态流式交互
 
