@@ -39,8 +39,8 @@ graph TD
   - **Luna**：轻量高频档，针对低延迟日常会话与简单任务；
   - **Terra**：主力均衡档，兼顾深度代码构建与复杂知识分析；
   - **Sol**：顶级超算档，专供科学定理证明、跨学科突破与复杂多智能体编排。
-- **GPT-6 / GPT-6.1 / GPT-6.2 / GPT-6.3 Astra (2026.09 - 12)**：
-  - 延续 Astra / Terra / Sol 架构分层；**GPT-6.2 Astra & Sol（2026.11.17）** 引入 105 万上下文，刷新 Terminal-Bench-Science 与 ARC-AGI-2 记录；**GPT-6.2 Cyber（2026.12.01）** 接入 Amazon Bedrock 深化网络安全攻防；**GPT Image 2.6（Flare / Sunburst，2026.11.04）** 实现 SVG 矢量导出、GIF 动图与涂鸦局部编辑；**GPT-6.3 Astra（2026.12.11）** 首次赋予 Astra 系列原生音视频流理解并引入长程 Persistent 模式（Terminal-Bench 4.1 达 67.3%），同日 OpenAI 下线 GPT-5 与 o3 旧 API。
+- **GPT-6 / GPT-6.1 / GPT-6.2 / GPT-6.3 Astra & GPT-Ada (2026.09 - 12)**：
+  - 延续 Astra / Terra / Sol 架构分层；**GPT-6.2 Astra & Sol（2026.11.17）** 引入 105 万上下文，刷新 Terminal-Bench-Science 与 ARC-AGI-2 记录；**GPT-6.2 Cyber（2026.12.01）** 接入 Amazon Bedrock；**GPT Image 2.6（2026.11.04）** 支持 SVG/GIF 与涂鸦编辑；**GPT-6.3 Astra（2026.12.11）** 首次原生理解音视频流并引入 Persistent 模式（Terminal-Bench 4.1 达 67.3%）；**12 月 21 日 OpenAI 推出联合研发计划 Voyager 与芯片/科研模型 GPT-Ada（GDPx 达 37.1），同步上线 Daybreak Blue/Red 分层网安防御体系并启用“Critical”网安评级。**
 
 ### 1.2 Anthropic：编码统治力、自适应思考与 Claude 5 体系
 
@@ -66,7 +66,8 @@ graph TD
     - **Gemini 4 Argon（2026-09-30）**：面向深度专业与科研场景的高阶长程推理基座；
     - **Gemini 4 Carbon（2026-11-10 官方 Model Card）**：重型高算力旗舰，专攻最困难的多步骤长程推演与跨领域验证；
     - **Gemini 4 Hydrogen（2026-11-12 官方 Model Card）**：极致轻量与超低延迟模型，首创毫秒级原生流式多模态，服务于高并发 API 与边缘端侧；
-    - **Gemini 4 Neon（2026-11-18）**：前沿代码与高阶分析智能体，介于 Carbon 与 Hydrogen 之间。具备 1M 上下文，支持 Low / Medium / High / XHigh 四档自适应动态思考（Adaptive Thinking），原生深度集成入 Google Antigravity、Gemini API 与企业开发套件。
+    - **Gemini 4 Neon（2026-11-18）**：前沿代码与高阶分析智能体，介于 Carbon 与 Hydrogen 之间。具备 1M 上下文，支持 Low / Medium / High / XHigh 四档自适应动态思考（Adaptive Thinking），原生深度集成入 Google Antigravity、Gemini API 与企业开发套件；
+    - **Gemini Helium（2026-12-18）与 Gemini Titanium（2026-12-16）**：Helium 接替 Hydrogen 成为 1M 上下文高频并行子智能体主力（五档思考预算）；Titanium 面向 Fairwind Beacon 受审伙伴提供受控前沿网安攻防与自动补丁。
 - **Gemini Omni & 12 月多模态工具矩阵 (2026.05 - 12)**：
   - **Gemini Omni 1.2 Flash（2026.11.05）** 支持最长 15 秒 4K 原生配音视频生成；**Nano Banana 3（2026.12.08）** 将图像编辑推进至对象隔离、自动图层拆解、透明背景与可编辑 SVG；**Gemini Transcribe 1 / Live 1（2026.12.10）** 支持单次 8 小时批处理与 8kHz 嘈杂电话实时转写。
 
@@ -89,8 +90,8 @@ graph TD
 1. **Llama 4 Scout / Maverick (2025 - 2026)**：
    - 维持开放权重传统，作为开源社区抵抗商业闭源大厂的顶梁柱；
 2. **路线转向：Muse Spark / Wonder / Ember (2026.04 - 11)**：
-   - 作为 Llama 5 原定继任项目，Meta 核心层基于算力摊销、资本回报率（ROI）与前沿对齐安全的综合考量，**把旗舰线转向闭源专有商业化 API**。代号 Avocado 最终以 **Muse Spark** 之名发布；后续扩展出 **Muse Wonder**（重载推演）与 **Muse Ember 1.0/1.1（2026.11 - 12.08）**（1.1 版 1M 上下文均价统一降至 $0.07/$0.35 每百万 Token 并取消长文本溢价）；
-   - 同时保留了由 Superintelligence Labs 开源的端侧 **Muse Glimmer（30B, Apache 2.0）** 作为端侧开源探索分支。
+   - 作为 Llama 5 原定继任项目，Meta 核心层基于算力摊销、资本回报率（ROI）与前沿对齐安全的综合考量，**把旗舰线转向闭源专有商业化 API**。代号 Avocado 最终以 **Muse Spark** 之名发布；后续扩展出 **Muse Wonder**（重载推演）、**Muse Ember 1.0/1.1（2026.11 - 12.08）**（1.1 版 1M 上下文均价统一降至 $0.07/$0.35 每百万 Token 并取消长文本溢价）与 **Muse Realtime Voice 1.0（2026.12.17）**（WebSocket 低延迟语音对语音并异步委托后端智能体）；
+   - 同时保留并持续迭代开源分支：**Muse Glimmer（30B, Apache 2.0）** 于 12 月 18 日升级至 **Muse Glimmer 1.5**（1M 上下文与升级感知编码器，适配单卡本地 Agentic 运行）。
 
 ### 1.5 xAI、阿里通义与月之暗面 (2026 年底最新迭代)
 
@@ -153,14 +154,15 @@ graph LR
 | **Qwen (阿里通义)** | **Qwen4-35B-A3B / Qwen3.8-27B** | **Apache 2.0** (完全自由) | 2026-12 Qwen4-35B-A3B 仅激活 **3B** 实现三模态与 1M 上下文；27B 衍生出 **Ternary Bonsai 2.5（5.93GB）** |
 | **Phancy / 港股开源** | **Phai-A1 (35B-1M)** | **Apache 2.0** (完全自由) | 基于 Qwen3.6 在华为昇腾 NPU 完成 4000 沙盒 GRPO 训练，专注代码与 1M 上下文 Agent |
 | **Gemma (Google)** | **Gemma 4 31B / E4B / 12B** | **Apache 2.0** (全面宽松开源) | 31B 稠密基座源自 Gemini 3 技术底座，内置思考模式与函数调用，支持 140+ 语言与单卡部署 |
-| **Meta 开源分支** | **Muse Glimmer (30B)** | **Apache 2.0** (端侧开源专精) | 在主干转向闭源后，由 Superintelligence Labs 开源的 30B 端侧 Agentic 模型，原生适配 MCP |
+| **Meta 开源分支** | **Muse Glimmer 1.0 / 1.5 (30B)** | **Apache 2.0** (端侧开源专精) | 在主干转向闭源后持续开源 30B 端侧 Agentic 多模态基座，1.5 版支持 1M 上下文与单卡本地运行 |
 | **Thinking Machines** | **Inkling 2 Mini (26.4B) / Small (594B)** | **Apache 2.0** (完全自由) | Mini 首创 Looped Transformer；Small 为 594B-A17B 稀疏多模态 MoE，支持 1M 上下文 |
 | **AI2 (Allen AI)** | **Molmo 3 (4B/8B) / DR Tulu 2** | **Apache 2.0** (全链路开源) | 2026-12 连续开源深度研究智能体 DR Tulu 2 与 3D 空间感知多模态视觉模型 Molmo 3 |
 | **Salesforce** | **SOV-Omni-1-Mini (31.4B)** | **Apache 2.0** (企业语音开源) | Whisper + Gemma 4 31B 音频原生 Speech-to-Action 模型，登顶 τ-Voice 2.0 |
-| **NVIDIA** | **Nemotron 3.5 Super VL / CodonFM 5B** | 开放模型许可 (Open Model) | 120B-A12B 多模态长程 Agent（单卡 5× 吞吐）及密码子分辨率 RNA 生命科学基座 CodonFM 5B |
+| **NVIDIA** | **Nemotron 3.5 / Cascade 3 / CodonFM** | OpenMDW 1.1 / 开放模型许可 | 120B-A12B 多模态、30B-A3B（1M）、8.49B Decision 决策模型、Kumo TLP 表格模型与 RNA 生命科学基座 |
+| **Prime Intellect** | **INTELLECT-4 (284B-A13B)** | **MIT 许可证** (完全自由) | 2026-12 开源递归语言模型（RLM），支持 1M 上下文自我压缩与持久化 Python 内核执行 |
 | **GLM (智谱 AI)** | **GLM-5.3-Flash / GLM-5.3** | Flash 为 **MIT**；大尺寸为自定义商业许可 | 清华工程传承，Flash 版成为端侧与学术首选，大尺寸版兼顾企业级商业化定制 |
 | **MiniMax (稀宇科技)** | **M4 (2.74T) / M3 / H3-Image** | 开放权重商业许可 | 2026-12 M4（2.74T-A66B）升级百万原生多模态，配套 10 秒 4K 图像模型 H3-Image |
-| **Mistral AI** | **Mistral Large 4 / Small 4** | Apache 2.0 / 商业双轨 | 欧洲人工智能代表，1T MoE (52B 激活) 开放权重，主打欧洲数据主权 |
+| **Mistral AI** | **Mistral 5 (NemoChonk) / Large 4** | Mistral 5 开放权重 / Apache 2.0 | 联合 NVIDIA 开源 Mistral 5 Flash (422B-A24B) 与 Nano (95B-A7B)，1M 上下文并守住欧洲主权合规 |
 | **OpenAI gpt-oss** | **gpt-oss-20b / 120b** | 开放权重许可 (2025.08 启动) | OpenAI 迫于开源生态压力，通过 Ollama 等渠道开放的部分蒸馏权重 |
 | **Kimi (月之暗面)** | **Kimi K3 / K3.1 Pro** | 社区开放权重 | 2.8T MoE（1M 上下文）在 Hugging Face 全量开源，联合 vLLM 实现 Day-Zero 部署 |
 

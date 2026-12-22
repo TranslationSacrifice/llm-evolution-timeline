@@ -3,8 +3,8 @@
 > **从 2017 年 Transformer 与 2018 年 GPT-1 起源，全面梳理全球大模型技术脉络、中美科技企业竞争格局、开源与闭源博弈、智能体 MCP 生态及未来智能范式展望（覆盖至 2026 年底）。**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Tracked Models: 355+](https://img.shields.io/badge/Tracked%20Models-355%2B-blueviolet.svg)](#-交互式时间线与数据资产)
-[![Total Entries: 443](https://img.shields.io/badge/Total%20Entries-443-success.svg)](#-交互式时间线与数据资产)
+[![Tracked Models: 364+](https://img.shields.io/badge/Tracked%20Models-364%2B-blueviolet.svg)](#-交互式时间线与数据资产)
+[![Total Entries: 453](https://img.shields.io/badge/Total%20Entries-453-success.svg)](#-交互式时间线与数据资产)
 [![Awesome](https://awesome.re/badge.svg)](https://github.com)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -12,7 +12,7 @@
 
 ## 📖 项目定位与导读
 
-本项目系统梳理了从 2017 年至今大语言模型（LLM）领域的全景发展脉络。全书分为**十一章深度专题**、**一套收录 355 个关键模型（另含 88 条架构、基础设施、产品与协议条目，共 443 条记录）的结构化历史数据库**、**一套“只追加不覆写”的时代观点时光胶囊档案**，以及一个**支持 GitHub Pages 与开箱即用的前端可视化交互系统（支持多列紧凑网格、可折叠年份时间轴与 39 家机构谱系视图）**。
+本项目系统梳理了从 2017 年至今大语言模型（LLM）领域的全景发展脉络。全书分为**十一章深度专题**、**一套收录 364 个关键模型（另含 89 条架构、基础设施、产品与协议条目，共 453 条记录）的结构化历史数据库**、**一套“只追加不覆写”的时代观点时光胶囊档案**，以及一个**支持 GitHub Pages 与开箱即用的前端可视化交互系统（支持多列紧凑网格、可折叠年份时间轴与 39 家机构谱系视图）**。
 
 ### 核心亮点
 - **四层立体结构**：清晰划分“模型家族 (model)”、“架构与算法 (architecture)”、“推理基础设施 (infrastructure)”与“产品协议 (product/protocol)”。
@@ -66,7 +66,7 @@ GPT-1 (2018.06) ──> GPT-2 (2019.02) ──> GPT-3 (2020.05) ──> Instruct
          │
          └──> GPT-5 (2025.08, 内生自适应推理统一) ──> GPT-5.1–5.5 / 5.3-Codex (2025.11-2026.04) ──> gpt-oss (2025.08, 本地权重)
                 │
-                └──> GPT-5.6 (2026.07) ──> GPT-6 / 6.1 (2026.09-11) ──> GPT-6.2 / 6.3 Astra (2026.11-12) & Skydive (桌面操控)
+                └──> GPT-5.6 (2026.07) ──> GPT-6 / 6.1 (2026.09-11) ──> GPT-6.2 / 6.3 Astra (2026.11-12) ──> GPT-Ada / Voyager & Skydive (2026.12)
 ```
 
 ### 2. Anthropic (美国 · 宪政对齐与代码王座)
@@ -97,7 +97,7 @@ Transformer (2017) ──> BERT / T5 (2018-2019) ──> Chinchilla / PaLM (2022
          │
          └──> Gemini 2.0 (Flash/Thinking, 2024.12) ──> Gemini 3 Pro / Flash (2026)
                 │
-                └──> Gemini 4 元素矩阵 (Argon 2026.09 / Carbon / Hydrogen / Neon 2026.11) ──> Nano Banana 3 / Gemini Transcribe / MedGemma 2 (2026.12)
+                └──> Gemini 4 元素矩阵 (Argon / Carbon / Hydrogen / Neon) ──> Nano Banana 3 / MedGemma 2 / Gemini Helium & Titanium (2026.12)
 ```
 
 ### 4. Meta (美国 · 开源主力到 Muse Spark 闭源转折)
@@ -110,8 +110,8 @@ LLaMA 1 (2023.02, 7B-65B 学术开源) ──> LLaMA 2 (2023.07, 商用许可/GQ
          ├──> Llama 4 Scout / Maverick (2025-2026, 开放权重主力基座)
          │
          ├──> ★ 路线转向: Muse Spark (2026.04, 内部代号 Avocado; 原 Llama 5 继任者转向闭源商业 API)
-         │      └──> Muse Wonder / Wonder Full (2026.09) & Muse Ember 1.0/1.1 (2026.11-12, 极低成本子智能体)
-         └──> Muse Glimmer (2026.08, 30B 端侧 Agentic 开源 Apache 2.0)
+         │      └──> Muse Wonder / Wonder Full (2026.09) & Muse Ember 1.0/1.1 & Realtime Voice (2026.11-12)
+         └──> Muse Glimmer 1.0/1.5 (2026.08-12, 30B 端侧 Agentic 开源 Apache 2.0)
 ```
 
 ### 5. 深度求索 DeepSeek (中国 · 算法第一性原理与极端能效)
@@ -166,8 +166,9 @@ Mistral 7B (2023.09) ──> Mixtral 8x7B (2023.12, 首个引爆开源生态的�
          ├──> Mistral Nemo (2024.07, 与 NVIDIA 联合研发 12B/128K, Tekken Tokenizer)
          ├──> Mistral Small 3 / 4 (2025-2026, 统一 Instruct + 视觉 + 推理)
          ├──> Mistral Large 3 / 4 (2025-2026, >1T MoE, 1M 上下文, 欧洲主权数据合规)
+         ├──> Mistral 5 / NemoChonk (2026.12, Flash 422B / Nano 95B 开源预览, 1M 上下文)
          │
-         │      └──> 垂直生态矩阵: Devstral (代码专精) / Magistral (推理专精) / Voxtral (全双工语音) / Crashtral (碰撞物理, 2026.12)
+         └──> 垂直生态矩阵: Devstral (代码专精) / Magistral (推理专精) / Voxtral (全双工语音) / Crashtral (碰撞物理, 2026.12)
 ```
 
 ### 9. xAI (美国 · 马斯克十万卡集群与真实数据激进派)
@@ -274,7 +275,7 @@ Grok-0 (2023.07) ──> Grok-1 (2023.11 / 2024.03 开源 314B 稀疏 MoE, Apach
 仓库提供完整、结构化的大模型历史数据库与开箱即用的前端交互式系统：
 
 - **结构化历史数据**（字段定义见 `data/schema.md`，校验脚本 `tools/validate.py`）：
-  - `data/timeline.json`：收录 355 个关键模型（另含 88 条架构、底层基础设施、产品与协议/事件条目，共 443 条记录）的完整元数据（模型名、机构、发布年月、国别、开源/闭源、参数规模、上下文窗口、关键技术点与历史意义）。
+  - `data/timeline.json`：收录 364 个关键模型（另含 89 条架构、底层基础设施、产品与协议/事件条目，共 453 条记录）的完整元数据（模型名、机构、发布年月、国别、开源/闭源、参数规模、上下文窗口、关键技术点与历史意义）。
   - `data/timeline.js`、`data/snapshots.js` & `data/company-profiles.js`：适配浏览器本地离线运行的轻量数据载体。
   - `data/snapshots.json`：时代观点封存与后日复盘档案（支撑网页“🕰️ 时光胶囊”视图）。
   - `data/company-profiles.json`：39 家全球顶尖大模型研发机构与企业的战略定位、算力集群与产品矩阵。

@@ -20,7 +20,8 @@
       "GPT-5 (大一统内生推理)",
       "GPT-5.1–5.5 / 5.3-Codex",
       "GPT-5.6 (Luna/Terra/Sol)",
-      "GPT-6 / 6.1 / 6.2 / 6.3 Astra",
+      "GPT-6 / 6.1 / 6.2 / 6.3 Astra & GPT-Ada",
+      "Daybreak (网安临界防御体系)",
       "GPT Image 2.6 (Flare / Sunburst)",
       "gpt-oss-20b/120b",
       "Sora 2",
@@ -52,7 +53,8 @@
       "PaLM 2",
       "Gemini 1.0/1.5/2.0/2.5",
       "Gemini 3 Pro / Deep Think",
-      "Gemini 4 (Hydrogen/Carbon/Argon/Neon)",
+      "Gemini 4 (Hydrogen/Carbon/Argon/Neon) & Helium",
+      "Gemini Titanium (防御网安)",
       "Gemma 1/2/3/3n/4 & MedGemma 2",
       "Nano Banana 3 & Gemini Transcribe 1",
       "AlphaFold 2/3",
@@ -115,7 +117,8 @@
       "Llama 4 (Scout/Maverick/Behemoth)",
       "SAM / SAM 2",
       "ImageBind / SeamlessM4T",
-      "Muse Spark / Glimmer / Wonder / Ember 1.1"
+      "Muse Spark / Glimmer 1.5 / Wonder / Ember 1.1",
+      "Muse Realtime Voice 1.0"
     ],
     "coreStrengths": "开源基础设施事实标准提供者、极高质量海量预训练、400B+ 超大尺寸开源攻坚、全球社区繁荣度、2026 开启开源与商业闭源双轨路线分化",
     "computeEcosystem": "NVIDIA H100 万卡分布式训练集群 (最高超 24,000 张 GPU 单一集群)",
@@ -335,7 +338,8 @@
       "Mixtral 8x22B",
       "Mistral Large",
       "Codestral",
-      "Mistral Large 4 / Small 4 & Crashtral"
+      "Mistral Large 4 / Small 4 & Crashtral",
+      "Mistral 5 (NemoChonk Flash 422B / Nano 95B)"
     ],
     "coreStrengths": "欧洲 AI 希望之星、稀疏 MoE 架构先行者、SWA 滑动窗口注意力、极高能效比与严谨工程规范",
     "computeEcosystem": "欧洲超算中心与 Snowflake / 微软 Azure 全球云伙伴",
@@ -624,6 +628,7 @@
       "Apple Intelligence (3B 端侧基座)",
       "Apple Foundation Models 2/3 (AFM 多模态/工具调用)",
       "OpenELM (开源高效语言模型 270M-3B)",
+      "FLiTo (单步图像生成 3D)",
       "Ferret (多模态指代与定位)"
     ],
     "coreStrengths": "Apple Silicon 软硬件深度协同、神经引擎（NPU）极致能耗比、私有云计算端侧隐私保护安全体系",
