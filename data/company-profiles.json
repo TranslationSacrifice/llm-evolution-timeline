@@ -52,7 +52,7 @@
       "LaMDA / Bard",
       "PaLM 2",
       "Gemini 1.0/1.5/2.0/2.5",
-      "Gemini 3 Pro / Deep Think",
+      "Gemini 3 (Pro / Flash / 3.1 Pro / 3.5 & 3.8 Flash)",
       "Gemini 4 (Hydrogen/Carbon/Argon/Neon) & Helium",
       "Gemini Titanium (防御网安)",
       "Gemma 1/2/3/3n/4 & MedGemma 2",
@@ -144,8 +144,8 @@
       "MCP 协议",
       "Claude 4 (Opus/Sonnet)",
       "Claude Sonnet 4.5",
-      "Claude 5 (Fable/Opus/Sonnet) & Claude 5.6",
-      "Claude Mythos 5.2 (网安与生科特化)",
+      "Claude 5 (Fable 5–5.2 / Opus 5–5.6 / Sonnet 5.5–5.6)",
+      "Claude Mythos 5–5.2 (网安与生科特化)",
       "Claude Code / Claude Ship / Claude Design",
       "Claude Conjectures & Constitution v2",
       "MCP 协议 (Model Context Protocol)",
@@ -174,7 +174,7 @@
       "DeepSeek-V3",
       "DeepSeek-R1 / R1-Zero",
       "DeepSeek-V4 (Flash / Pro)",
-      "V4.1-Flash / 1214 (GPU+昇腾联合训练)",
+      "V4.1-Flash (05 / 1017 / 1214, MIT 开源 & GPU+昇腾联合训练)",
       "DeepInfer (昇腾生产级推理引擎)"
     ],
     "coreStrengths": "第一性原理架构重构、MLA 压缩显存 93.3%、DeepSeekMoE 细粒度路由、FP8 全流程训练、纯 RL 顿悟涌现、极致性价比",
@@ -199,7 +199,7 @@
       "Qwen 2.5 (Coder/Math)",
       "QwQ-32B",
       "Qwen 2.5-Max",
-      "Qwen3",
+      "Qwen3 / Qwen3.6 / Qwen3.7-Max (1M)",
       "Qwen3.8-27B (Apache 2.0 原生多模态)",
       "Qwen3-Coder (Agentic 编码)",
       "Qwen4-Max (2.4T MoE + 328B N-gram 旗舰)",
@@ -224,13 +224,13 @@
     "type": "AI Unicorn",
     "openSourceStrategy": "Dual-Track (学术与社区高频开源 + 企业级 GLM-4 闭源商业化)",
     "flagshipModels": [
-      "GLM-130B",
+      "GLM 论文 / GLM-130B",
       "ChatGLM-6B (1/2/3)",
       "GLM-4 / 4V",
       "CogVideoX",
       "GLM-4-Voice",
-      "GLM-Zero",
-      "GLM-5.3 / GLM-5.4 (Loop Transformer)"
+      "GLM-Zero / GLM-4.5 / GLM-4.7",
+      "GLM-5 / GLM-5.2 / GLM-5.3 / GLM-5.4 (Loop Transformer)"
     ],
     "coreStrengths": "中国大模型普及启蒙者、GLM 双向自回归特色架构、单卡消费级 GPU 友好、全模态（文本/代码/多模态/语音/视频）全栈覆盖",
     "computeEcosystem": "国产算力适配 (华为昇腾/天数智芯等) 与英伟达算力混合调度",
@@ -250,8 +250,8 @@
     "openSourceStrategy": "Closed Application & API (以 C 端超级生产力产品与前沿长推理为重心)",
     "flagshipModels": [
       "Kimi Chat (20万字)",
-      "Kimi 200万字无损上下文",
-      "Kimi k1.5 (多模态强化推理)",
+      "Kimi k0-math / k1 / k1.5 (多模态强化推理)",
+      "Kimi-VL / K2 (0711 / 0905 / Thinking / K2.5 / K2.6)",
       "Kimi K3 / K3.1 Pro (2.8T MoE 开源)"
     ],
     "coreStrengths": "超长上下文注意力架构优化、白领级生产力文档交互体验、多模态长程强化逻辑推理",
@@ -372,11 +372,11 @@
     "type": "AI Frontier Lab / Infrastructure",
     "openSourceStrategy": "Open Weights (Grok-1 314B) + Closed Frontier Supercompute (Grok 2/3/4/4.6)",
     "flagshipModels": [
-      "Grok-1 (314B MoE Apache 2.0 开源)",
+      "Grok-1 (314B MoE Apache 2.0) & Grok-1.5 (128K)",
       "Grok-2 / 2 mini (LMSYS 前列 + FLUX 绘图)",
       "Grok 3 (Colossus 10万卡超算预训练 + DeepSearch)",
-      "Grok 4 / 4 Fast (2M 上下文与 Agentic 工具调用)",
-      "Grok 4.6 / 4.7 (500K 编码与自验证主力)"
+      "Grok 4 / 4 Fast / 4.20 / 4.3 (1M–2M 上下文与 Multi-Agent)",
+      "Grok 4.5 / 4.6 / 4.7 (500K 编码与自验证主力)"
     ],
     "coreStrengths": "算力暴力美学、田纳西孟菲斯 Colossus 10万+ GPU 单一超算集群、X (Twitter) 独家实时全球数据流、强悍终端执行与 $2/$6 极致性价比",
     "computeEcosystem": "全球最大规模物理 GPU 集群之一 (Colossus 100k H100/H200/B200 超算)",
@@ -490,9 +490,9 @@
     "type": "AI Unicorn / Full-stack Model Lab",
     "openSourceStrategy": "Open Weights + Commercial API (首创 MoE 与长上下文线性注意力)",
     "flagshipModels": [
-      "abab 5/6/6.5",
-      "MiniMax-01 (456B MoE / 4M 上下文)",
-      "MiniMax M2 (回归 Full Attention)",
+      "abab 1 / 5.5 / 6 / 6.5 (MoE 先驱)",
+      "MiniMax-01 (456B / 4M 上下文) & M1 (456B 推理)",
+      "MiniMax M2 / M2.5 / M2.7 (Full Attention & Agent Teams)",
       "海螺 AI (Video-01 / 02)",
       "MiniMax M3 / M3.1-Flash / H3-Image",
       "MiniMax M4 (2.74T-A66B 多模态 MoE)",

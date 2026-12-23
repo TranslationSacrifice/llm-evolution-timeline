@@ -49,7 +49,7 @@ graph TD
 - **Claude Sonnet 4.5 / Opus 4.5 (2025.09 - 11)**：
   - 巩固长程复杂软件工程与跨文件重构能力。
 - **Claude 5 代际 (2026.06 - 09) —— 分层矩阵与自适应思考**：
-  - **Fable 5 / Mythos 5（2026-06-09）**：Fable 5 面向公众；Mythos 5 通过 Project Glasswing 仅向受信任机构开放网络安全能力；
+  - **Fable 5 / Mythos 5（2026-06-09）与 Fable 5.1 / Mythos 5.1（2026-09-01）**：Fable 线面向公众（标配 1M 上下文与常驻自适应思考）；Mythos 线通过 Project Glasswing 仅向受信任机构开放网络安全防御能力；
   - **Opus 5（2026-07-24）**：补齐常规 Opus 档位，主打长程软件工程与智能体任务；
   - 引入**自适应思考机制（Adaptive Thinking）**，支持调节思考预算与 Token 消耗上限。
 - **Claude 5.x 细化矩阵 (2026 下半年)**：
@@ -59,8 +59,8 @@ graph TD
 
 ### 1.3 Google DeepMind：Gemini 3/4 与全模态流式交互
 
-- **Gemini 3 Pro / 3.x Flash (2026 上半年)**：
-  - 在自研 TPU 算力集群上实现能耗比与推理吞吐的阶跃。
+- **Gemini 3 / 3.1 / 3.5 / 3.8 系列 (2025.11 - 2026.09)**：
+  - **Gemini 3 Pro & 3 Flash（2025.11 - 12）** 与 **Gemini 3.1 Pro（2026.02，ARC-AGI-2 达 77.1%）** 显著抬升多模态与逻辑推理上限，Flash 首次在图像中引入自主写代码局部放大的 Agentic Vision；**Gemini 3.5 Flash（2026.05）** 与 **Gemini 3.8 Flash / 3.8 Flash Cyber（2026.09.02）** 在自研 TPU 上推出三档思考控制，兼顾长程软件工程智能体吞吐与受控网络安全漏洞修复；
 - **Gemini 4 化学元素矩阵 (2026.09 - 11) —— Argon / Carbon / Hydrogen / Neon 四档体系**：
   - Google DeepMind 在 Gemini 4 代放弃了传统的数字小版本递增命名，转而以化学元素命名，构建了覆盖能力、速度与成本帕累托前沿的四档分级矩阵：
     - **Gemini 4 Argon（2026-09-30）**：面向深度专业与科研场景的高阶长程推理基座；
@@ -95,22 +95,22 @@ graph TD
 
 ### 1.5 xAI、阿里通义与月之暗面 (2026 年底最新迭代)
 
-- **xAI Grok 4.5 / 4.6 / 4.7（2026.07 - 09）**：
-  - 基于孟菲斯持续扩容的超算中心，提供 `low / medium / high / xhigh` 四档显式推理计算开关；**Grok 4.7（2026.09.21）** 引入 500K 上下文与自我验证纠错，截至 12 月仍是 xAI 在编码与 Agent 工作流中的主力商用版本。
-- **阿里巴巴 Qwen4-Max（2026.11.16）与 Qwen4-35B-A3B（2026.12.04）**：
-  - **Qwen4-Max** 采用 2.4T 稀疏 MoE 骨干 + 328B N-gram 嵌入架构，单步激活仅 71B（较 Qwen3.8-Max 减少约 25%），支持 1M 全模态上下文，长任务成本降 60%；**Qwen4-35B-A3B** 作为 Qwen4 世代首个 Apache 2.0 开源权重模型，激活仅 **3B** 参数即提供原生文本/图像/视频三模态与 1M 上下文，单张消费级 GPU 即可运行。
-- **MiniMax M4（2026.12.03）**：
-  - 2.74T 总参数 / 66B 激活的原生多模态 MoE（1M 上下文），支持深度思考与工具调用输出，计划分阶段开放权重。
+- **xAI Grok 4.20 / 4.3 至 4.7（2026.02 - 09）**：
+  - 从 **Grok 4.20（2026.02-03，2M 上下文与 Multi-Agent 并行协同）**、**Grok 4.3（2026.04，1M 与 `none–xhigh` 五档可调推理力度）**，演进至基于孟菲斯持续扩容超算的 **Grok 4.5 / 4.6（2026.07 - 08）** 与 **Grok 4.7（2026.09.21，500K 上下文与自我验证纠错）**；
+- **阿里巴巴 Qwen3.7-Max（2026.05.20）、Qwen4-Max（2026.11.16）与 Qwen4-35B-A3B（2026.12.04）**：
+  - **Qwen3.7-Max** 以 1M 上下文支撑超千次连续工具调用并原生兼容 Anthropic API 协议；**Qwen4-Max** 采用 2.4T 稀疏 MoE 骨干 + 328B N-gram 嵌入架构，单步激活仅 71B（较 Qwen3.8-Max 减少约 25%），支持 1M 全模态上下文，长任务成本降 60%；**Qwen4-35B-A3B** 作为 Qwen4 世代首个 Apache 2.0 开源权重模型，激活仅 **3B** 参数即提供原生文本/图像/视频三模态与 1M 上下文，单张消费级 GPU 即可运行。
+- **MiniMax M2.5 / M2.7（2026.02 - 03）与 M4（2026.12.03）**：
+  - 从 229B-A10B 轻量激活架构的 **M2.5**（面向办公套件与代码智能体）与 **M2.7**（引入自演进训练与 Agent Teams），跃迁至 2.74T 总参数 / 66B 激活的原生多模态 MoE **M4（1M 上下文）**，计划分阶段开放权重。
 - **Phancy Phai-A1-35B-1M（2026.11.18）**：
   - 基于 Qwen3.6-35B-A3B，全流程在**华为昇腾 NPU** 上通过 4000 沙盒环境完成 GRPO 强化学习与 1M 上下文扩展（Apache 2.0 开源），成为纯国产算力后训练推理代码智能体代表。
 - **Allen AI Molmo 3 / MolmoWeb2（2026.12.02–03）与 Salesforce SOV-Omni-1-Mini（2026.12.03）**：
   - 均以 Apache 2.0 开源：**Molmo 3 (4B/8B)** 将度量深度、表面法线与跨视角 3D 空间追踪引入开源 VLM；**MolmoWeb2 (4B/9B/27B)** 基于 Qwen3.5 轨迹与 GRPO 强化学习打造 262K 网页智能体；**SOV-Omni-1-Mini (31.4B)** 将 Whisper 与 Gemma 4 31B 融为语音原生 Speech-to-Action 模型，登顶 τ-Voice 2.0 开源榜首。
-- **DeepSeek-V4.1-Flash-1214（2026.12.14）与 Fish Audio Realtime1-Mini（2026.12.14）**：
-  - DeepSeek 以 MIT 协议开源 **V4.1-Flash-1214（763B-A8B/16B CED MoE / 1M 上下文）**，首次公开确认采用 NVIDIA GPU 与华为昇腾 950DT 联合训练；**Realtime1-Mini（35B-A3B MoE + 4.86B ATD）** 将 262K 上下文全双工实时打断语音能力推向开源社区。
-- **智谱 GLM-5.4（2026.11.23）**：
-  - 引入全新权重共享循环迭代架构（**Loop Transformer**），以约 750B 实体参数基座实现媲美 2T–3T 模型的通用编程与深度推理，与同期开源的 Inkling 2 Mini 共同引爆循环深度计算浪潮。
-- **月之暗面 Kimi K3 / K3.1 Pro（2026.07 - 11）**：
-  - 总参数达 **2.8 万亿（2.8T MoE）**，**Kimi K3.1 Pro** 于 2026 年 11 月 4–5 日在 Hugging Face 全量开源权重，兼顾超长文本记忆、原生多模态 Agent 规划与 vLLM/Inferact Day-Zero 生产级推理。
+- **DeepSeek-V4.1-Flash（1017 & 1214，2026.10 - 12）与 Fish Audio Realtime1-Mini（2026.12.14）**：
+  - DeepSeek 于 10 月 17 日以 MIT 协议率先开源 **V4.1-Flash-1017（552B 骨干 + 196B Engram / 8B–16B 激活 / CSA2 与 FP4 KV Cache）**，12 月 14 日再开源升级版 **V4.1-Flash-1214（763B-A8B/16B CED MoE / 1M 上下文）**并首次公开确认采用 NVIDIA GPU 与华为昇腾 950DT 联合训练；**Realtime1-Mini（35B-A3B MoE + 4.86B ATD）** 将 262K 上下文全双工实时打断语音能力推向开源社区。
+- **智谱 GLM-4.7 / 5.2 / 5.4（2025.12 - 2026.11）**：
+  - 继 MIT 开源 **GLM-4.7（355B-A32B）** 与引入 IndexShare 百万稀疏注意力的 **GLM-5.2（753B-A40B）** 后，**GLM-5.4（2026.11.23）** 引入权重共享循环迭代架构（**Loop Transformer**），以约 750B 实体参数基座实现媲美 2T–3T 模型的通用编程与深度推理，与同期开源的 Inkling 2 Mini 共同引爆循环深度计算浪潮。
+- **月之暗面 Kimi K2 Thinking / K2.5 / K2.6 至 K3 / K3.1 Pro（2025.11 - 2026.11）**：
+  - 围绕万亿（1T-A32B）MoE 路线连续开源 **Kimi K2 Thinking（2025.11，200–300 步长程工具链与原生 INT4）**、原生多模态 **K2.5（2026.01）** 与长程工程版 **K2.6（2026.04）**，并于下半年突破 **2.8 万亿（2.8T MoE）**：**Kimi K3.1 Pro** 于 2026 年 11 月 4–5 日在 Hugging Face 全量开源权重，兼顾超长文本记忆、原生多模态 Agent 规划与 vLLM/Inferact Day-Zero 生产级推理。
 - **腾讯混元 Hy4 / Hy4 Flash & 百度 ERNIE 5.5 Flash（2026.11）**：
   - 腾讯混元 Hy4 于 11 月 20 日全量开源，Hy4 Flash（224B-A12B MoE）支持原生视觉与桌面操控；百度发布 280B 稀疏 MoE 开放权重 **ERNIE 5.5 Flash**，聚焦编码、3D 设计与百万上下文智能体。
 - **美团 LongCat-2.5（2026.11.04）与 Amazon Ergo（2026.12.01）**：

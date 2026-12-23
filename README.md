@@ -3,8 +3,8 @@
 > **从 2017 年 Transformer 与 2018 年 GPT-1 起源，全面梳理全球大模型技术脉络、中美科技企业竞争格局、开源与闭源博弈、智能体 MCP 生态及未来智能范式展望（覆盖至 2026 年底）。**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Tracked Models: 366+](https://img.shields.io/badge/Tracked%20Models-366%2B-blueviolet.svg)](#-交互式时间线与数据资产)
-[![Total Entries: 457](https://img.shields.io/badge/Total%20Entries-457-success.svg)](#-交互式时间线与数据资产)
+[![Tracked Models: 397+](https://img.shields.io/badge/Tracked%20Models-397%2B-blueviolet.svg)](#-交互式时间线与数据资产)
+[![Total Entries: 489](https://img.shields.io/badge/Total%20Entries-489-success.svg)](#-交互式时间线与数据资产)
 [![Awesome](https://awesome.re/badge.svg)](https://github.com)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -12,7 +12,7 @@
 
 ## 📖 项目定位与导读
 
-本项目系统梳理了从 2017 年至今大语言模型（LLM）领域的全景发展脉络。全书分为**十一章深度专题**、**一套收录 366 个关键模型（另含 91 条架构、基础设施、产品与协议条目，共 457 条记录）的结构化历史数据库**、**一套“只追加不覆写”的时代观点时光胶囊档案**，以及一个**支持 GitHub Pages 与开箱即用的前端可视化交互系统（支持多列紧凑网格、可折叠年份时间轴与 39 家机构谱系视图）**。
+本项目系统梳理了从 2017 年至今大语言模型（LLM）领域的全景发展脉络。全书分为**十一章深度专题**、**一套收录 397 个关键模型（另含 92 条架构、基础设施、产品与协议条目，共 489 条记录）的结构化历史数据库**、**一套“只追加不覆写”的时代观点时光胶囊档案**，以及一个**支持 GitHub Pages 与开箱即用的前端可视化交互系统（支持多列紧凑网格、可折叠年份时间轴与 39 家机构谱系视图）**。
 
 ### 核心亮点
 - **四层立体结构**：清晰划分“模型家族 (model)”、“架构与算法 (architecture)”、“推理基础设施 (infrastructure)”与“产品协议 (product/protocol)”。
@@ -79,11 +79,9 @@ Claude 1.0 (2023.03) ──> Claude 2 / 2.1 (2023, 100k-200k) ──> Claude 3 (
          │
          └──> Claude 4 系列 (Opus/Sonnet, 2025.05) ──> Opus 4.1 / Sonnet 4.5 (2025 下半年)
                 │
-                └──> Claude Fable 5 / Mythos 5 (2026.06, Mythos 走受限访问 Project Glasswing)
+                └──> Claude Fable 5 / Mythos 5 (2026.06) ──> Opus 5 (2026.07) ──> Fable 5.1 (2026.09)
                        │
-                       └──> Claude Opus 5 (2026.07) ──> Opus 5.5 / Sonnet 5.5 / Haiku 5.5 (2026.09-10)
-                              │
-                              └──> Fable 5.2 / Mythos 5.2 (2026.11) ──> Opus 5.6 / Sonnet 5.6 (2026.12, 3D Builds & 常驻思考)
+                       └──> Opus 5.5 / Sonnet 5.5 / Haiku 5.5 (2026.09-10) ──> Fable 5.2 (2026.11) ──> Opus 5.6 / Sonnet 5.6 (2026.12)
 ```
 
 ### 3. Google / Google DeepMind (美国 · 全栈硬件与原生多模态)
@@ -95,7 +93,7 @@ Transformer (2017) ──> BERT / T5 (2018-2019) ──> Chinchilla / PaLM (2022
          ├──> Gemini 1.5 Pro / Flash (2024.02/05, 1M-2M 极限上下文捞针)
          ├──> Gemma 1 / 2 / 4 家族 (Gemma 4 31B/E4B, 2024-2026, 宽松开源 Apache 2.0)
          │
-         └──> Gemini 2.0 (Flash/Thinking, 2024.12) ──> Gemini 3 Pro / Flash (2026)
+         └──> Gemini 2.0 (Flash/Thinking, 2024.12) ──> Gemini 3 Pro / Flash (2025.11-12) ──> 3.1 Pro / 3.5 & 3.8 Flash (2026.02-09)
                 │
                 └──> Gemini 4 元素矩阵 (Argon / Carbon / Hydrogen / Neon) ──> Nano Banana 3 / MedGemma 2 / Gemini Helium & Titanium (2026.12)
 ```
@@ -126,18 +124,18 @@ DeepSeek-LLM 67B / Coder (2023.11) ──> DeepSeek-Math (2024.02, GRPO 算法�
                 │
                 └──> DeepSeek-R1 (2025.01, 纯 RL 自发顿悟, 671B 全尺寸与蒸馏权重全开源)
                        │
-                       └──> DeepSeek-V4 (Flash 284B / Pro 1.6T, 2026.04, MIT) ──> V4.1-Flash-1214 (2026.12, GPU+昇腾联合训练)
+                       └──> DeepSeek-V4 (Flash 284B / Pro 1.6T, 2026.04, MIT) ──> V4.1-Flash / 1017 / 1214 (2026.05-12, GPU+昇腾联合训练)
 ```
 
 ### 6. 阿里巴巴 通义千问 Qwen (中国 · 全尺寸矩阵与 Apache 2.0 开源主力)
 ```
-Qwen-7B / 14B / 72B (2023.08-11) ──> Qwen 1.5 (2024.02) ──> Qwen 2 (2024.06)
+通义千问 1.0 (2023.04) ──> Qwen-7B / 14B / 72B (2023.08-11) ──> Qwen 1.5 (2024.02) ──> Qwen 2 (2024.06)
   │
   └──> Qwen 2.5 家族 (Dense / Coder / Math, 2024.09, 18T 优质语料, 全球开源标杆)
          │
          ├──> QwQ-32B-Preview (2024.11, 开源慢思考推理) ──> Qwen 2.5-Max (2025.01, 闭源旗舰)
          │
-         └──> Qwen3 / Qwen3.8 / Qwen4 系列 (2025-2026)
+         └──> Qwen3 / Qwen3.7-Max / Qwen3.8 / Qwen4 系列 (2025-2026)
                 │
                 ├──> Qwen3.8-27B (2026.08, Apache 2.0, 原生高保真多模态)
                 ├──> Qwen3-Coder (2025.07, 480B-A35B, Agentic 编码基座)
@@ -173,13 +171,13 @@ Mistral 7B (2023.09) ──> Mixtral 8x7B (2023.12, 首个引爆开源生态的�
 
 ### 9. xAI (美国 · 马斯克十万卡集群与真实数据激进派)
 ```
-Grok-0 (2023.07) ──> Grok-1 (2023.11 / 2024.03 开源 314B 稀疏 MoE, Apache 2.0)
+Grok-0 (2023.07) ──> Grok-1 (2023.11 / 314B Apache 2.0) ──> Grok-1.5 (2024.03, 128K 上下文)
   │
   └──> Grok-2 & Grok-2 mini (2024.08, LMSYS 排行前列, 集成 FLUX 图像生成)
          │
-         └──> Grok 3 (2025.02, 基于田纳西州孟菲斯 10万卡 Colossus 集群, DeepSearch + Think 慢思考)
+         └──> Grok 3 (2025.02, 10万卡 Colossus 超算, DeepSearch + Think 慢思考)
                 │
-                └──> Grok 4 / 4 Fast (2025.07, 2M 上下文, 工具调用标杆)
+                └──> Grok 4 / 4 Fast / 4.20 / 4.3 (2025.07-2026.04, 1M-2M 与 Multi-Agent)
                        │
                        └──> Grok 4.5 / 4.6 (2026.07-08) ──> Grok 4.7 (2026.09, 500K 编码与自验证主力)
 ```
@@ -275,7 +273,7 @@ Grok-0 (2023.07) ──> Grok-1 (2023.11 / 2024.03 开源 314B 稀疏 MoE, Apach
 仓库提供完整、结构化的大模型历史数据库与开箱即用的前端交互式系统：
 
 - **结构化历史数据**（字段定义见 `data/schema.md`，校验脚本 `tools/validate.py`）：
-  - `data/timeline.json`：收录 366 个关键模型（另含 91 条架构、底层基础设施、产品与协议/事件条目，共 457 条记录）的完整元数据（模型名、机构、发布年月、国别、开源/闭源、参数规模、上下文窗口、关键技术点与历史意义）。
+  - `data/timeline.json`：收录 397 个关键模型（另含 92 条架构、底层基础设施、产品与协议/事件条目，共 489 条记录）的完整元数据（模型名、机构、发布年月、国别、开源/闭源、参数规模、上下文窗口、关键技术点与历史意义）。
   - `data/timeline.js`、`data/snapshots.js` & `data/company-profiles.js`：适配浏览器本地离线运行的轻量数据载体。
   - `data/snapshots.json`：时代观点封存与后日复盘档案（支撑网页“🕰️ 时光胶囊”视图）。
   - `data/company-profiles.json`：39 家全球顶尖大模型研发机构与企业的战略定位、算力集群与产品矩阵。

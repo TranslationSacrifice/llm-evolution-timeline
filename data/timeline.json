@@ -307,6 +307,29 @@
     "era": "尺度定律与对齐 2020–2022"
   },
   {
+    "id": "glm-paper-2021",
+    "date": "2021-03",
+    "name": "GLM 预训练架构论文 (General Language Model)",
+    "company": "智谱 AI / 清华大学",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Apache 2.0 / Academic Paper",
+    "licenseType": "open",
+    "entryType": "architecture",
+    "category": "Foundation",
+    "parameters": "110M / 335M / 10B (论文与开源尺度)",
+    "contextWindow": "N/A",
+    "highlight": "清华大学与智谱于 2021 年 3 月发表 GLM 开山论文，提出自回归空白填充（Autoregressive Blank Infilling）与二维位置编码，统一自然语言理解与生成预训练范式。",
+    "keyTech": [
+      "Autoregressive Blank Infilling",
+      "2D Positional Encoding",
+      "Unified NLU+NLG"
+    ],
+    "source": "https://arxiv.org/abs/2103.10360",
+    "docLink": "docs/02-scaling-laws-and-gpt3.md",
+    "era": "尺度定律与对齐 2020–2022"
+  },
+  {
     "id": "pangu-alpha-2021",
     "date": "2021-04",
     "name": "盘古大模型 (PanGu-α)",
@@ -547,6 +570,29 @@
       "TPU v4 Pods",
       "Few-shot Reasoning"
     ],
+    "era": "尺度定律与对齐 2020–2022"
+  },
+  {
+    "id": "minimax-abab1-2022",
+    "date": "2022-04",
+    "name": "MiniMax abab 1",
+    "company": "MiniMax (稀宇科技)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Dense LLM",
+    "parameters": "未公开",
+    "contextWindow": "未公开",
+    "highlight": "2022 年 4 月 MiniMax 推出首个基础文本大模型 abab 1，并于同年 6 月、10 月快速迭代至 abab 2/3，开启国内早期大语言模型自主研发与商用产品探索。",
+    "keyTech": [
+      "Early Chinese Foundation LLM",
+      "Text Generation",
+      "abab Series Origin"
+    ],
+    "source": "https://www.minimax.io",
+    "docLink": "docs/07-us-cn-and-open-closed-matrix.md",
     "era": "尺度定律与对齐 2020–2022"
   },
   {
@@ -1194,6 +1240,29 @@
     "era": "寒武纪爆发 2023"
   },
   {
+    "id": "tongyi-qianwen-beta-2023",
+    "date": "2023-04",
+    "name": "通义千问 1.0 (企业邀测初版)",
+    "company": "阿里巴巴 (Alibaba)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Proprietary / Closed Beta",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Dense LLM",
+    "parameters": "未公开",
+    "contextWindow": "未公开",
+    "highlight": "2023 年 4 月阿里云峰会正式发布“通义千问”大模型并启动企业邀测，奠定阿里全栈通义生态起点，四个月后即以 Qwen-7B 开启全面开源战略。",
+    "keyTech": [
+      "Alibaba Cloud Summit",
+      "Tongyi Ecosystem Origin",
+      "Enterprise Invite Beta"
+    ],
+    "source": "https://qwen.ai",
+    "docLink": "docs/04-cambrian-explosion-2023.md",
+    "era": "寒武纪爆发 2023"
+  },
+  {
     "id": "falcon-2023",
     "date": "2023-05",
     "name": "Falcon 40B / 180B",
@@ -1345,6 +1414,29 @@
     "era": "寒武纪爆发 2023"
   },
   {
+    "id": "minimax-abab55-2023",
+    "date": "2023-05",
+    "name": "MiniMax abab 5.5",
+    "company": "MiniMax (稀宇科技)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Dense LLM",
+    "parameters": "10B+",
+    "contextWindow": "16K",
+    "highlight": "2023 年 5 月发布的早期商用中英基座（abab5.5-chat 支持 16K 上下文），在中文业界率先规模化探索近无损 INT4 量化推理与量化感知训练（QAT）。",
+    "keyTech": [
+      "16K Context",
+      "Near-Lossless INT4 PTQ/QAT",
+      "Commercial Chat API"
+    ],
+    "source": "https://www.minimax.io",
+    "docLink": "docs/07-us-cn-and-open-closed-matrix.md",
+    "era": "寒武纪爆发 2023"
+  },
+  {
     "id": "baichuan-2023",
     "date": "2023-06",
     "name": "百川 Baichuan-7B / 13B / Baichuan2",
@@ -1453,6 +1545,29 @@
       "Security AI",
       "360 Browser Integration"
     ],
+    "era": "寒武纪爆发 2023"
+  },
+  {
+    "id": "chatglm2-6b-2023",
+    "date": "2023-06",
+    "name": "ChatGLM2-6B",
+    "company": "智谱 AI / 清华大学",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Apache 2.0 Code / Open Weights",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Efficiency/Edge",
+    "parameters": "6.2B",
+    "contextWindow": "32K",
+    "highlight": "2023 年 6 月 25 日发布的第二代 6B 开源对话模型，引入 FlashAttention 与 Multi-Query Attention（MQA），并将长文本衍生版扩展至 32K 上下文。",
+    "keyTech": [
+      "FlashAttention",
+      "Multi-Query Attention (MQA)",
+      "32K Context Variant"
+    ],
+    "source": "https://github.com/THUDM/ChatGLM2-6B",
+    "docLink": "docs/04-cambrian-explosion-2023.md",
     "era": "寒武纪爆发 2023"
   },
   {
@@ -1859,6 +1974,29 @@
       "Audio Understanding",
       "Open Multimodal"
     ],
+    "era": "寒武纪爆发 2023"
+  },
+  {
+    "id": "chatglm3-6b-2023",
+    "date": "2023-10",
+    "name": "ChatGLM3-6B",
+    "company": "智谱 AI / 清华大学",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Apache 2.0 Code / Open Weights",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Efficiency/Edge",
+    "parameters": "6B",
+    "contextWindow": "8K / 32K / 128K",
+    "highlight": "2023 年 10 月开源的第三代 6B 中英双语基座，采用全新多阶段预训练与多样化 Prompt 格式，原生支持 Function Calling、代码解释器与 Agent 任务。",
+    "keyTech": [
+      "Native Function Calling",
+      "Code Interpreter",
+      "32K / 128K Context Variants"
+    ],
+    "source": "https://github.com/THUDM/ChatGLM3",
+    "docLink": "docs/04-cambrian-explosion-2023.md",
     "era": "寒武纪爆发 2023"
   },
   {
@@ -2493,6 +2631,29 @@
     "era": "多模态与效率 2024"
   },
   {
+    "id": "minimax-abab6-2024",
+    "date": "2024-01",
+    "name": "MiniMax abab 6",
+    "company": "MiniMax (稀宇科技)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "未公开",
+    "contextWindow": "未公开",
+    "highlight": "2024 年 1 月 16 日发布的 MiniMax 首个大型商业 MoE 混合专家大模型，将总容量与单次激活算力解耦，拉开后续万亿参数 abab 6.5 演进序幕。",
+    "keyTech": [
+      "Early Chinese MoE",
+      "Sparse Expert Routing",
+      "Commercial Deployment"
+    ],
+    "source": "https://www.minimax.io",
+    "docLink": "docs/07-us-cn-and-open-closed-matrix.md",
+    "era": "多模态与效率 2024"
+  },
+  {
     "id": "bitnet-b158-2024",
     "date": "2024-02",
     "name": "BitNet b1.58 (1-bit 原生低比特权重架构)",
@@ -3061,6 +3222,30 @@
     "era": "多模态与效率 2024"
   },
   {
+    "id": "grok15-2024",
+    "date": "2024-03",
+    "name": "Grok-1.5",
+    "company": "xAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Dense LLM",
+    "parameters": "未公开",
+    "contextWindow": "128K",
+    "highlight": "2024 年 3 月 28 日发布：将上下文扩展至前代 16 倍（128K）且长文本检索达满分表现，HumanEval 达 74.1%、GSM8K 达 90%，并随即衍生出多模态 Grok-1.5V。",
+    "keyTech": [
+      "128K Context",
+      "Needle In A Haystack",
+      "Coding & Math Boost",
+      "Grok-1.5V Multimodal"
+    ],
+    "source": "https://x.ai/blog/grok-1.5",
+    "docLink": "docs/07-us-cn-and-open-closed-matrix.md",
+    "era": "多模态与效率 2024"
+  },
+  {
     "id": "codegemma-2024",
     "date": "2024-04",
     "name": "CodeGemma",
@@ -3381,6 +3566,29 @@
       "Monorepo Understanding",
       "Enterprise Code AI"
     ],
+    "era": "多模态与效率 2024"
+  },
+  {
+    "id": "minimax-abab65-2024",
+    "date": "2024-04",
+    "name": "MiniMax abab 6.5 (6.5t / 6.5s)",
+    "company": "MiniMax (稀宇科技)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "~1T MoE",
+    "contextWindow": "200K",
+    "highlight": "2024 年 4 月 17 日推出的万亿参数级 MoE 系列（含旗舰 abab 6.5t 与高速版 6.5s），全面支持 200K 上下文窗口，大幅提升长文本解析与商业高性价比吞吐。",
+    "keyTech": [
+      "~1T MoE",
+      "200K Context",
+      "abab 6.5s / 6.5t Tiers"
+    ],
+    "source": "https://www.minimax.io",
+    "docLink": "docs/07-us-cn-and-open-closed-matrix.md",
     "era": "多模态与效率 2024"
   },
   {
@@ -5155,6 +5363,29 @@
     "era": "多模态与效率 2024"
   },
   {
+    "id": "kimi-k0-math-2024",
+    "date": "2024-11",
+    "name": "Kimi k0-math",
+    "company": "月之暗面 (Moonshot AI)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Proprietary / Closed Service",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "未公开",
+    "contextWindow": "未公开",
+    "highlight": "2024 年 11 月发布的月之暗面首款强化学习数学推理模型：对标 OpenAI o1-mini / o1-preview，在竞赛数学推演与长思维链自纠错上验证测试时算力扩展规律。",
+    "keyTech": [
+      "RL Math Reasoning",
+      "Long-CoT Self-Correction",
+      "o1-class Benchmark"
+    ],
+    "source": "https://kimi.moonshot.cn/",
+    "docLink": "docs/06-reasoning-and-o1-r1-era.md",
+    "era": "推理革命与智能体 2024Q4–2025"
+  },
+  {
     "id": "amazon-nova-2024",
     "date": "2024-12",
     "name": "Amazon Nova (Micro / Lite / Pro / Canvas / Reel)",
@@ -5372,6 +5603,29 @@
       "Tool Calling",
       "Open Source"
     ],
+    "era": "推理革命与智能体 2024Q4–2025"
+  },
+  {
+    "id": "kimi-k1-2024",
+    "date": "2024-12",
+    "name": "Kimi k1 (视觉思考模型)",
+    "company": "月之暗面 (Moonshot AI)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Proprietary / Closed Service",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "未公开",
+    "contextWindow": "长文本多模态",
+    "highlight": "2024 年 12 月升级自 k0-math 的原生端到端视觉思考模型：将几何图表与物理化学视觉理解直接融入长思维链推理，成为翌月 Kimi k1.5 技术报告的关键先声。",
+    "keyTech": [
+      "End-to-End Visual CoT",
+      "Multimodal RL",
+      "Geometry & Science"
+    ],
+    "source": "https://kimi.moonshot.cn/",
+    "docLink": "docs/06-reasoning-and-o1-r1-era.md",
     "era": "推理革命与智能体 2024Q4–2025"
   },
   {
@@ -6387,6 +6641,30 @@
     "era": "推理革命与智能体 2024Q4–2025"
   },
   {
+    "id": "kimi-vl-2025",
+    "date": "2025-04",
+    "name": "Kimi-VL / Kimi-VL-Thinking",
+    "company": "月之暗面 (Moonshot AI)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "16B（激活 2.8B MoE + 400M MoonViT）",
+    "contextWindow": "128K",
+    "highlight": "2025 年 4 月 9 日以 MIT 协议开源的高效 MoE 视觉语言模型，搭载原生高分辨率 MoonViT 视觉编码器，仅激活 2.8B 参数即可处理 128K 长视频与 OSWorld GUI 交互。",
+    "keyTech": [
+      "MoonViT Native Encoder",
+      "2.8B Active MoE",
+      "128K Context",
+      "MIT License"
+    ],
+    "source": "https://huggingface.co/moonshotai/Kimi-VL-A3B-Instruct",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "前沿演进 2025"
+  },
+  {
     "id": "ai2-olmo3-2025",
     "date": "2025-05",
     "name": "Allen AI OLMo 3 / Olmo Hybrid",
@@ -6706,6 +6984,30 @@
     "era": "前沿演进 2025"
   },
   {
+    "id": "minimax-m1-2025",
+    "date": "2025-06",
+    "name": "MiniMax-M1 (456B Lightning Attention 推理)",
+    "company": "MiniMax (稀宇科技)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (Apache 2.0)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "456B（激活 45.9B）",
+    "contextWindow": "1M",
+    "highlight": "2025 年 6 月以 Apache 2.0 开源全球首个大型混合注意力推理模型（提供 40K/80K 思考预算），借 Lightning Attention 支撑百万上下文超长思维链推演。",
+    "keyTech": [
+      "Lightning Attention",
+      "456B-A45.9B MoE",
+      "1M Context",
+      "Apache 2.0"
+    ],
+    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M1-80k",
+    "docLink": "docs/05-moe-long-context-efficiency.md",
+    "era": "前沿演进 2025"
+  },
+  {
     "id": "glm45-2025",
     "date": "2025-07",
     "name": "GLM-4.5",
@@ -6984,6 +7286,30 @@
     "era": "推理革命与智能体 2024Q4–2025"
   },
   {
+    "id": "kimi-k2-0905-2025",
+    "date": "2025-09",
+    "name": "Kimi K2-0905 (Kimi-K2-Instruct-0905)",
+    "company": "月之暗面 (Moonshot AI)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (Modified MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "1T（激活 32B）",
+    "contextWindow": "256K",
+    "highlight": "2025 年 9 月开源的万亿 MoE 智能体编码增强版：上下文由 128K 倍增至 256K，结合 MLA 注意力显著提升前端代码生成美感、复杂工具调用与 SWE-bench 表现。",
+    "keyTech": [
+      "1T-A32B MoE",
+      "256K Context",
+      "Agentic Frontend Coding",
+      "Modified MIT"
+    ],
+    "source": "https://huggingface.co/moonshotai/Kimi-K2-Instruct-0905",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "前沿演进 2025"
+  },
+  {
     "id": "kimi-linear-kda-2025",
     "date": "2025-10",
     "name": "Kimi Linear / KDA (增量注意力混合架构)",
@@ -7051,6 +7377,30 @@
       "World Physics"
     ],
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "前沿演进 2025"
+  },
+  {
+    "id": "minimax-m2-2025",
+    "date": "2025-10",
+    "name": "MiniMax M2 (230B Full Attention 回归)",
+    "company": "MiniMax (稀宇科技)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "230B（激活 10B）",
+    "contextWindow": "200K",
+    "highlight": "2025 年 10 月以 MIT 开源的 230B-A10B 轻量激活 MoE：研发中因稀疏注意力在多步 Agent 与编码推理召回衰减而重返全 62 层 Full Attention，成为架构折返经典范例。",
+    "keyTech": [
+      "Full Attention Pivot",
+      "230B-A10B MoE",
+      "Agentic Coding",
+      "MIT License"
+    ],
+    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M2",
+    "docLink": "docs/05-moe-long-context-efficiency.md",
     "era": "前沿演进 2025"
   },
   {
@@ -7170,6 +7520,30 @@
       "Codex-Max"
     ],
     "source": "https://openai.com/index/gpt-5-1-a-smarter-more-conversational-chatgpt/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "前沿演进 2025"
+  },
+  {
+    "id": "kimi-k2-thinking-2025",
+    "date": "2025-11",
+    "name": "Kimi K2 Thinking",
+    "company": "月之暗面 (Moonshot AI)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (Modified MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "1T（激活 32B）",
+    "contextWindow": "256K",
+    "highlight": "2025 年 11 月开源的万亿参数思考智能体，采用原生 INT4 量化感知训练（QAT），将深度思维链与动态工具调用交织，稳定连贯执行 200–300 步长程工具链。",
+    "keyTech": [
+      "Interleaved CoT + Tool Use",
+      "200-300 Sequential Steps",
+      "Native INT4 QAT",
+      "256K Context"
+    ],
+    "source": "https://huggingface.co/moonshotai/Kimi-K2-Thinking",
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
     "era": "前沿演进 2025"
   },
@@ -7339,6 +7713,54 @@
     "era": "前沿演进 2025"
   },
   {
+    "id": "gemini3-flash-2025",
+    "date": "2025-12",
+    "name": "Gemini 3 Flash",
+    "company": "Google DeepMind",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "未公开",
+    "contextWindow": "1M",
+    "highlight": "2025 年 12 月推出的高速 Flash 模型：以 Flash 级速度与低成本呈现 Pro 级推理实力，配备 1M 上下文并在视觉任务中引入可自动写代码微调画面的 Agentic Vision。",
+    "keyTech": [
+      "Agentic Vision",
+      "1M Context",
+      "Pro-grade Reasoning",
+      "Low Latency"
+    ],
+    "source": "https://blog.google/technology/google-deepmind/gemini-3-flash/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "推理革命与智能体 2024Q4–2025"
+  },
+  {
+    "id": "glm47-2025",
+    "date": "2025-12",
+    "name": "GLM-4.7",
+    "company": "智谱 AI / 清华大学",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "355B（激活 32B）",
+    "contextWindow": "200K",
+    "highlight": "2025 年 12 月 22 日 MIT 开源的编程与推理跃迁版（200K 上下文 / 128K 输出），首推 Interleaved / Preserved / Turn-level 三重思考控制，广泛接入 Claude Code 与 Cline。",
+    "keyTech": [
+      "355B-A32B MoE",
+      "Preserved Thinking",
+      "200K Context",
+      "MIT License"
+    ],
+    "source": "https://huggingface.co/zai-org/GLM-4.7",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "前沿演进 2025"
+  },
+  {
     "id": "openclaw-2026",
     "date": "2026-01",
     "name": "OpenClaw (开源持久化自主智能体平台)",
@@ -7360,6 +7782,30 @@
     ],
     "source": "https://github.com/openclaw/openclaw",
     "docLink": "docs/10-agent-mcp-and-tools-ecosystem.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "kimi-k25-2026",
+    "date": "2026-01",
+    "name": "Kimi K2.5",
+    "company": "月之暗面 (Moonshot AI)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (Modified MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "1T（激活 32B）",
+    "contextWindow": "256K",
+    "highlight": "2026 年 1 月 27 日开源的原生多模态视觉智能体大模型：将视觉感知、长程代码重构与多智能体协同统一融入 1T-A32B MoE 基座，赋能视觉驱动前端开发工作流。",
+    "keyTech": [
+      "Native Multimodal MoE",
+      "Visual Agentic Coding",
+      "256K Context",
+      "Modified MIT"
+    ],
+    "source": "https://huggingface.co/moonshotai/Kimi-K2.5",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
     "era": "超级模型与具身 2026"
   },
   {
@@ -7571,6 +8017,78 @@
     "era": "超级模型与具身 2026"
   },
   {
+    "id": "gemini31-pro-2026",
+    "date": "2026-02",
+    "name": "Gemini 3.1 Pro",
+    "company": "Google DeepMind",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "未公开",
+    "contextWindow": "1M",
+    "highlight": "2026 年 2 月发布的 Gemini 3 核心智能跃升版：在抽象逻辑基准 ARC-AGI-2 斩获 77.1% 高分，推理能力较 Gemini 3 Pro 翻倍以上，全面服务复杂工作流与直出动态 SVG。",
+    "keyTech": [
+      "77.1% ARC-AGI-2",
+      "1M Context",
+      "Complex Workflows",
+      "Animated SVG Generation"
+    ],
+    "source": "https://blog.google/technology/ai/gemini-3-1-pro/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "grok420-2026",
+    "date": "2026-02",
+    "name": "Grok 4.20",
+    "company": "xAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "未公开",
+    "contextWindow": "2M",
+    "highlight": "2026 年 2 月 Beta 亮相、3 月正式推送的 2M 超长上下文前沿模型，首推 grok-4.20-multi-agent 并行多智能体协同模式，显著压低长程深度研究中的幻觉率。",
+    "keyTech": [
+      "2M Context",
+      "Multi-Agent Beta",
+      "Low Hallucination",
+      "Reasoning & Non-Reasoning"
+    ],
+    "source": "https://docs.x.ai/",
+    "docLink": "docs/07-us-cn-and-open-closed-matrix.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "minimax-m25-2026",
+    "date": "2026-02",
+    "name": "MiniMax M2.5",
+    "company": "MiniMax (稀宇科技)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (Modified MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "229B（激活 10B）",
+    "contextWindow": "200K",
+    "highlight": "2026 年 2 月 12 日开源的轻量激活智能体大模型（229B-A10B）：针对代码工程与真实办公文档套件（Word/Excel/PPT）复杂多步生产流程深度强化，极高性价比。",
+    "keyTech": [
+      "229B-A10B MoE",
+      "Agentic Office Workflows",
+      "200K Context",
+      "Coding Economy"
+    ],
+    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5",
+    "docLink": "docs/07-us-cn-and-open-closed-matrix.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
     "id": "amazon-nova25-sonic-2026",
     "date": "2026-03",
     "name": "Amazon Nova 2.5 Sonic (端到端低时延语音)",
@@ -7636,29 +8154,6 @@
       "389B MoE Open Source",
       "WeChat Ecosystem"
     ],
-    "era": "超级模型与具身 2026"
-  },
-  {
-    "id": "minimax-m2-2026",
-    "date": "2026-03",
-    "name": "MiniMax M2 (Full Attention 回归)",
-    "company": "MiniMax (稀宇科技)",
-    "country": "CN",
-    "countryGroup": "CN",
-    "license": "Proprietary / API",
-    "licenseType": "closed",
-    "entryType": "model",
-    "category": "Reasoning",
-    "parameters": "未公开",
-    "contextWindow": "1M",
-    "highlight": "在面对高难度多步 Agent 规划与代码长程因果逻辑时因线性注意力的召回瓶颈而重返 Full Attention 全注意力，成为大模型演进中极具启发性的架构折返范例。",
-    "keyTech": [
-      "Full Attention Pivot",
-      "Agentic Reasoning",
-      "Coding SOTA"
-    ],
-    "source": "https://platform.minimax.io",
-    "docLink": "docs/05-moe-long-context-efficiency.md",
     "era": "超级模型与具身 2026"
   },
   {
@@ -7752,6 +8247,30 @@
     ],
     "source": "https://openai.com/index/introducing-gpt-5-4/",
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "minimax-m27-2026",
+    "date": "2026-03",
+    "name": "MiniMax M2.7",
+    "company": "MiniMax (稀宇科技)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (Non-Commercial MIT-style)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "229B（激活 10B）",
+    "contextWindow": "200K",
+    "highlight": "2026 年 3 月 18 日发布的自演进 MoE 迭代（229B-A10B，4 月开放非商用权重）：首推模型深度参与自身训练优化，原生支持 Agent Teams、动态工具检索与技能库。",
+    "keyTech": [
+      "229B-A10B MoE",
+      "Self-Evolution Training",
+      "Agent Teams",
+      "Dynamic Tool Search"
+    ],
+    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7",
+    "docLink": "docs/07-us-cn-and-open-closed-matrix.md",
     "era": "超级模型与具身 2026"
   },
   {
@@ -7944,6 +8463,54 @@
     "era": "超级模型与具身 2026"
   },
   {
+    "id": "grok43-2026",
+    "date": "2026-04",
+    "name": "Grok 4.3",
+    "company": "xAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "未公开",
+    "contextWindow": "1M",
+    "highlight": "2026 年 4 月 30 日亮相的高性价比 1M 上下文主力推理模型（$1.25/$2.50 每百万 Token），引入从 none 到 xhigh 五档可调推理力度并原生支持视频图像输入。",
+    "keyTech": [
+      "1M Context",
+      "Configurable Effort (none-xhigh)",
+      "$1.25/$2.50 Pricing",
+      "Tool Calling"
+    ],
+    "source": "https://docs.x.ai/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "kimi-k26-2026",
+    "date": "2026-04",
+    "name": "Kimi K2.6",
+    "company": "月之暗面 (Moonshot AI)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (Modified MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "1T（激活 32B）",
+    "contextWindow": "256K",
+    "highlight": "2026 年 4 月 20 日开源的长程工程与智能体集群强化版：在 256K 上下文中保持思维链连贯，专注大型代码仓库改造、编码驱动视觉设计与千步级 Agent Swarm 编排。",
+    "keyTech": [
+      "Long-horizon Coding",
+      "Agent Swarm",
+      "Preserve Thinking",
+      "256K Context"
+    ],
+    "source": "https://huggingface.co/moonshotai/Kimi-K2.6",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
     "id": "chinese-embodied-2026",
     "date": "2026-05",
     "name": "中国具身智能先锋矩阵 (智元 GO-2 / 自变量 WALL-A)",
@@ -8012,6 +8579,54 @@
     "era": "超级模型与具身 2026"
   },
   {
+    "id": "gemini35-flash-2026",
+    "date": "2026-05",
+    "name": "Gemini 3.5 Flash",
+    "company": "Google DeepMind",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "未公开",
+    "contextWindow": "1M",
+    "highlight": "2026 年 5 月发布的新一代高效多模态智能体主力，支持 1M 上下文与 65K 输出、内建思考与 Computer Use 能力，全面驱动 Google Search AI 模式与并发行动。",
+    "keyTech": [
+      "1M Context",
+      "Parallel Agentic Execution",
+      "Computer Use",
+      "Built-in Thinking"
+    ],
+    "source": "https://blog.google/technology/developers/gemini-3-5-frontier-intelligence-with-action/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "qwen37-max-2026",
+    "date": "2026-05",
+    "name": "Qwen3.7-Max",
+    "company": "阿里巴巴 (Alibaba)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "未公开",
+    "contextWindow": "1M",
+    "highlight": "2026 年 5 月 20 日阿里云峰会发布的百万上下文智能体旗舰（131K 输出 / 262K 思维链），可稳定执行超千次工具调用与数十小时自主工程，原生兼容 Anthropic API。",
+    "keyTech": [
+      "1M Context",
+      "1000+ Tool Calls",
+      "Anthropic API Compatible",
+      "Long-horizon Agent"
+    ],
+    "source": "https://qwen.ai/blog?id=qwen3.7",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
     "id": "doubao21-2026",
     "date": "2026-06",
     "name": "豆包 2.1 Pro (Coding/Agent 质变)",
@@ -8051,6 +8666,54 @@
       "Visual Reasoning",
       "Agent Platform"
     ],
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "claude-fable5-mythos5-2026",
+    "date": "2026-06",
+    "name": "Claude Fable 5 / Mythos 5",
+    "company": "Anthropic",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "安全与对齐",
+    "parameters": "未公开",
+    "contextWindow": "1M",
+    "highlight": "2026 年 6 月 9 日发布的 Claude 5 代双轨旗舰（1M 上下文 / 自适应思考）：Fable 5 面向公众并一度因出口管制短期调整，Mythos 5 经 Project Glasswing 仅限受审网安防御。",
+    "keyTech": [
+      "Project Glasswing",
+      "1M Context",
+      "Adaptive Thinking",
+      "Tiered Cyber Access"
+    ],
+    "source": "https://www.anthropic.com/news/claude-mythos-5-and-fable-5-redeployed",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "glm52-2026",
+    "date": "2026-06",
+    "name": "GLM-5.2",
+    "company": "智谱 AI / 清华大学",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "753B（激活 40B）",
+    "contextWindow": "1M",
+    "highlight": "2026 年 6 月 MIT 开源的 753B-A40B 百万上下文旗舰，引入跨稀疏注意力层共享索引器（IndexShare）与改进 MTP 解码层压降长程推理 FLOPs，稳居开源编程前列。",
+    "keyTech": [
+      "753B-A40B MoE",
+      "IndexShare Sparse Attention",
+      "1M Context",
+      "MIT License"
+    ],
+    "source": "https://huggingface.co/zai-org/GLM-5.2",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
     "era": "超级模型与具身 2026"
   },
   {
@@ -8365,6 +9028,30 @@
     "era": "超级模型与具身 2026"
   },
   {
+    "id": "grok46-2026",
+    "date": "2026-08",
+    "name": "Grok 4.6",
+    "company": "xAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "未公开",
+    "contextWindow": "500K",
+    "highlight": "2026 年 8 月 12 日发布的前沿编码与长程智能体模型，配置 500K 上下文与 low/medium/high/xhigh 四档显式推理预算，主打终端自动化操作与 $2/$6 低价 API 性价比。",
+    "keyTech": [
+      "500K Context",
+      "Four-tier Thinking",
+      "Agentic Coding",
+      "Terminal Automation"
+    ],
+    "source": "https://docs.x.ai/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
     "id": "claude-opus55-2026",
     "date": "2026-09",
     "name": "Claude Opus 5.5",
@@ -8529,6 +9216,54 @@
       "Hardware Neutrality"
     ],
     "source": "https://blogs.nvidia.com/blog/2026/09/03/nvidia-to-acquire-hugging-face/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "claude-fable51-mythos51-2026",
+    "date": "2026-09",
+    "name": "Claude Fable 5.1 / Mythos 5.1",
+    "company": "Anthropic",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "安全与对齐",
+    "parameters": "未公开",
+    "contextWindow": "1M",
+    "highlight": "2026 年 9 月 1 日发布的同源双版本安全迭代：沿用 1M 上下文与 128K 输出并默认开启常驻自适应思考，Fable 5.1 强化大众安全防护而 Mythos 5.1 专供受审网安防御。",
+    "keyTech": [
+      "Adaptive Thinking",
+      "1M Context",
+      "128K Output",
+      "Dual Safeguard Profiles"
+    ],
+    "source": "https://www.anthropic.com/news/claude-fable-and-mythos-5-1",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "gemini38-flash-2026",
+    "date": "2026-09",
+    "name": "Gemini 3.8 Flash / 3.8 Flash Cyber",
+    "company": "Google DeepMind",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "未公开",
+    "contextWindow": "1M",
+    "highlight": "2026 年 9 月 2 日发布，支持 low/medium/high 三档思考控制，兼顾高智商与 Flash 低延迟服务长程工程智能体；同步发布 Fairwind 计划专属的 3.8 Flash Cyber 安全版。",
+    "keyTech": [
+      "Configurable Effort Levels",
+      "Agentic Software Engineering",
+      "3.8 Flash Cyber",
+      "Fairwind Program"
+    ],
+    "source": "https://blog.google/technology/ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
     "era": "超级模型与具身 2026"
   },
@@ -8742,6 +9477,30 @@
       "Long-Horizon Agent"
     ],
     "source": "https://developer.nvidia.com/nemotron",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "deepseek-v41-flash-1017-2026",
+    "date": "2026-10",
+    "name": "DeepSeek-V4.1-Flash-1017",
+    "company": "DeepSeek (深度求索)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Efficiency/Edge",
+    "parameters": "552B 骨干 + 196B Engram（激活 8B–16B）",
+    "contextWindow": "1M",
+    "highlight": "2026 年 10 月 17 日 MIT 开源的原生多模态因果编解码（CED）稀疏 MoE，结合 196B Engram 条件记忆、CSA2 注意力与 FP4 KV Cache 大幅压缩百万上下文推理显存。",
+    "keyTech": [
+      "Causal Encoder-Decoder",
+      "196B Engram Memory",
+      "CSA2 / FP4 KV Cache",
+      "MIT License"
+    ],
+    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
     "era": "超级模型与具身 2026"
   },

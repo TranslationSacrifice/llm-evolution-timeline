@@ -118,7 +118,7 @@ Google 是现代深度学习底座（Transformer, Attention, T5, BERT, TPU 芯�
   - `Claude 3.7 Sonnet (2025.02)`：业内首推混合推理架构（Hybrid Reasoning / Extended Thinking），自由切换秒回与慢思考。
   - `Claude 4 系列 (2025.05)`：Opus/Sonnet 开启“全球最强编码模型”叙事新高度。
   - `Claude Opus 4.1 & Sonnet 4.5 (2025.08 - 11)`：深度优化子智能体任务协同。
-  - `Claude 5 家族 (2026.06 - 07)`：推出 Fable 5 / Opus 5 / Sonnet 5，全线标配 100 万上下文与自适应思考（Adaptive Thinking）。
+  - `Claude 5 家族 (2026.06 - 09)`：推出 Fable 5 / Opus 5 / Fable 5.1 / Opus 5.5，全线标配 100 万上下文与自适应思考（Adaptive Thinking）。
   - `Claude Mythos 5.2 / Haiku 5.5 (2026 下半年)`：Mythos 专攻网络安全攻防与生命科学（蛋白质/药物设计）。
 - **核心定位**：极度注重可靠性、可解释性与安全对齐，成为全球高端企业与金融/法律机构的首选闭源引擎。
 
@@ -135,10 +135,10 @@ Google 是现代深度学习底座（Transformer, Attention, T5, BERT, TPU 芯�
 由埃隆·马斯克（Elon Musk）于 2023 年 7 月创立，以激进的工程推进速度著称：
 
 - **完整迭代谱系**：
-  - `Grok-0 / Grok-1 (2023.11)`：总参数 314B 的稀疏 MoE 基础权重，2024 年 3 月宣布完全开源（Apache 2.0）。
+  - `Grok-0 / Grok-1 (2023.11) & Grok-1.5 (2024.03)`：Grok-1 开源 314B 稀疏 MoE 权重（Apache 2.0）；Grok-1.5 将上下文扩展 16 倍至 128K，并衍生视觉模型 Grok-1.5V。
   - `Grok-2 & Grok-2 mini (2024.08)`：LMSYS 排行前列，集成 FLUX 实时图像生成。
   - `Grok 3 (2025.02)`：基于田纳西州孟菲斯建立的“Colossus（巨人）”超算集群（10 万张 H100/H200 GPU），直连 X 平台实时数据，推出 DeepSearch 与 Think 模式。
-  - `Grok 4 / 4 Fast (2025.07)`：工具调用标杆，上下文扩展至 200 万 Token。
+  - `Grok 4 / 4 Fast / 4.20 / 4.3 (2025.07 - 2026.04)`：工具调用与多智能体协同演进，4.20（2M）首推 Multi-Agent 模式，4.3（1M）引入从 `none` 到 `xhigh` 五档可调推理力度。
   - `Grok 4.5 / 4.6 (2026.07 - 08)`：终端 Agentic 自动化操作（CLI / OS 自动化执行）是其主打场景；推理档位（low / medium / high / xhigh）在多代产品中逐步形成。
 - **战略定位**：追求对世界底层真实规律的无偏见探寻（Truth-seeking AI），拥有全球单集群物理算力的最高纪录之一。
 
@@ -201,7 +201,7 @@ Google 是现代深度学习底座（Transformer, Attention, T5, BERT, TPU 芯�
   - `Qwen 1.5 & Qwen 2 (2024.02 - 06)`：覆盖 0.5B 到 72B，支持稠密与 MoE 架构。
   - `Qwen 2.5 系列 (2024.09)`：18T 语料重塑，在编程（Qwen2.5-Coder）、数学（Qwen2.5-Math）领域成为全球开源标杆。
   - `QwQ-32B & Qwen 2.5-Max (2024.11 - 2025.01)`：发力慢思考与千亿闭源超级旗舰。
-  - `Qwen3 & Qwen3.8 系列 (2026)`：**Qwen3.8-27B** 采用 **Apache 2.0 宽松协议**，原生多模态能力出众；推出专注于 Agentic 复杂任务调度的 **Qwen3-Coder** 与 Qwen3.x Thinking 慢思考分支。
+  - `Qwen3 / Qwen3.6 / Qwen3.7-Max / Qwen3.8 系列 (2025 - 2026)`：**Qwen3.7-Max（2026.05）** 主打百万上下文长程千步工具调用并原生兼容 Anthropic API；**Qwen3.8-27B（2026.08）** 采用 **Apache 2.0 宽松协议**，原生多模态能力出众；配套 **Qwen3-Coder** 与 Thinking 慢思考分支。
 
 ### 3.3 字节跳动 (ByteDance / 豆包)：流量巨兽、极低成本与 Seed 全模态
 
@@ -220,11 +220,12 @@ Google 是现代深度学习底座（Transformer, Attention, T5, BERT, TPU 芯�
 脱胎于清华大学 KEG 实验室，中国大模型技术底蕴最深厚的技术先锋之一：
 
 - **完整迭代谱系**：
-  - `GLM-130B (2022)`：国内最早突破千亿参数的自研双向掩码预训练模型。
-  - `ChatGLM-6B (2023.03)`：开启单张消费级显卡本地跑大模型的全民普及潮。
+  - `GLM 论文 (2021.03) & GLM-130B (2022)`：自回归空白填充奠基论文与国内最早突破千亿参数的双向掩码预训练模型。
+  - `ChatGLM-6B / 2 / 3 (2023.03 - 10)`：开启单张消费级显卡本地跑大模型的普及潮，并快速迭代出 32K/128K 长文本与 Function Calling 支持。
   - `GLM-4 / GLM-4V (2024.01)`：全面对标 GPT-4 级全功能智能体，涵盖长文本、视觉与工具调用。
   - `CogVideoX / GLM-4-Voice (2024.08 - 10)`：开源顶尖视频生成与端到端全双工实时语音。
-  - `GLM-5 & GLM-5.3 (2026)`：推出基于 **MIT 协议**的端侧极速开源模型 **GLM-5.3-Flash**，以及面向企业级自主智能体的 **GLM-5.3**。
+  - `GLM-4.5 / 4.7 (2025.07 - 12)`：355B-A32B MoE 全线基于 **MIT 协议** 开源，GLM-4.7 引入 Preserved Thinking 并适配一线 Coding Agent。
+  - `GLM-5 / 5.2 / 5.3 (2026)`：GLM-5.2（753B-A40B MoE）以 MIT 开源 IndexShare 百万上下文旗舰，GLM-5.3-Flash 主攻端侧极速运行。
 
 ### 3.5 月之暗面 (Moonshot AI)：超长上下文与极致产品感知
 
@@ -233,7 +234,8 @@ Google 是现代深度学习底座（Transformer, Attention, T5, BERT, TPU 芯�
 - **完整迭代谱系**：
   - `Kimi Chat 200k (2023.10)`：中国长文本普及的引爆点。
   - `Kimi 200万字内测 (2024.03)`：引发行业“长文本大战”。
-  - `Kimi k1.5 (2025.01)`：探索长程多模态慢思考与强化学习规划。
+  - `Kimi k0-math / k1 / k1.5 (2024.11 - 2025.01)`：从纯数学慢思考（k0-math）、端到端视觉思考（k1）演进至完整多模态强化推理（k1.5）。
+  - `Kimi-VL / K2 系列 (2025.04 - 2026.04)`：开源轻量视觉专家 Kimi-VL（MIT）、万亿参数 MoE Kimi K2（0711 / 0905 256K 扩展 / INT4 Thinking 推理体）、原生多模态智能体 K2.5 与长程工程版 K2.6（Modified MIT）。
   - `Kimi K3 (2026)`：总参数达到 **2.8 万亿（2.8T MoE）**，主攻长期代码工程、深度记忆与复杂多模态 Agent。
 
 ### 3.6 百度 (文心一言 ERNIE)：产业全栈与企业级落地
@@ -254,9 +256,9 @@ Google 是现代深度学习底座（Transformer, Attention, T5, BERT, TPU 芯�
 ### 3.8 MiniMax (稀宇科技)：全模态 MoE 架构与长上下文折返探索
 
 - **完整迭代谱系**：
-  - `abab 5 / 6 / 6.5 (2023 - 2024)`：国内最早在基座预训练中采用 MoE 架构的先锋团队。
-  - `MiniMax-01 (2025.01)`：456B MoE（激活 45.9B），率先采用 Lightning Attention 线性注意力挑战 400 万 Token（4M Context）长上下文。
-  - `MiniMax M2 (2026.03)`：面对超复杂 Agent 规划与代码推理时线性注意力的召回瓶颈，主动重返 **Full Attention 全注意力架构**，成为大模型工业界极具代表性的一次架构折返实践。
+  - `abab 1 / 5.5 / 6 / 6.5 (2022 - 2024)`：从初代自研文本模型与 INT4 量化商用探索（abab 5.5），演进为国内最早在基座预训练规模化落地 MoE 架构（abab 6 / 万亿参数 abab 6.5）的先锋团队。
+  - `MiniMax-01 (2025.01) & MiniMax-M1 (2025.06)`：456B MoE（激活 45.9B），率先采用 Lightning Attention 线性注意力挑战 400 万 Token（4M Context），M1 更以 Apache 2.0 开源支持 1M 上下文慢思考推理。
+  - `MiniMax M2 (2025.10) & M2.5 / M2.7 (2026.02 - 03)`：M2（230B-A10B，MIT 开源）在发现超复杂编码与长程 Agent 召回衰减后主动重返 **Full Attention 全注意力架构**；随后 M2.5（办公/代码智能体）与 M2.7（自演进训练 + Agent Teams）延续 229B-A10B 高效路由路线。
   - `海螺 AI (Hailuo / MiniMax Video-01/02, 2024 - 2025)`：凭借强保真与高物理动态生成，在全球文生视频领域异军突起。
   - `MiniMax M3 / M3.1-Flash (2026)`：总参数约 **428B（单步激活 23B）** 的多模态 MoE 开源模型，专长于 Agent 自主规划与网络安全分析。
 

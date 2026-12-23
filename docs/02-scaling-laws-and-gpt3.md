@@ -105,6 +105,7 @@ timeline
 
 1. **北京智源研究院（BAAI）与清华大学**：
    - **CPM (Chinese Pre-trained Model, 2020.12)**：由清华孙茂松、刘知远团队发起，中国首个开源的大规模中文语言模型（2.6B），打破了当时大模型领域全英文训练语料的垄断。
+   - **GLM 预训练架构论文 (2021.03)**：清华 KEG 与智谱发表《GLM: General Language Model Pretraining with Autoregressive Blank Infilling》，提出自回归空白填充与二维位置编码，统一 NLU 与 NLG 预训练范式，奠定日后 GLM-130B 与 ChatGLM 全系的底层基石。
    - **悟道 2.0 (WuDao 2.0, 2021.06)**：规模高达 1.75 万亿参数（采用 MoE 混合专家架构），在 FastMoE 框架下实现了千亿/万亿规模的稀疏激活训练探索。
 2. **华为与鹏城实验室：盘古大模型（PanGu-$\alpha$, 2021.04）**：
    - 参数量达到 **2000 亿（200B）**，基于 2048 块国产华为昇腾 910 芯片（Ascend 910）及 MindSpore 框架完成端到端全自研训练，验证了全栈国产算力支撑超大规模分布式训练的可行性。
