@@ -194,9 +194,9 @@ Grok-0 (2023.07) ──> Grok-1 (2023.11 / 314B Apache 2.0) ──> Grok-1.5 (20
 | [第一章：起源与基石 (2017-2019)](docs/01-genesis-and-transformer.md) | Transformer, GPT-1, BERT, GPT-2, T5 | 循环网络瓶颈突破、自注意力原理、自回归与双向掩码范式确立 |
 | [第二章：尺度定律与 GPT-3 (2020-2021)](docs/02-scaling-laws-and-gpt3.md) | Scaling Laws, GPT-3, CPM, 盘古, Chinchilla | 幂律规律指导千亿投入、涌现能力辩证、算力最优配置修正 |
 | [第三章：对齐革命与 ChatGPT (2022)](docs/03-chatgpt-and-alignment.md) | InstructGPT, RLHF, PPO, ChatGPT, Claude 原型 | 语言概率续写与人类意图对齐、3H原则、RLAIF 宪政自省 |
-| [第四章：寒武纪大爆发与搜索战 (2023)](docs/04-cambrian-explosion-2023.md) | GPT-4, LLaMA 1/2, New Bing, Bard, Phi, ChatGLM, 文心, 通义 | 搜索入口白刃战、Prometheus RAG、万亿 MoE、小模型 SLM、百模大战 |
+| [第四章：寒武纪大爆发与搜索战 (2023)](docs/04-cambrian-explosion-2023.md) | GPT-4, LLaMA 1/2, New Bing, Bard, Phi, ChatGLM, 文心, 通义 | 搜索入口白刃战、Prometheus RAG、GPT-4 架构未披露与 MoE 争议、小模型 SLM、百模大战 |
 | [第五章：架构能效与长上下文 (2023末-2024中)](docs/05-moe-long-context-efficiency.md) | Gemini 1.5, GPT-4o, Claude 3.5, LLaMA 3.1, DeepSeek-V2 | 百万 Token 大海捞针、端到端语音交互、MLA 低显存压缩与降本 |
-| [第六章：深度推理与后训练强化 (2024末-2025)](docs/06-reasoning-and-o1-r1-era.md) | OpenAI o1/o3, DeepSeek-V3, DeepSeek-R1, QwQ | 数据墙危机、Test-Time Compute 慢思考、GRPO 与纯 RL 顿悟涌现 |
+| [第六章：深度推理与后训练强化 (2024末-2025)](docs/06-reasoning-and-o1-r1-era.md) | OpenAI o1/o3, DeepSeek-V3, DeepSeek-R1, QwQ | 数据墙危机、Test-Time Compute 慢思考、GRPO、R1-Zero 无 SFT 起步与 R1 多阶段训练 |
 | [第七章：中美双雄与开源/闭源演进矩阵](docs/07-us-cn-and-open-closed-matrix.md) | 中美欧企业战略阵型、54 家机构档案（含 15 家深度演化拆解） | 算力供给差异下的系统工程突破、代差收敛周期、私有化落地 |
 | [第八章：未来展望与未解挑战](docs/08-future-horizons-and-challenges.md) | SSM/Mamba, 具身智能, 世界模型, 能源墙 | 后 Transformer 骨干网络、通用工具协议、物理模拟与合成数据陷阱 |
 | [第九章：前沿裂变与范式重构 (2025-2026)](docs/09-frontier-2025-2026-and-system1-decision.md) | GPT-5/6, Claude 5/Mythos, Gemini 4 (Argon/Carbon/Hydrogen/Neon), Gemma 4 31B, Muse Spark/Glimmer, Qwen3.8-27B, Nemotron 3.5 Super VL, Inkling 2 Mini, Jev, Decision 3.0, 具身/世界模型 | 旗舰内生统一、Gemini 4化学元素矩阵、Meta 商业服务与分层权重并行、Jev“智能 if 语句”决策模型破局、具身控制与世界仿真分流 |

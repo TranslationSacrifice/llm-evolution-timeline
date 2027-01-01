@@ -100,7 +100,7 @@
       "Copilot+ PC / Recall"
     ],
     "coreStrengths": "企业工作流入口、多模型 Azure 与硬件—模型协同",
-    "computeEcosystem": "全球微软 Azure 超级 AI 计算网络、自研 Maia 100 芯片与深度绑定 OpenAI 集群",
+    "computeEcosystem": "Azure 全球云、自研 Maia 芯片和 NVIDIA 等加速器；OpenAI 为重要非排他合作伙伴",
     "evolutionArc": {
       "essence": "工作入口和算力消耗，不必押注单一模型赢家",
       "origin": "2023 年借 OpenAI 资本同盟突袭发布 New Bing (Prometheus RAG)，快速打通 Windows / Office / GitHub Copilot 庞大商业分发网。",
@@ -186,7 +186,7 @@
       "V4.1-Flash (05 / 1017 / 1214, MIT 开源 & GPU+昇腾联合训练)",
       "DeepInfer (昇腾生产级推理引擎)"
     ],
-    "coreStrengths": "第一性原理架构重构、MLA 压缩显存 93.3%、DeepSeekMoE 细粒度路由、FP8 全流程训练、纯 RL 顿悟涌现、极致性价比",
+    "coreStrengths": "MLA、DeepSeekMoE、FP8 训练、GRPO 与强化推理研究、开放权重部署效率",
     "computeEcosystem": "中等规模 NVIDIA H800 集群 (工程极致调优，突破算力外部限制)",
     "evolutionArc": {
       "essence": "把效率瓶颈当作架构问题，而非只压缩预算",
@@ -401,7 +401,7 @@
       "Grok 4 / 4 Fast / 4.20 / 4.3 (1M–2M 上下文与 Multi-Agent)",
       "Grok 4.5 / 4.6 / 4.7 (500K 编码与自验证主力)"
     ],
-    "coreStrengths": "算力暴力美学、田纳西孟菲斯 Colossus 10万+ GPU 单一超算集群、X (Twitter) 独家实时全球数据流、强悍终端执行与 $2/$6 极致性价比",
+    "coreStrengths": "Colossus 算力基础设施、X 平台实时检索、终端智能体工具与分档 API",
     "computeEcosystem": "全球最大规模物理 GPU 集群之一 (Colossus 100k H100/H200/B200 超算)",
     "evolutionArc": {
       "essence": "算力建设的速度并非完成任务的速度",

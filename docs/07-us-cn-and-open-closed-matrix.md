@@ -16,8 +16,9 @@
  核心驱动力        第一性原理科学探索、算法先发优势、资本高冗余    系统工程极度优化、算法效率突破、应用场景纵深
  算力基础设施      10万+ 卡 H100/B200 超算集群 (Colossus 等)    算力供给受限环境，深挖单卡利用率与架构降耗 (MLA/FP8)
  商业变现路径      云算力绑定 (Azure/AWS/GCP)、企业 API、SaaS    国民级超级 App 原生重塑、极低成本 API、私有化部署
- 开源贡献力量      Meta (LLaMA 系列领头羊)                       Alibaba (Qwen 全栈矩阵)、DeepSeek (全尺寸/蒸馏平权)
- 闭源领跑阵营      OpenAI、Anthropic、Google                     百度、字节跳动、月之暗面、智谱 AI (兼顾开源)
+ 开放权重示例      Meta (Llama/Muse Open)、Google (Gemma)、Ai2    阿里 Qwen、DeepSeek、Kimi、智谱
+ 商业服务示例      OpenAI、Anthropic、Google、Meta              百度、字节跳动、Kimi、智谱
+                 （两行非互斥；同一机构可以同时经营两种形态）
 ```
 
 ---
@@ -33,7 +34,7 @@
 | **OpenAI** | **从出售答案到出售完成任务的能力** | GPT-6.3 Astra 与工具链体现长程执行路线；微软新协议不再排他，并接入 Google Cloud。判断：护城河更接近任务可靠性、工具和分发，而非单项榜单。 [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) · [微软合作新阶段](https://openai.com/index/next-phase-of-microsoft-partnership/) · [Google Cloud](https://openai.com/index/openai-models-google-cloud/) | 看每个任务的完成成本、成功率及采用，而非最高分。 |
 | **Anthropic** | **用可控自主性换取长期企业信任** | Claude Opus/Sonnet 5.6 公布领域安全限制与行为评估。判断：代码、知识工作与 MCP 的关键不是独占能力，而是可靠执行与可审计边界。 [Claude 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | 观察安全约束的有效性及其成本。 |
 | **Google DeepMind** | **把模型优势变成整条技术链的优势** | Gemini 与 TPU 8 系列在长上下文、实时推理和不同部署档位上配合。判断：模型、硬件、云和产品接口构成系统竞争，而非一项技术必胜。 [TPU](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/) · [Gemini 后训练](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) | 看端到端成本、能力与真实反馈是否持续改善。 |
-| **Meta** | 美 | Llama 1~4, Muse Spark/Open, Glimmer | 闭源 API + 开放权重（不同许可） | NVIDIA GPU | 分层开放与服务并行 |
+| **Meta** | **闭源前沿服务与可部署权重并行，而非反复叛变** | Muse Spark Open（816B-A42B）于 2026-10-15 公布，使用自有许可；Glimmer 使用 Apache 2.0。判断：分层开放可以同时推动部署生态和 API 服务。 [Muse Spark Open](https://dev.meta.ai/resources/blog/build-with-muse-spark-open) · [Muse 文档](https://dev.meta.ai/docs/overview) | 看各档权重发布间隔和许可变化。 |
 | **DeepSeek** | **把效率瓶颈当作架构问题，而非只压缩预算** | V3 以 MLA、MoE、FP8 联动降低训练与推理成本。R1-Zero 与 R1 训练路线不同。判断：开放权重和效率是系统工程竞争，不是简单成本神话。 [V3 报告](https://arxiv.org/abs/2412.19437) · [R1](https://github.com/deepseek-ai/DeepSeek-R1) | 观察端到端部署成本、硬件约束和独立复现。 |
 | **阿里 Qwen** | **把不同部署预算变成同一模型生态** | Qwen4-35B-A3B 主参数 35B、激活约 3B，另含 20B n-gram 嵌入及 2B MTP；云端亦有 Max 旗舰。判断：档位与生态的可移植性比某个模型版本更持久。 [Qwen4](https://github.com/QwenLM/Qwen4) · [模型卡](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 看迁移成本、量化部署资源与云服务采用。 |
 | **字节跳动** | **把内容生产和生产级调用磨成模型** | Seed 2.0/2.1 面向分档调用、长程任务及多模态；创作工具形成另一条产品场景。判断：真实工作反馈的机会不等于用户数据直接用于训练。 [Seed 2.0](https://seed.bytedance.com/en/blog/seed-2-0-official-launch) · [Seed 2.1](https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity) | 看单位创作任务和办公任务成本与留存。 |
@@ -74,9 +75,9 @@ OpenAI 经历了从“非营利学术实验室”到“科技商业巨无霸”�
   - `gpt-oss (2025.08)`：通过 Ollama 等渠道开放的部分本地部署蒸馏权重 (20b/120b)。
   - `GPT-5.6 (2026.07)`：确立 Luna（轻量）、Terra（主力）、Sol（科研推理）三档家族。
   - `GPT-6 / 6.1 (2026.09 - 10)`：跨模态因果演化与自主智能体深度重构（GPT-6 于 2026-09 发布）。
-- **商业模式**：与微软深度绑定（Microsoft Azure 独家云合作与 Office Copilot 赋能），通过 ChatGPT Plus 订阅与开发者 API 变现。
+- **商业模式**：ChatGPT 订阅、开发者 API 与企业工具；2026 年 4 月 27 日修订协议后，微软仍是主要云合作伙伴，IP 许可改为非排他，OpenAI 可经不同云提供商提供产品。[官方协议](https://openai.com/index/next-phase-of-microsoft-partnership/)
 
-### 2.2 Google / DeepMind：Transformer 的发源地与全栈反攻者
+### 2.2 Google / DeepMind：Transformer、模型与硬件全栈
 
 Google 是现代深度学习底座（Transformer, Attention, T5, BERT, TPU 芯片）的真正奠基者。2023 年将 Google Brain 与 DeepMind 强强合并为 Google DeepMind，构建了全栈自研的生态闭环：
 
@@ -109,7 +110,7 @@ Meta 从 Llama 开放权重发展到 Muse 商业服务与分层开放权重并�
   - `Muse Spark Open (2026.10.15)`：816B-A42B 开放权重，采用自有 Muse Model License；并行的 Muse Glimmer 使用 Apache 2.0。[官方发布](https://dev.meta.ai/resources/blog/build-with-muse-spark-open)
 - **战略演进**：从单纯的模型层商品化（Commoditization），演进至开源防御与核心前沿闭源变现双轨运行。
 
-### 2.4 Anthropic：AI 安全、代码编程与企业级信誉之王
+### 2.4 Anthropic：AI 安全、代码编程与企业级工作流
 
 由前 OpenAI 核心研发成员（Dario Amodei 等）出走创立，获得亚马逊（AWS）与谷歌数十亿美元战略投资：
 
@@ -133,7 +134,7 @@ Meta 从 Llama 开放权重发展到 Muse 商业服务与分层开放权重并�
 - **全线重构 Copilot 生态**：依托 Windows 与 Office 办公套件（Word、Excel、PowerPoint、Teams），统一包装为 Copilot 助手，跑通大模型 C 端与 B 端软件订阅分发闭环。
 - **小语言模型（SLM）先驱：Phi 系列**：提出“Textbooks Are All You Need”哲学，研发开源 **Phi-1、Phi-2、Phi-3、Phi-4 系列**，通过教材级合成数据（Synthetic Data）预训练，证明 1B-3B 级别的极小模型也能拥有媲美 10 倍以上大模型的逻辑推理能力。
 
-### 2.6 xAI：马斯克的十万卡超算与实时激进派
+### 2.6 xAI：算力基础设施、检索与终端工作流
 
 由埃隆·马斯克（Elon Musk）于 2023 年 7 月创立，以激进的工程推进速度著称：
 
@@ -143,7 +144,7 @@ Meta 从 Llama 开放权重发展到 Muse 商业服务与分层开放权重并�
   - `Grok 3 (2025.02)`：基于田纳西州孟菲斯建立的“Colossus（巨人）”超算集群（10 万张 H100/H200 GPU），直连 X 平台实时数据，推出 DeepSearch 与 Think 模式。
   - `Grok 4 / 4 Fast / 4.20 / 4.3 (2025.07 - 2026.04)`：工具调用与多智能体协同演进，4.20（2M）首推 Multi-Agent 模式，4.3（1M）引入从 `none` 到 `xhigh` 五档可调推理力度。
   - `Grok 4.5 / 4.6 (2026.07 - 08)`：终端 Agentic 自动化操作（CLI / OS 自动化执行）是其主打场景；推理档位（low / medium / high / xhigh）在多代产品中逐步形成。
-- **战略定位**：追求对世界底层真实规律的无偏见探寻（Truth-seeking AI），拥有全球单集群物理算力的最高纪录之一。
+- **战略定位**：追求对世界底层真实规律的无偏见探寻（Truth-seeking AI），通过 Colossus 建设训练基础设施，实际能力应以任务结果判断。
 
 ### 2.7 TypeSafe AI：System 1 纯决策模型与“智能 if 语句”开创者
 
@@ -166,7 +167,7 @@ Meta 从 Llama 开放权重发展到 Muse 商业服务与分层开放权重并�
   - `Devstral / Magistral / Voxtral 3 / Le Chonk (2025-2026)`：在代码生成、垂直推理、全双工语音智能体与网络安全全面布局。
 - **Cohere（加拿大）**：专注于企业级 RAG、向量检索与多语言服务。
   - `Command R / R+ (2024.03)`：35B/104B，企业级 RAG 检索增强与工具调用行业黄金标准。
-  - `Command A (2025.03)`：111B（激活 23B）企业级高效 MoE 模型。
+  - `Command A (2025.03)`：111B 文本模型，三层滑窗注意力间隔一层全局注意力；研究权重 CC-BY-NC-4.0 与 AUP，非稀疏 MoE。2026 年的 Command A+ 是独立 MoE 后继模型。[模型卡](https://huggingface.co/CohereLabs/c4ai-command-a-03-2025)
   - `Aya 23 / Aya Expanse (2024)`：覆盖 23+ 语言的大规模开源多语言模型，推动全球非英语语言平权。
 
 ### 2.9 云计算与全开源标杆：Amazon、Apple 与 Allen AI (AI2)
@@ -289,11 +290,11 @@ Meta 从 Llama 开放权重发展到 Muse 商业服务与分层开放权重并�
 
 ```mermaid
 graph TD
-    Closed[闭源巨头: OpenAI / Anthropic / Google<br/>拥有最大规模算力与私有真实交互数据]
-    Open[开源主力: Meta / Alibaba / DeepSeek<br/>推动算法效率重构与全球开发者平权]
+    Closed[商业 API 示例: OpenAI / Anthropic / Google / Meta<br/>前沿服务与产品交付]
+    Open[开放权重示例: Meta / Alibaba / DeepSeek / Kimi / Google<br/>不同许可证与可部署性]
     
     Closed -->|前沿能力探索: 首发 o1/o3/4o| Gap[按任务和评测追踪能力差距]
-    Gap -->|开源复现与算法反杀: DeepSeek R1/V3| Open
+    Gap -->|开放研究与复现: DeepSeek R1/V3| Open
     
     Open -->|蒸馏与本地部署| Local[边缘端/企业私有化安全落地]
     Open -->|倒逼闭源降价| PriceWar[推理价格竞争与部署成本变化]
@@ -316,14 +317,14 @@ graph TD
 | :--- | :---: | :--- | :--- | :--- | :--- |
 | **OpenAI** | 美 | GPT-1~4o, o1, o3, GPT-5/6, gpt-oss | 闭源 API (早期与蒸馏开源) | NVIDIA / Azure 超算 | 前沿尺度定律拓荒者，逻辑推理与强化学习领航 |
 | **Google** | 美 | T5, PaLM, Bard, Gemini 1.5/2/3/4, Gemma | 闭源 API + 开放权重 | 自研 TPU v4/v5/v6 | Transformer 发明者，自研全栈硬件，原生多模态 |
-| **Meta** | 美 | LLaMA 1~3.3, Llama 4, Muse Spark（代号 Avocado） | 开源权重 -> 旗舰转向闭源 | NVIDIA GPU 万卡集群 | 全球开源领袖，Muse Spark 成为闭源转折关键节点 |
+| **Meta** | 美 | Llama 1~4, Muse Spark / Spark Open, Glimmer | 商业 API + 分层开放权重（不同许可） | NVIDIA GPU | 商业服务与部署生态并行 |
 | **Anthropic**| 美 | Claude 1~3.7, Claude 4/5, Mythos | 闭源 API | AWS Trainium / NVIDIA | 宪政 AI，代码生成、混合推理与 MCP 标准制定者 |
 | **xAI** | 美 | Grok-1 (开源), Grok-2/3/4, Grok 4.5/4.6 | 开源+闭源 | 10万卡 Colossus 集群 | 拥有单集群最大卡数，实时社交数据驱动，四档推理开关 |
 | **Microsoft**| 美 | New Bing, Copilot, Phi-1~4 | 开源小模型 + 闭源服务 | Azure / 自研 Maia / NVIDIA | Prometheus 搜索编排，商业 RAG 标杆，高质量合成数据 SLM 先驱 |
 | **TypeSafe AI**| 美 | Jev (System 1 纯决策模型) | 专有决策 API | 专用低延迟推理架构 | 70-500ms 纯类型化离散决策，打破自回归文本范式 |
 | **Mistral AI**| 欧 | Mistral 7B, Mixtral 8x7B/8x22B, Mistral Large | 开源权重 + 商业闭源 | 欧洲主权云 / NVIDIA | 欧洲主权大模型领袖，MoE 架构与企业级 Agent 矩阵 |
 | **Cohere** | 加 | Command R/R+, Command A, Aya 23 | 商业 API + 开源多语言 | 混合云 | 企业级高保真 RAG、工具调用与多语言平权先锋 |
-| **DeepSeek** | 中 | DeepSeek-V1~V3, R1, V4/V4.1-Flash | 开放权重 (MIT) + 极低价 API | NVIDIA 集群 (工程极致) | MLA 显存优化，FP8 训练，纯 RL 顿悟涌现，全球颠覆 |
+| **DeepSeek** | 中 | DeepSeek-V1~V3, R1, V4/V4.1-Flash | 开放权重 (MIT) + 极低价 API | NVIDIA 集群 (工程极致) | MLA 与 FP8 效率研究、R1-Zero 无 SFT 起步的 RL、R1 多阶段训练 |
 | **阿里巴巴** | 中 | 通义千问 Qwen 1~2.5, QwQ, Qwen3 | 开放权重 (Apache 2.0) + 云 API | 阿里云集群 + 倚天芯片 | 中国开源第一阵营，尺寸最全，Coder/Math/Agent 领跑 |
 | **字节跳动** | 中 | 豆包通用模型, 豆包 1.5 Pro, Seed 2.0 | 闭源服务 + 火山引擎 API | 超大规模集群 | 超级 App 原生赋能，日均 Token 消费天花板，“厘时代”价格战先锋 |
 | **智谱 AI** | 中 | ChatGLM 1~3, GLM-4, GLM-5.3-Flash | 开源 (MIT) + 闭源商业化 | 国产芯片适配 + NVIDIA | 清华 KEG 渊源，单卡低显存部署普及者，全模态布局 |
@@ -331,11 +332,11 @@ graph TD
 | **百度** | 中 | ERNIE 文心 1.0~4.0 Turbo | 闭源服务 + 云 API | 百度飞桨 + 昆仑芯/NVIDIA | 知识增强预训练，软硬一体协同，国内产业渗透广泛 |
 | **腾讯** | 中 | 混元 Hunyuan-Large, HY-World 2.0 | 闭源服务 + 核心开源 | 腾讯云集群 | 389B MoE 开源巨模，深度集成微信与数字娱乐生态 |
 | **MiniMax** | 中 | MiniMax-01 (4M), M2 (回归 Full Attn), M3 | 开源权重 + API | 混合算力 | 早期押注 MoE，4M 上下文 Lightning Attention 与架构折返代表 |
-| **华为** | 中 | 盘古 Pangu 1.0~5.5 (718B MoE 深度思考) | 闭源企业云服务 | 昇腾 910B/910C 全栈国产 | 昇腾软硬全栈自主可控，工业大模型与具身世界模型标杆 |
+| **华为** | 中 | 盘古、openPangu-2.0 Flash / Pro | 企业云服务 + 开放权重（专用许可） | 昇腾 | 模型训推与计算平台协同 |
 | **美团** | 中 | LongCat-1.0, LongCat-2.0 (1.6T MoE) | 开放权重 (MIT) | 全链路国产自主算力芯片 | 1.6 万亿 MoE 国产芯片训练里程碑，本地生活场景 Agent |
 | **蚂蚁集团** | 中 | 百灵, Ling-1T/2.5-1T, Ring-1T 慢思考 | 开放权重 (Open Weights)| 分布式金融智算集群 | 万亿开源推理矩阵，全模态 Ming-Flash-Omni，金融级严谨推理 |
 | **小米** | 中 | MiMo 家族 (MiMo-7B / V2.5 Pro 全模态) | 开放权重 + 端侧集成 | 混合算力 + 亿级终端 | 端云协同原生全模态架构，极低推理性价比，HyperOS 人车家生态 |
-| **Amazon** | 美 | Amazon Nova 2, Nova 2.5 Sonic, Nova Act | 闭源 Bedrock 云 API | 自研 Trainium 2 / Inferentia | AWS Bedrock 企业数据隔离，UI 操控 Agent 与端到端实时音频 |
+| **Amazon** | 美 | Nova 系列、Ergo | Bedrock API + 开放权重（Ergo） | Trainium / Inferentia | 多模型企业服务与运行时治理 |
 | **Apple** | 美 | Apple Foundation Models (AFM 1~3) | 专有端侧部署 | Apple Silicon 神经引擎 | 端侧 3B 稠密+20B 稀疏 MoE 混合架构，私有云计算极致隐私保护 |
 | **Allen AI** | 美 | OLMo 1/2/3, Olmo Hybrid (混合架构) | 100% 全链路全透明真开源 | 学术联盟超算 | 语料、清洗代码、检查点 Checkpoints 与权重全部开源的科研灯塔 |
 | **百川智能** | 中 | Baichuan-7B/13B, Baichuan 2/3/4 | 开源权重 + 闭源医疗/企业 | 混合算力 | 王小川创立，医疗/知识搜索垂直领域深耕 |

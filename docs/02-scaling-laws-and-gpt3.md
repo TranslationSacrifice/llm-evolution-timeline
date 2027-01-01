@@ -71,7 +71,7 @@ cheese => [模型直接生成: fromage]
 ### 2.3 商业与开放模式的重大转折
 
 GPT-3 标志着 OpenAI **从非营利研究机构转向商业化封闭 API 体系的转折点**。
-- OpenAI 不再公开发布模型权重与训练代码，转而独家授权微软并提供收费 API 访问。
+- GPT-3 权重与训练代码未公开；2020 年 OpenAI 将 GPT-3 技术授权给微软，同时继续提供开发者 API。[官方公告](https://openai.com/index/openai-licenses-gpt-3-technology-to-microsoft/) 此为彼时安排，不是永久独占结论。
 - 这一举措直接促成了后来开源大模型阵营（如 EleutherAI、Meta LLaMA 等）的诞生，大模型领域“闭源商业护城河”与“开源平权”的斗争序幕正式拉开。
 
 ---

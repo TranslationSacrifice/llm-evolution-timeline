@@ -1,6 +1,6 @@
 # 第六章：深度推理与后训练强化革命 (2024 末 - 2025/2026) —— 从预训练尺度到推理期算力缩放
 
-> **核心主题**：数据墙危机、System 1 到 System 2 认知跃迁、推理期计算扩展（Test-Time Compute Scaling）、OpenAI o1/o3、DeepSeek-V3/R1 全球风暴与纯 RL 涌现。
+> **核心主题**：数据墙危机、System 1 到 System 2 认知跃迁、推理期计算扩展（Test-Time Compute Scaling）、OpenAI o1/o3、DeepSeek-V3 的工程效率、R1-Zero 无 SFT 起步的 RL 与 R1 多阶段训练。
 
 ---
 
@@ -93,7 +93,7 @@ flowchart TD
     Distill --> World[全球本地端侧部署与端侧推理爆发]
 ```
 
-### 4.1 颠覆性实验：DeepSeek-R1-Zero 的纯强化学习探索
+### 4.1 DeepSeek-R1-Zero 的无 SFT 起步强化学习探索
 
 DeepSeek-R1-Zero 彻底跳过了传统的“监督微调冷启动（Supervised Fine-Tuning, SFT）”，直接在基座模型上应用大规模强化学习算法（**GRPO: Group Relative Policy Optimization**，移除了昂贵的 Critic 评价网络，利用分组样本相对分数计算优势函数）：
 
@@ -159,7 +159,7 @@ DeepSeek-R1-Zero 彻底跳过了传统的“监督微调冷启动（Supervised F
 | **Gemini 2.0 Flash**| Google (美) | 2024.12 | 闭源 API | 原生多模态 + 实时流式响应 | 毫秒级端到端音视频多模态 Agent 体验 |
 | **DeepSeek-V3** | DeepSeek (中) | 2024.12 | 权重开源 | 671B MoE (激活 37B), FP8 | 约 557.6 万美元正式训练估算（非全部研发费用），DualPipe/MTP |
 | **OpenAI o3** | OpenAI (美) | 2025.04 | 闭源 API | 极致推理期强化搜索 | AIME 96.7% 近乎满分，前沿数学与代码天花板 |
-| **DeepSeek-R1** | DeepSeek (中) | 2025.01 | 权重/蒸馏全开源 | 671B MoE, GRPO 纯强化探索 | R1-Zero 探索无 SFT 起步的 RL；R1 经冷启动和多阶段训练 |
+| **DeepSeek-R1** | DeepSeek (中) | 2025.01 | 权重/蒸馏全开源 | 671B MoE, GRPO 与多阶段训练 | R1-Zero 探索无 SFT 起步的 RL；R1 经冷启动和多阶段训练 |
 | **Kimi k1.5** | 月之暗面 (中) | 2025.01 | 闭源 API | 多模态长程强化推理 | 兼顾超长文本记忆与复杂多步多模态逻辑规划 |
 
 ---

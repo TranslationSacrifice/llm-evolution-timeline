@@ -2776,7 +2776,7 @@ window.TIMELINE_DATA = [
     "category": "Reasoning",
     "parameters": "7B",
     "contextWindow": "4096",
-    "highlight": "提出群组相对策略优化算法 (GRPO)，无需单独训练昂贵的 Critic 价值网络即可高效开展强化学习，在 MATH 基准上取得 51.7% 战平 Gemini 1.0 Pro，为 R1 的纯 RL 涌现奠定算法原点。",
+    "highlight": "提出群组相对策略优化（GRPO），以组内相对评分降低 PPO 的价值网络开销；MATH 取得 51.7%（无外部工具与投票），并为后续 R1-Zero 强化推理探索提供基础。",
     "keyTech": [
       "GRPO Algorithm",
       "Rule-based RL",
@@ -2784,7 +2784,9 @@ window.TIMELINE_DATA = [
       "MATH 51.7%"
     ],
     "docLink": "docs/05-moe-long-context-efficiency.md",
-    "era": "多模态与效率 2024"
+    "era": "多模态与效率 2024",
+    "source": "https://arxiv.org/abs/2402.03300",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "gemini-1-5-pro-2024",
