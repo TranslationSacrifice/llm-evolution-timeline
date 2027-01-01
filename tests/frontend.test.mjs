@@ -68,7 +68,7 @@ function makeElement(tag = 'div', attrs = {}, textContent = '') {
   return el;
 }
 
-function createHarness() {
+function createHarness(overrides = {}) {
   const html = readText('index.html');
   const ids = new Map();
   for (const m of html.matchAll(/id="([^"]+)"/g)) {
@@ -172,7 +172,7 @@ function createHarness() {
 
   vm.createContext(context);
   vm.runInContext(readText('data/timeline.js'), context, { filename: 'data/timeline.js' });
-  vm.runInContext(readText('data/snapshots.js'), context, { filename: 'data/snapshots.js' });
+  vm.runInContext(overrides.snapshots || readText('data/snapshots.js'), context, { filename: 'data/snapshots.js' });
   vm.runInContext(readText('data/company-profiles.js'), context, { filename: 'data/company-profiles.js' });
   vm.runInContext(readText('assets/app.js'), context, { filename: 'assets/app.js' });
 
@@ -262,4 +262,33 @@ test('time capsule modal loads snapshots and filters pending vs reviewed', async
   for (const snap of snapshots) {
     assert.ok(listHtml.includes(snap.topic), `Capsule list missing topic: ${snap.topic}`);
   }
+});
+
+
+test('coverage month and source count are derived from timeline rows', async () => {
+  const { windowObj, ids } = createHarness();
+  await windowObj.__atlas.init();
+  const timeline = JSON.parse(readText('data/timeline.json'));
+  const dates = timeline.map(r => r.date).sort();
+  assert.ok(ids.get('dataNote').textContent.includes(dates[0] + ' 至 ' + dates.at(-1)));
+  assert.ok(ids.get('dataNote').textContent.includes('非事实核验率'));
+});
+
+test('capsule evidence log renders dates and source links, and blocks unsafe urls', async () => {
+  const snapshots = JSON.parse(readText('data/snapshots.json'));
+  snapshots[0].observations = [{
+    observedAt: '2027-01-01', effect: 'supports', note: '新案例 <有限>',
+    sources: ['https://example.com/evidence', 'javascript:alert(1)']
+  }];
+  const { windowObj, ids } = createHarness({
+    snapshots: 'window.TIMELINE_SNAPSHOTS = ' + JSON.stringify(snapshots) + ';'
+  });
+  await windowObj.__atlas.init();
+  ids.get('capsuleBtn').dispatch('click', {});
+  await new Promise(r => setTimeout(r, 0));
+  const output = ids.get('capsuleList').innerHTML;
+  assert.ok(output.includes('2027-01-01 · 支持线索'));
+  assert.ok(output.includes('新案例 &lt;有限&gt;'));
+  assert.ok(output.includes('href="https://example.com/evidence"'));
+  assert.ok(!output.includes('javascript:'));
 });
