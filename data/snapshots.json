@@ -17,7 +17,18 @@
     "status": "reversed",
     "statusLabel": "🔄 已被反转",
     "reviewedAt": "2026-12",
-    "retrospective": "2026 年初 Meta 原 Llama 5 继任线（内部代号 Avocado）转为闭源商业 API（Muse Spark / Wonder / Ember），仅保留 Muse Glimmer 等端侧开源分支。开源生态主引擎转向中国实验室（DeepSeek、Qwen、Kimi、LongCat）及 AWS Ergo、AI2、Thinking Machines 等多极力量。"
+    "retrospective": "2026 年初 Meta 原 Llama 5 继任线（内部代号 Avocado）转为闭源商业 API（Muse Spark / Wonder / Ember），仅保留 Muse Glimmer 等端侧开源分支。开源生态主引擎转向中国实验室（DeepSeek、Qwen、Kimi、LongCat）及 AWS Ergo、AI2、Thinking Machines 等多极力量。",
+    "observations": [
+      {
+        "id": "obs-2027-01-01-meta-open-correction",
+        "observedAt": "2027-01-01",
+        "effect": "challenges",
+        "note": "2026-10-15 Meta 已发布 Muse Spark Open（816B，激活约42B）并提供权重和自有 Muse Model License。此前复盘所称仅保留端侧开源分支不准确；应区分闭源旗舰 API、开放权重及许可证限制，不能据此说 Meta 永久退出开放权重。原记录保留供溯源。",
+        "sources": [
+          "https://dev.meta.ai/resources/blog/build-with-muse-spark-open"
+        ]
+      }
+    ]
   },
   {
     "id": "retro-2024-transformer-replacement",
@@ -57,7 +68,18 @@
     "status": "pending",
     "statusLabel": "⏳ 写给未来 (2026-12)",
     "reviewedAt": null,
-    "retrospective": "待 2027–2028 年验证：循环 Transformer 是成为 2027 年端侧与超大模型的主流架构，还是因串行延迟与 KV Cache 复用瓶颈而退居特定推理场景？"
+    "retrospective": "待 2027–2028 年验证：循环 Transformer 是成为 2027 年端侧与超大模型的主流架构，还是因串行延迟与 KV Cache 复用瓶颈而退居特定推理场景？",
+    "observations": [
+      {
+        "id": "obs-2027-01-01-mobius-loop",
+        "observedAt": "2027-01-01",
+        "effect": "supports",
+        "note": "2026-12-28 发布的 MOBIUS-1 Flash 复用中间 12/32 层两次，执行 44 层；9B 多模态决策模型。单例说明参数共享与任务专门化可组合，尚不能证明第三条 Scaling Law 或主流地位。",
+        "sources": [
+          "https://vllm-sr.ai/blog/mobius-1-flash/"
+        ]
+      }
+    ]
   },
   {
     "id": "snap-2026-12-system1-vs-tiny-llm",
@@ -67,7 +89,19 @@
     "status": "pending",
     "statusLabel": "⏳ 写给未来 (2026-12)",
     "reviewedAt": null,
-    "retrospective": "待未来验证：2027–2028 年，‘纯决策非文本模型’会独立成长为一个庞大产业，还是被极速、超低价且支持原生 Structured Outputs 的微型通用模型吞并？"
+    "retrospective": "待未来验证：2027–2028 年，‘纯决策非文本模型’会独立成长为一个庞大产业，还是被极速、超低价且支持原生 Structured Outputs 的微型通用模型吞并？",
+    "observations": [
+      {
+        "id": "obs-2027-01-01-mobius-decision",
+        "observedAt": "2027-01-01",
+        "effect": "supports",
+        "note": "MOBIUS-1 Flash 官方报告 Decision Bench 准确率 93.1%（BF16 自测）；2,000 token 输入、单 MI325X、FP8 的单问题中位延迟 70ms。精度与延迟来自不同设置，不能当作同一条件下的准确率-延迟前沿，更未证实赛道独立。",
+        "sources": [
+          "https://vllm-sr.ai/blog/mobius-1-flash/",
+          "https://decisionbench.ai/"
+        ]
+      }
+    ]
   },
   {
     "id": "snap-2026-12-harness-determinism",
@@ -128,5 +162,55 @@
     "statusLabel": "⏳ 写给未来 (2026-12)",
     "reviewedAt": null,
     "retrospective": "待未来验证：2027–2028 年，这一‘开源前沿模型 × 自研 ASIC 芯片’飞轮是否会倒逼其他云巨头与 Meta 再次调整开源策略？"
+  },
+  {
+    "id": "snap-2027-01-loop-adoption",
+    "capturedAt": "2027-01",
+    "topic": "循环架构的衡量单位是复用增益，而非等效层数",
+    "originalView": "2027-01-01 预测：截至 2027-12-31，至少三个不同机构的新模型权重或可复现技术报告将明确采用推理时共享权重的跨层重复执行（不把普通自回归、投机解码或同层多轮调用算作循环架构），且至少两项给出同任务、同显存预算的非循环对照，循环方案质量不降且成本或延迟至少一项更优。若公开证据不足三家或对照不足两项，此预测不兑现；不能用等效层数代替增益。",
+    "status": "pending",
+    "statusLabel": "⏳ 待 2027 年末验证",
+    "reviewedAt": null,
+    "retrospective": "待 2027-12-31 统计新机构与受控对照。基线案例：MOBIUS-1 Flash；发布公告不是性能复现。"
+  },
+  {
+    "id": "snap-2027-01-decision-frontier",
+    "capturedAt": "2027-01",
+    "topic": "决策模型能否守住成本—准确率前沿",
+    "originalView": "2027-01-01 预测：截至 2027-12-31，至少一款新发布的专用决策模型会在冻结的 Decision Bench 2026-12 题目版本上，相比同期 14B 以下通用模型，在准确率相差不超过 1 个百分点时实现至少 2 倍推理吞吐优势。要求同硬件、精度、批量、输入长度与预算、独立可复现；若有完整可比测量但所有专用模型都无此优势则不兑现，无可比测量则证据不足，不强行下结论。",
+    "status": "pending",
+    "statusLabel": "⏳ 待 2027 年末验证",
+    "reviewedAt": null,
+    "retrospective": "待统一评测协议；另列校准误差、P95 延迟及每正确决策成本，不能拼接不同精度的厂商自测指标。"
+  },
+  {
+    "id": "snap-2027-01-harness-delta",
+    "capturedAt": "2027-01",
+    "topic": "Harness 会变薄，系统边界不会消失",
+    "originalView": "2027-01-01 预测：截至 2027-12-31，至少两款公开的通用基座模型在 SWE-bench Verified 固定 500 题、同工具权限、同推理预算或计费上限下，使用可复现的精简 Harness 与完整 Harness，后者的实际解题率优势将低于 10 个百分点；但到时至少三家不同机构的正式 Agent 工具仍提供可审计的执行隔离及工具权限控制。充分可比实验若至少两款均显示完整 Harness 优势不低于 10 个百分点，前半预测不兑现；安全能力仅宣传无实现不计。",
+    "status": "pending",
+    "statusLabel": "⏳ 待 2027 年末验证",
+    "reviewedAt": null,
+    "retrospective": "分别评估基座能力与运行时治理；记录模型版本、轨迹和 token/工具调用成本，缺乏配对评测则标记证据不足。"
+  },
+  {
+    "id": "snap-2027-01-open-weights-gap",
+    "capturedAt": "2027-01",
+    "topic": "开放权重追赶的不是一个万能榜单",
+    "originalView": "2027-01-01 预测：以 SWE-bench Verified 和 ARC-AGI-3 Standard 两个不同任务作切面，截至 2027-12-31，至少一项基准上有可下载权重的模型能在相同评测版本、Harness 与预设推理预算内，解题率距仅 API 模型最高值不超过 10 个百分点。若两项均有充分、同口径公开结果且开放权重差距均大于 10 点则不兑现；无法统一预算、动态版本或提交协议时不能给出结论。不以单个同分榜单宣称整体智能追平。",
+    "status": "pending",
+    "statusLabel": "⏳ 待 2027 年末验证",
+    "reviewedAt": null,
+    "retrospective": "待 2027 年末双基准核验；开放权重不自动等于 OSI 开源，分开记录许可证与可下载性。"
+  },
+  {
+    "id": "snap-2027-01-agent-interoperability",
+    "capturedAt": "2027-01",
+    "topic": "Agent 生态的争夺将从模型 API 延伸到互操作层",
+    "originalView": "2027-01-01 预测：截至 2027-12-31，至少三家不同机构正式发布、实际可用的 Agent 宿主同时支持 MCP 工具连接与 A2A 跨 Agent 任务通信，并至少公开两组跨机构、无需专用适配器的可复现互操作示例；只有协议宣言、SDK 下载量或同厂演示不算。到期证据未达此阈值则预测未兑现。",
+    "status": "pending",
+    "statusLabel": "⏳ 待 2027 年末验证",
+    "reviewedAt": null,
+    "retrospective": "以正式实现和跨独立供应商示例为准，MCP 是工具/上下文层，A2A 是 Agent 通讯层，不混作模型参数。"
   }
 ]

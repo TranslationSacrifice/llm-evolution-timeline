@@ -1,12 +1,12 @@
-# 第九章：前沿裂变与范式重构 (2025 - 2026) —— 通用旗舰大一统、Meta 闭源转向、System 1 决策模型 Jev 与物理/具身生态
+# 第九章：前沿裂变与范式重构 (2025 - 2026) —— 通用旗舰系统化、Meta 双轨部署、System 1 决策模型 Jev 与物理/具身生态
 
-> **核心主题**：GPT-5/6 与 Claude 5/Mythos 旗舰演进、Meta 前沿线转向闭源（Muse Spark，内部代号 Avocado）、开源权重许可分化、System 1 决策模型（Jev 开创的“智能 if 语句”与生态克隆潮）、领域特化模型、具身智能与世界模型分流、编码 Agent Harness 层。
+> **核心主题**：GPT-5/6 与 Claude 5/Mythos 旗舰演进、Meta Muse 前沿服务与开放权重并行、开源权重许可分化、System 1 决策模型（Jev 开创的“智能 if 语句”与生态克隆潮）、领域特化模型、具身智能与世界模型分流、编码 Agent Harness 层。
 
 ---
 
 ## 1. 前沿闭源通用大模型演进：旗舰大一统与代际洗牌 (2025 - 2026)
 
-进入 2025 至 2026 年，顶级商业实验室逐渐告别了早期“一个聊天模型、一个推理模型、一个多模态模型”的碎片化组合，走向了**推理与对话无缝内生统一、自适应多档位算力分配**的旗舰大一统形态。
+进入 2025 至 2026 年，顶级商业实验室逐渐告别了早期“一个聊天模型、一个推理模型、一个多模态模型”的碎片化组合，走向了**推理与对话统一入口、自适应多档位算力分配**的模型系统。
 
 ```mermaid
 graph TD
@@ -16,7 +16,7 @@ graph TD
     end
     
     subgraph 2025-2026 统一旗舰架构
-        Unified[大一统内生模型<br/>GPT-5 / Claude 5] --> Dynamic[自适应思考预算<br/>Adaptive Reasoning Budget]
+        Unified[统一模型系统<br/>GPT-5 / Claude 5] --> Dynamic[自适应思考预算<br/>Adaptive Reasoning Budget]
         Unified --> Tiers[多档算力矩阵分化<br/>Luna / Terra / Sol / Mythos]
     end
     
@@ -24,14 +24,14 @@ graph TD
     Slow --> Unified
 ```
 
-### 1.1 OpenAI：从外挂推理走向内生大一统与阶梯家族
+### 1.1 OpenAI：从分立推理走向统一入口与阶梯家族
 
 - **GPT-4.1 (2025.04)**：
-  - 聚焦专业长程编码与百万 Token（1M context）无损上下文，作为 GPT-4 时代的终极工程优化版。
+  - 聚焦专业长程编码与百万 Token（1M context）上下文，作为 GPT-4 时代的终极工程优化版。
 - **o3 / o4-mini (2025.04)**：
   - 推理模型独立演进分支，进一步降低思考延迟并提升数学、物理与安全攻防推理基准。
-- **GPT-5 (2025.08) —— 划时代大一统**：
-  - **核心范式转变**：正式将“快思考（直觉生成）”与“慢思考（链式强化推理）”在底层神经网络中融为一体，取代了原先 GPT-4o 与 o3 的二元分立，成为 OpenAI 默认统一基座；
+- **GPT-5 (2025.08) —— 统一产品入口**：
+  - **核心范式转变**：官方发布说明为快速模型、深度推理模型及实时路由器组成的统一系统，而非已经合并成同一个底层网络。[发布说明](https://openai.com/index/introducing-gpt-5/)
   - 模型根据用户指令的隐式复杂度，全自动判定是否触发思考、动态分配思考 Token 长度。
 - **GPT-5.1–5.5 演进梯度 (2025.11 - 2026.04)**：
   - **GPT-5.1 / Codex-Max（2025.11）** 引入跨上下文压缩（Compaction）；**GPT-5.3-Codex（2026.02）** 与极速分支 Spark 提速 25%；**GPT-5.4（2026.03）** 首次把 Codex 工程能力、原生 Computer Use 与 1M 上下文合流；**GPT-5.5（代号 Spud，2026.04）** 全面重训基座以支撑长程智能体工作流。
@@ -71,34 +71,20 @@ graph TD
 - **Gemini Omni & 12 月多模态工具矩阵 (2026.05 - 12)**：
   - **Gemini Omni 1.2 Flash（2026.11.05）** 支持最长 15 秒 4K 原生配音视频生成；**Nano Banana 3（2026.12.08）** 将图像编辑推进至对象隔离、自动图层拆解、透明背景与可编辑 SVG；**Gemini Transcribe 1 / Live 1（2026.12.10）** 支持单次 8 小时批处理与 8kHz 嘈杂电话实时转写。
 
-### 1.4 Meta 的路线大转向：从开源领袖到 Muse Spark 闭源商业化
+### 1.4 Meta：前沿服务与可下载权重的分层策略
 
-长期以来，Meta 被公认为全球开放权重生态的最强灯塔。然而在 2025 至 2026 年，这一战略格局发生了震惊业界的剧烈震荡：
+- **Llama 4 Scout / Maverick**：延续开放权重传统，授权按版本核实。
+- **Muse Spark**：2026-04-08 发布，先进入 Meta AI 与私有 API 预览。Muse Wonder、Ember、Realtime Voice 扩展不同任务档位。
+- **Muse Spark Open（2026-10-15）**：816B-A42B，从 Muse Spark 派生，开放权重且使用自有 Muse Model License；[官方发布](https://dev.meta.ai/resources/blog/build-with-muse-spark-open)；与 Apache 2.0 的 Glimmer 路线并行。
 
-```
-                      Meta 大模型战略路线的历史性分叉
-
-  2023 - 2024 (开放权重鼎盛期)             2025 - 2026 (商业闭环与路线分道)
-─────────────────────────────────────────────────────────────────────────────
-  LLaMA 1 (7B-65B) 开源平权                 Llama 4 Scout / Maverick (2025-2026 开放主力)
-  LLaMA 2 (GQA商用化)                                       │
-  LLaMA 3 / 3.1 (405B 万卡超算开源)                          ▼
-                                     ★ 2026 重大转折: Muse Spark（代号 Avocado）★
-                                     (Llama 5 继任者转向闭源商业线，开放权重线收缩)
-```
-
-1. **Llama 4 Scout / Maverick (2025 - 2026)**：
-   - 维持开放权重传统，作为开源社区抵抗商业闭源大厂的顶梁柱；
-2. **路线转向：Muse Spark / Wonder / Ember (2026.04 - 11)**：
-   - 作为 Llama 5 原定继任项目，Meta 核心层基于算力摊销、资本回报率（ROI）与前沿对齐安全的综合考量，**把旗舰线转向闭源专有商业化 API**。代号 Avocado 最终以 **Muse Spark** 之名发布；后续扩展出 **Muse Wonder**（重载推演）、**Muse Ember 1.0/1.1（2026.11 - 12.08）**（1.1 版 1M 上下文均价统一降至 $0.07/$0.35 每百万 Token 并取消长文本溢价）与 **Muse Realtime Voice 1.0（2026.12.17）**（WebSocket 低延迟语音对语音并异步委托后端智能体）；
-   - 同时保留并持续迭代开源分支：**Muse Glimmer（30B, Apache 2.0）** 于 12 月 18 日升级至 **Muse Glimmer 1.5**（1M 上下文与升级感知编码器，适配单卡本地 Agentic 运行）。
+策略判断：开放权重和商业服务可以同时存在。不能由产品变化推断未经披露的内部投资压力，也不能由开放一次推出永久开放承诺。
 
 ### 1.5 xAI、阿里通义与月之暗面 (2026 年底最新迭代)
 
 - **xAI Grok 4.20 / 4.3 至 4.7（2026.02 - 09）**：
   - 从 **Grok 4.20（2026.02-03，2M 上下文与 Multi-Agent 并行协同）**、**Grok 4.3（2026.04，1M 与 `none–xhigh` 五档可调推理力度）**，演进至基于孟菲斯持续扩容超算的 **Grok 4.5 / 4.6（2026.07 - 08）** 与 **Grok 4.7（2026.09.21，500K 上下文与自我验证纠错）**；
 - **阿里巴巴 Qwen3.7-Max（2026.05.20）、Qwen4-Max（2026.11.16）与 Qwen4-35B-A3B（2026.12.04）**：
-  - **Qwen3.7-Max** 以 1M 上下文支撑超千次连续工具调用并原生兼容 Anthropic API 协议；**Qwen4-Max** 采用 2.4T 稀疏 MoE 骨干 + 328B N-gram 嵌入架构，单步激活仅 71B（较 Qwen3.8-Max 减少约 25%），支持 1M 全模态上下文，长任务成本降 60%；**Qwen4-35B-A3B** 作为 Qwen4 世代首个 Apache 2.0 开源权重模型，激活仅 **3B** 参数即提供原生文本/图像/视频三模态与 1M 上下文，单张消费级 GPU 即可运行。
+  - **Qwen3.7-Max** 以 1M 上下文支撑超千次连续工具调用并原生兼容 Anthropic API 协议；**Qwen4-Max** 采用 2.4T 稀疏 MoE 骨干 + 328B N-gram 嵌入架构，单步激活仅 71B（较 Qwen3.8-Max 减少约 25%），支持 1M 全模态上下文，长任务成本降 60%；**Qwen4-35B-A3B** 以 Apache 2.0 发布，35B 主参数激活约 3B（另含 20B n-gram 嵌入和 2B MTP），支持文本、图像、视频和 1M 上下文；实际显存取决于量化与部署方式。[模型卡](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 - **MiniMax M2.5 / M2.7（2026.02 - 03）与 M4（2026.12.03）**：
   - 从 229B-A10B 轻量激活架构的 **M2.5**（面向办公套件与代码智能体）与 **M2.7**（引入自演进训练与 Agent Teams），跃迁至 2.74T 总参数 / 66B 激活的原生多模态 MoE **M4（1M 上下文）**，计划分阶段开放权重。
 - **Phancy Phai-A1-35B-1M（2026.11.18）**：
@@ -108,9 +94,9 @@ graph TD
 - **DeepSeek-V4.1-Flash（1017 & 1214，2026.10 - 12）与 Fish Audio Realtime1-Mini（2026.12.14）**：
   - DeepSeek 于 10 月 17 日以 MIT 协议率先开源 **V4.1-Flash-1017（552B 骨干 + 196B Engram / 8B–16B 激活 / CSA2 与 FP4 KV Cache）**，12 月 14 日再开源升级版 **V4.1-Flash-1214（763B-A8B/16B CED MoE / 1M 上下文）**并首次公开确认采用 NVIDIA GPU 与华为昇腾 950DT 联合训练；**Realtime1-Mini（35B-A3B MoE + 4.86B ATD）** 将 262K 上下文全双工实时打断语音能力推向开源社区。
 - **智谱 GLM-4.7 / 5.2 / 5.4（2025.12 - 2026.11）**：
-  - 继 MIT 开源 **GLM-4.7（355B-A32B）** 与引入 IndexShare 百万稀疏注意力的 **GLM-5.2（753B-A40B）** 后，**GLM-5.4（2026.11.23）** 引入权重共享循环迭代架构（**Loop Transformer**），以约 750B 实体参数基座实现媲美 2T–3T 模型的通用编程与深度推理，与同期开源的 Inkling 2 Mini 共同引爆循环深度计算浪潮。
-- **月之暗面 Kimi K2 Thinking / K2.5 / K2.6 至 K3 / K3.1 Pro（2025.11 - 2026.11）**：
-  - 围绕万亿（1T-A32B）MoE 路线连续开源 **Kimi K2 Thinking（2025.11，200–300 步长程工具链与原生 INT4）**、原生多模态 **K2.5（2026.01）** 与长程工程版 **K2.6（2026.04）**，并于下半年突破 **2.8 万亿（2.8T MoE）**：**Kimi K3.1 Pro** 于 2026 年 11 月 4–5 日在 Hugging Face 全量开源权重，兼顾超长文本记忆、原生多模态 Agent 规划与 vLLM/Inferact Day-Zero 生产级推理。
+  - GLM-5.3-Flash 面向高频多模态任务；**GLM-5.4（2026.11.23）** 引入共享权重循环层，12 月 2 日 API 上线并在 23 日发布定制许可权重，减少参数存储与计算深度的固定绑定。其质量、成本表现仍需同预算对照。[模型卡](https://huggingface.co/zai-org/GLM-5.4)
+- **月之暗面 Kimi K2 Thinking / K2.5 / K2.6 至 K3 / K3.1 Pro / K3.2 Flash（2025.11 - 2026.12）**：
+  - Kimi 从 K2 的长程工具调用、K2.5 的原生多模态扩展到 K3.1 Pro（10 月 24 日公布，11 月开放权重）及 12 月 22 日 API 版 K3.2 Flash。与其说是“无限记忆”，不如说将阅读、规划、工具与反复校验放进不同成本的模型档位。[K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) · [K3.2 Flash](https://www.kimi.com/en/blog/kimi-k3-2-flash)
 - **腾讯混元 Hy4 / Hy4 Flash & 百度 ERNIE 5.5 Flash（2026.11）**：
   - 腾讯混元 Hy4 于 11 月 20 日全量开源，Hy4 Flash（224B-A12B MoE）支持原生视觉与桌面操控；百度发布 280B 稀疏 MoE 开放权重 **ERNIE 5.5 Flash**，聚焦编码、3D 设计与百万上下文智能体。
 - **美团 LongCat-2.5（2026.11.04）与 Amazon Ergo（2026.12.01）**：
@@ -151,23 +137,23 @@ graph LR
 | **Amazon (AWS)** | **Amazon Ergo (1.1T-A55B)** | **Ergo 开放权重许可** | 2026-12 AWS re:Invent 重磅开源，专注软件工程与长程 Agent，1M 上下文 + MXFP4/8 |
 | **DeepSeek (深度求索)** | **V4.1-Flash / V4 Pro** | **MIT 许可证** (完全自由) | 继 R1 引爆推理浪潮后，在低显存推理与超高性价比 Agent 编码领域持续作为全球开源标杆 |
 | **美团 (Meituan)** | **LongCat-2.5 (1.6T-A48B)** | **MIT 许可证** (完全自由) | 2026-11 全量开源（含 W4A4），离散视觉 Token 统一多模态流，专注长程 Agent |
-| **Qwen (阿里通义)** | **Qwen4-35B-A3B / Qwen3.8-27B** | **Apache 2.0** (完全自由) | 2026-12 Qwen4-35B-A3B 仅激活 **3B** 实现三模态与 1M 上下文；27B 衍生出 **Ternary Bonsai 2.5（5.93GB）** |
+| **Qwen (阿里通义)** | **Qwen4-35B-A3B / Qwen3.8-27B** | **Apache 2.0** (完全自由) | 2026-12 Qwen4-35B-A3B 主干激活约 **3B**，另含 n-gram 与 MTP 参数，支持三模态与 1M 上下文；27B 衍生出 **Ternary Bonsai 2.5（5.93GB）** |
 | **Phancy / 港股开源** | **Phai-A1 (35B-1M)** | **Apache 2.0** (完全自由) | 基于 Qwen3.6 在华为昇腾 NPU 完成 4000 沙盒 GRPO 训练，专注代码与 1M 上下文 Agent |
 | **Gemma (Google)** | **Gemma 4 31B / E4B / 12B** | **Apache 2.0** (全面宽松开源) | 31B 稠密基座源自 Gemini 3 技术底座，内置思考模式与函数调用，支持 140+ 语言与单卡部署 |
-| **Meta 开源分支** | **Muse Glimmer 1.0 / 1.5 (30B)** | **Apache 2.0** (端侧开源专精) | 在主干转向闭源后持续开源 30B 端侧 Agentic 多模态基座，1.5 版支持 1M 上下文与单卡本地运行 |
+| **Meta** | **Muse Spark Open 816B-A42B / Glimmer 1.5 30B** | **Muse Model License / Apache 2.0** | 可下载旗舰派生权重与端侧版本并行，分别核对许可 |
 | **Thinking Machines** | **Inkling 2 Mini (26.4B) / Small (594B)** | **Apache 2.0** (完全自由) | Mini 首创 Looped Transformer；Small 为 594B-A17B 稀疏多模态 MoE，支持 1M 上下文 |
 | **AI2 (Allen AI)** | **Molmo 3 (4B/8B) / DR Tulu 2** | **Apache 2.0** (全链路开源) | 2026-12 连续开源深度研究智能体 DR Tulu 2 与 3D 空间感知多模态视觉模型 Molmo 3 |
 | **Salesforce** | **SOV-Omni-1-Mini (31.4B)** | **Apache 2.0** (企业语音开源) | Whisper + Gemma 4 31B 音频原生 Speech-to-Action 模型，登顶 τ-Voice 2.0 |
 | **NVIDIA** | **Nemotron 3.5 / Cascade 3 / CodonFM** | OpenMDW 1.1 / 开放模型许可 | 120B-A12B 多模态、30B-A3B（1M）、8.49B Decision 决策模型、Kumo TLP 表格模型与 RNA 生命科学基座 |
 | **Prime Intellect** | **INTELLECT-4 (284B-A13B)** | **MIT 许可证** (完全自由) | 2026-12 开源递归语言模型（RLM），支持 1M 上下文自我压缩与持久化 Python 内核执行 |
-| **GLM (智谱 AI)** | **GLM-5.3-Flash / GLM-5.3** | Flash 为 **MIT**；大尺寸为自定义商业许可 | 清华工程传承，Flash 版成为端侧与学术首选，大尺寸版兼顾企业级商业化定制 |
+| **GLM (智谱 AI)** | **GLM-5.3-Flash / GLM-5.4** | Flash MIT / GLM-5.4 自定义许可 | 线性—稀疏注意力和共享层循环的两条效率路线 |
 | **MiniMax (稀宇科技)** | **M4 (2.74T) / M3 / H3-Image** | 开放权重商业许可 | 2026-12 M4（2.74T-A66B）升级百万原生多模态，配套 10 秒 4K 图像模型 H3-Image |
 | **Mistral AI** | **Mistral 5 (NemoChonk) / Large 4** | Mistral 5 开放权重 / Apache 2.0 | 联合 NVIDIA 开源 Mistral 5 Flash (422B-A24B) 与 Nano (95B-A7B)，1M 上下文并守住欧洲主权合规 |
 | **OpenAI gpt-oss** | **gpt-oss-20b / 120b** | 开放权重许可 (2025.08 启动) | OpenAI 迫于开源生态压力，通过 Ollama 等渠道开放的部分蒸馏权重 |
 | **Kimi (月之暗面)** | **Kimi K3 / K3.1 Pro** | 社区开放权重 | 2.8T MoE（1M 上下文）在 Hugging Face 全量开源，联合 vLLM 实现 Day-Zero 部署 |
 
 > **关键认知：2026 年末开源生态的历史性里程碑（Hugging Face Fall 2026 报告）**
-> 截至 2026 年 11 月 30 日，Hugging Face Hub 已突破 **300 万个公开模型、100 万个数据集与 150 万个 Spaces**；顶级开源权重模型（如 DeepSeek、Qwen、Kimi、Amazon Ergo、LongCat-2.5）与闭源旗舰的代差已缩短至 **2–5 个月**，而推理成本仅为后者的约十分之一。社区对 License 的辨析也愈发严谨，Apache 2.0 与 MIT 成为企业供应链安全的首选标准。
+> 公开模型数量与能力差距是不同统计概念。只有统一任务、评测版本、推理预算与成本口径，才能形成有意义的开放权重／闭源比较；不存在被本项目证实的普遍“2–5 个月代差”定律。
 
 ---
 
@@ -288,7 +274,7 @@ Decision 3.0 系列。但流传较广的若干轻量型号名——`Laya`、`Dif
 - **专业影视与消费社交阵营**：
   - **Runway Gen-4.5 / Aleph**：专攻分镜一致性与专业影视级精准局部重绘（Inpainting）；
   - **Pika 2.5**：主打 5 秒极速渲染与病毒式社交特效；
-  - **中国视频模型梯队**：快手 **可灵 (Kling 3.0)**、MiniMax **海螺 (Hailuo 02)**、阿里 **万相 / HappyWan（Wan 4.0，2026.12 率先支持 45 秒单次 1080p 直出）** 与字节跳动 **即梦 AI / Seedance 2.6（2026.12.16 FORCE 大会发布，旗舰版支持原生 4K 与 45 秒长镜头、70 项图文音视频多模态参考）** 在运镜控制、物理刚体运动与人物面部真实度上稳居全球前列；
+  - **中国视频模型梯队**：快手 **可灵 (Kling 3.0)**、MiniMax **海螺 (Hailuo 02)**、阿里 **万相 / HappyWan（Wan 4.0，2026.12 率先支持 45 秒单次 1080p 直出）** 与字节跳动 **即梦 AI / Seedance 2.6（2026.12 发布，旗舰版支持 4K；官方 API 单次最长 30 秒、支持全模态参考及延长）[API 指南](https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6?lang=zh&redirect=1)** 在运镜控制、物理刚体运动与人物面部真实度上稳居全球前列；
   - **Google Veo 3.1 & Gemini Omni**：融合 YouTube 高清多模态语料，推动多模态实时交互创作。
 
 ---
@@ -328,3 +314,16 @@ Decision 3.0 系列。但流传较广的若干轻量型号名——`Laya`、`Dif
 ---
 
 > 📚 本章引用与一手来源见 [references.md](references.md)；数据字段规范见 [schema.md](../data/schema.md)。
+
+
+---
+
+## 年末补遗：截至 2027-01-01 的五条可检验趋势
+
+1. **循环是算力复用，不是免费智能。** MOBIUS-1 Flash（2026-12-28）复用 32 层中的 12 层，形成 44 层执行深度；Grok 5（12-31）是 1.8T 循环 Transformer 的受限 Beta，Dory2.0 是 4B 可变迭代研究。观察同显存的质量—成本，而不是“等效层数”。[MOBIUS-1](https://vllm-sr.ai/blog/mobius-1-flash/) · [Grok 5](https://spacexsi.com/news/grok-5) · [Dory2.0](https://research.nvidia.com/labs/nemotron/dory2.0/)。
+2. **控制面与生成面开始分工。** Gemini Decision 2、Granite Switch 与 MOBIUS-1 Flash 面向结构化决策，而非额外生成大量文本。是否赢过通用小模型仍需固定准确率、推理硬件及批量的对照。[Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) · [Granite Switch](https://huggingface.co/ibm-granite/granite-switch-4.2-preview)。
+3. **多模态从“接收不同输入”走向“持续交互”。** Inkling Interaction、MiniCPM-o 5.5 与 LLaDA3.0-Live 代表对话流和后台工具并行。观察中断、恢复及长任务可靠性，不把演示当成普遍可用性。[Inkling](https://thinkingmachines.ai/news/inkling-interaction/) · [MiniCPM](https://huggingface.co/openbmb/MiniCPM-o-5_5) · [LLaDA Live](https://www.inclusion-ai.org/LLaDA-Research/blog/llada3-live/)。
+4. **开放权重不等于无条件开源。** Muse Spark Open、GLM-5.4、MiniMax M3.1 Flash、openPangu-2.0 都已发布可下载权重，但各有不同许可与运行需求，不能仅按下载量或标签判断商用可部署性。
+5. **路线不是国别。** Agnes、LLM-jp、LG、IBM 等补充了区域语言、科研透明及企业控制等竞争维度。中国和美国覆盖是主线，但不应把其余国家的进展视为附注。
+
+本次具体新增记录和旧项修正见 [2027-01-01 数据核查报告](review-2027-01-01.md)；这里的趋势为本项目判断。
