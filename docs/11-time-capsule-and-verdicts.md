@@ -17,7 +17,7 @@
 
 ---
 
-## 二、2026 年 12 月时代封存：写给 2027–2030 年的八大待验证预言
+## 二、2026 年 12 月时代封存：写给 2027–2030 年的八项原始预测
 
 > **封存时间**：`2026-12-02`（正值 AWS re:Invent 2026 发布 Amazon Ergo、GLM-5.4 与 Inkling 2 引领循环计算、Hugging Face Hub 突破 300 万模型节点）。
 > 以下原文**未来严禁修改或删除**，只可在下方追加 `后日复盘` 记录。
@@ -66,3 +66,28 @@
    - 在 `data/snapshots.json` 中更新对应条目的 `status`、`reviewedAt` 与 `retrospective`（保留 `originalView` 一字不动）；
    - 在本章新增一个时代切片（如 `## 三、2027 年 6 月时代封存`），继续记录彼时最新的观点与预言。
 2. **与时间线联动**：每条 `snapshots.json` 记录自动同步进前端网页的 **“🕰️ 时光胶囊”** 视图，任何访客打开网页都能直观对比“当年怎么想”与“后来怎么了”。
+
+
+---
+
+## 四、2027 年 1 月 1 日新增观察与预言（累计 13大待验证预言）
+
+**封存原则：观点不是事实，证据也不等于结论。** 2023–2024 五条历史切片是后设归纳，暂缺与 capturedAt 同期的原话及归档证据，不能当作逐字封存的行业共识；2026-12-02 是文档标称日期，未核验独立时间戳。既有文字及原观点保留，史实纠错使用带日期、来源的追加观察。
+
+### 新增事实观察（2027-01-01，不改变旧裁定状态）
+
+- **早期支持证据**：2026-12-28 发布的 MOBIUS-1 Flash 复用中间 12/32 层两次，执行 44 层；9B 多模态决策模型。单例说明参数共享与任务专门化可组合，尚不能证明第三条 Scaling Law 或主流地位。 [来源 1](https://vllm-sr.ai/blog/mobius-1-flash/)
+- **早期支持证据**：MOBIUS-1 Flash 官方报告 Decision Bench 准确率 93.1%（BF16 自测）；2,000 token 输入、单 MI325X、FP8 的单问题中位延迟 70ms。精度与延迟来自不同设置，不能当作同一条件下的准确率-延迟前沿，更未证实赛道独立。 [来源 1](https://vllm-sr.ai/blog/mobius-1-flash/) · [来源 2](https://decisionbench.ai/)
+- **纠正**：2026-10-15 Meta 已发布 Muse Spark Open（816B，激活约42B）并提供权重和自有 Muse Model License。此前复盘所称仅保留端侧开源分支不准确；应区分闭源旗舰 API、开放权重及许可证限制，不能据此说 Meta 永久退出开放权重。原记录保留供溯源。 [来源 1](https://dev.meta.ai/resources/blog/build-with-muse-spark-open)
+
+### 五项 2027 年新预测（均预定 2027-12-31 复盘）
+
+| 预测 | 怎样判断 | 期限 |
+| :--- | :--- | :--- |
+| 循环：衡量复用增益，不数等效层 | ≥3 独立新机构、≥2 同任务同显存对照；对照质量不降且成本或延迟更优 | 2027-12-31 |
+| 决策：守住成本—准确率前沿 | 同硬件、精度、批量、输入长度；精度差 ≤1 个百分点、吞吐 ≥2 倍 | 2027-12-31 |
+| Harness：提示层可能变薄，治理不能消失 | SWE-bench Verified 500 题；≥2 基座、Harness 解题率差 <10 个百分点及 ≥3 个可审计隔离实现 | 2027-12-31 |
+| 开放权重：按任务衡量追赶 | 同口径 SWE-bench 或 ARC-AGI-3 至少一项距仅 API 最优值 ≤10 个百分点 | 2027-12-31 |
+| 互操作：争夺模型之间的工作层 | ≥3 个 MCP + A2A 双协议正式宿主，≥2 组跨机构可复现实例 | 2027-12-31 |
+
+完整的证据、失败判定及无法比较时的规则已经写入 [data/snapshots.json](../data/snapshots.json) 的新记录；未来不得回改原条件。指标入口：[Decision Bench](https://decisionbench.ai/) · [SWE-bench](https://www.swebench.com/) · [ARC-AGI](https://arcprize.org/leaderboard) · [MCP](https://modelcontextprotocol.io/specification/2025-11-25) · [A2A](https://a2a-protocol.org/latest/)。

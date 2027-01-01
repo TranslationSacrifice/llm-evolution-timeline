@@ -6,8 +6,9 @@ window.TIMELINE_COMPANIES = [
     "chineseName": "OpenAI",
     "country": "US",
     "type": "AI Research Lab / Tech Giant",
-    "openSourceStrategy": "Closed API (早期开源基座，后全面闭源商业化)",
+    "openSourceStrategy": "前沿 API / 应用服务 + 部分开放权重（gpt-oss）",
     "flagshipModels": [
+      "GPT-5 统一入口（实时路由器）",
       "OpenAI Five / Triton (GPU Kernel)",
       "GPT-1",
       "GPT-2",
@@ -32,12 +33,13 @@ window.TIMELINE_COMPANIES = [
       "Deep Research / ChatGPT Canvas"
     ],
     "coreStrengths": "尺度定律拓荒者、逻辑推理强化学习、多模态端到端、前沿研究资本化与商业生态",
-    "computeEcosystem": "微软 Azure 深度绑定、数万张 NVIDIA A100/H100/GB200 集群",
+    "computeEcosystem": "多云合作（Microsoft Azure 主要伙伴；2026 年非排他协议及 Google Cloud 合作）",
     "evolutionArc": {
-      "essence": "Scaling Law 范式定义者：预训练规模 → 推理期算力 → 内生大一统",
+      "essence": "从出售答案到出售完成任务的能力",
       "origin": "2018–2023 年确立自回归预训练、Scaling Laws 与 RLHF 对话对齐三大基础范式，以 GPT-4 与 ChatGPT 引爆生成式 AI 时代。",
-      "pivot": "2024 年敏锐感知互联网语料墙，率先以 o1 / o3 开辟 Test-Time Compute（测试期慢思考）第二增长曲线。",
-      "now": "2025–2026 年用 GPT-5 把快慢思考融回同一网络，并在 GPT-6 / 6.2 分化出 Astra / Sol / Luna 算力阶梯与 Cyber 安全特化线。"
+      "pivot": "2024 年 o1 等公开产品扩展推理期计算。GPT-5 将快速模型、思考模型与实时路由器统一到产品入口，不能据此断言神经网络已合并。",
+      "now": "GPT-6.3 Astra 与工具链体现长程执行路线；微软新协议不再排他，并接入 Google Cloud。判断：护城河更接近任务可靠性、工具和分发，而非单项榜单。",
+      "watch": "看每个任务的完成成本、成功率及采用，而非最高分。"
     }
   },
   {
@@ -46,8 +48,9 @@ window.TIMELINE_COMPANIES = [
     "chineseName": "谷歌 DeepMind",
     "country": "US",
     "type": "Tech Giant",
-    "openSourceStrategy": "Hybrid (Gemini 主力闭源 API + Gemma 系列轻量开源)",
+    "openSourceStrategy": "Gemini 商业 API + Gemma 等可下载模型（许可按版本）",
     "flagshipModels": [
+      "Gemini Decision 2 / Gemini Live Duplex 1",
       "Transformer (2017)",
       "BERT / T5",
       "LaMDA / Bard",
@@ -70,10 +73,11 @@ window.TIMELINE_COMPANIES = [
     "coreStrengths": "现代深度学习基础设施奠基者、全栈自研 TPU 芯片独立性、百万 Token 级长上下文、原生音视频多模态",
     "computeEcosystem": "自研 TPU v4 / TPU v5p / TPU v6e (Trillium) 超算集群",
     "evolutionArc": {
-      "essence": "被偷袭的巨象觉醒：全栈 TPU + 原生多模态 + AI for Science",
-      "origin": "虽发明 Transformer 与 TPU，2023 年却因架构分散与 Bard 仓促上马失守舆论先机；同年合并 Brain 与 DeepMind 完成内部整合。",
-      "pivot": "2024 年放弃拼接式多模态，靠 Gemini 1.5 原生百万上下文与全自研 TPU 集群走出独立算力曲线，并以 Gemma 开源布局端侧。",
-      "now": "2026 年通过 Gemini 4 元素矩阵（Argon/Carbon/Hydrogen/Neon）、Gemini Omni 音视频与 Genie 4 世界模型，把战局拉回全栈硬件与科学仿真。"
+      "essence": "把模型优势变成整条技术链的优势",
+      "origin": "Transformer 与 TPU 是早期研究/硬件积累；2023 年 Google Brain 和 DeepMind 合并，随后发展 Gemini 系列。",
+      "pivot": "Gemini 原生多模态、长上下文与 TPU 软件硬件栈继续迭代，Gemma 拓展部署生态。",
+      "now": "Gemini 与 TPU 8 系列在长上下文、实时推理和不同部署档位上配合。判断：模型、硬件、云和产品接口构成系统竞争，而非一项技术必胜。",
+      "watch": "看端到端成本、能力与真实反馈是否持续改善。"
     }
   },
   {
@@ -82,8 +86,9 @@ window.TIMELINE_COMPANIES = [
     "chineseName": "微软",
     "country": "US",
     "type": "Tech Giant / Cloud Infrastructure",
-    "openSourceStrategy": "Hybrid (自研 Phi 开源小语言模型 + Azure 闭源 Copilot 商业生态)",
+    "openSourceStrategy": "Phi 等开放权重 + MAI/Copilot API 与企业多模型云",
     "flagshipModels": [
+      "MAI Thinking 1 / MAI Code 1.1 Flash",
       "New Bing (Prometheus 架构)",
       "Microsoft 365 Copilot",
       "Phi-1 / Phi-1.5 / Phi-2",
@@ -95,13 +100,14 @@ window.TIMELINE_COMPANIES = [
       "AutoGen (多智能体框架)",
       "Copilot+ PC / Recall"
     ],
-    "coreStrengths": "全球领先的企业级软件与操作系统分发渠道、Prometheus 实时检索编排、教科书级高质量合成数据小模型 (SLM) 开创者",
-    "computeEcosystem": "全球微软 Azure 超级 AI 计算网络、自研 Maia 100 芯片与深度绑定 OpenAI 集群",
+    "coreStrengths": "企业工作流入口、多模型 Azure 与硬件—模型协同",
+    "computeEcosystem": "Azure 全球云、自研 Maia 芯片和 NVIDIA 等加速器；OpenAI 为重要非排他合作伙伴",
     "evolutionArc": {
-      "essence": "应用渠道杠杆最大化 + 用合成教材小模型开辟端侧蓝海",
+      "essence": "工作入口和算力消耗，不必押注单一模型赢家",
       "origin": "2023 年借 OpenAI 资本同盟突袭发布 New Bing (Prometheus RAG)，快速打通 Windows / Office / GitHub Copilot 庞大商业分发网。",
-      "pivot": "面对高昂云端推理成本，自研团队反向探索“Textbooks Are All You Need”，证明小参数 + 极高纯度合成数据也能产出强推理（Phi 系列）。",
-      "now": "2026 年稳居企业级 Copilot 工作流入口与高能效 SLM 开源标杆双阵地，避免直接陷入烧钱训练通用万亿闭源巨模的泥潭。"
+      "pivot": "Phi 小模型探索低资源部署，Maia 芯片、多模型 Azure 与自研 MAI 系列形成多层投资。",
+      "now": "Azure Maia 跨地域部署，多模型服务；MAI Thinking 1 自研 MoE 表明自主基座也在投资。判断：企业入口、多模型选择和芯片是组合杠杆。",
+      "watch": "看终端采用、云资源使用与迁移质量。"
     }
   },
   {
@@ -110,8 +116,10 @@ window.TIMELINE_COMPANIES = [
     "chineseName": "Meta (原 Facebook)",
     "country": "US",
     "type": "Tech Giant",
-    "openSourceStrategy": "Historical Open Weights Leader -> 2026 Q1 Strategic Pivot (Llama 4 开源主力，继任者 Avocado 转向闭源商业化)",
+    "openSourceStrategy": "混合：商业 Muse API + Muse Spark Open（自有许可）+ Glimmer（Apache 2.0）",
     "flagshipModels": [
+      "Muse Spark Open (816B-A42B、Muse 自有许可)",
+      "Muse Image 2 / Video 2",
       "RoBERTa / NLLB-200",
       "LLaMA 1/2/3",
       "LLaMA 3.1 405B / 3.2 / 3.3",
@@ -124,10 +132,11 @@ window.TIMELINE_COMPANIES = [
     "coreStrengths": "开源基础设施事实标准提供者、极高质量海量预训练、400B+ 超大尺寸开源攻坚、全球社区繁荣度、2026 开启开源与商业闭源双轨路线分化",
     "computeEcosystem": "NVIDIA H100 万卡分布式训练集群 (最高超 24,000 张 GPU 单一集群)",
     "evolutionArc": {
-      "essence": "先用开源把模型层商品化削弱对手，算力账单承压后回归双轨制",
-      "origin": "2023–2024 年高举 LLaMA 1–3.1 开放权重旗帜，借全球开发者之力反推生态标准，极大压低竞争对手纯文本 API 溢价。",
-      "pivot": "当下一代前沿训练跃升至百亿美元量级且商业变现承压时，原 Llama 5（内部代号 Avocado）发生路线分叉。",
-      "now": "2026 年形成“商业闭源旗舰（Muse Spark / Wonder / Ember 子智能体）+ 端侧精简开源（Muse Glimmer 30B）”的新务实格局。"
+      "essence": "闭源前沿服务与可部署权重并行，而非反复叛变",
+      "origin": "2023–2024 年逐代发布 Llama 可下载权重，使用各版本许可，形成庞大的开发与工具生态。",
+      "pivot": "2026 年 4 月 Muse Spark 优先服务 Meta AI 并提供私有 API 预览；10 月开放 Spark 派生权重。不能从产品选择反推内部成本与动机。",
+      "now": "Muse Spark Open（816B-A42B）于 2026-10-15 公布，使用自有许可；Glimmer 使用 Apache 2.0。判断：分层开放可以同时推动部署生态和 API 服务。",
+      "watch": "看各档权重发布间隔和许可变化。"
     }
   },
   {
@@ -149,16 +158,16 @@ window.TIMELINE_COMPANIES = [
       "Claude Mythos 5–5.2 (网安与生科特化)",
       "Claude Code / Claude Ship / Claude Design",
       "Claude Conjectures & Constitution v2",
-      "MCP 协议 (Model Context Protocol)",
       "Computer Use (屏幕接管)"
     ],
-    "coreStrengths": "宪政 AI (Constitutional AI)、全球最强编程与推理评测表现、Computer Use 操作系统操控、MCP 标准协议",
+    "coreStrengths": "复杂工作流、代码工具、MCP 协议和公开的安全部署策略",
     "computeEcosystem": "亚马逊 AWS (Trainium / EC2) 与 Google Cloud 深度算力合作",
     "evolutionArc": {
-      "essence": "以宪政对齐换取高价值信任，锁定“软件工程 + MCP 协议”高地",
-      "origin": "2023 年以 Constitutional AI 和高安全可控性立足，克制不卷纯娱乐流量，专注长文本理解与复杂工作流可靠性。",
-      "pivot": "2024–2025 年凭 Claude 3.5/4 拿下全球程序员编码口碑，同时制定 MCP（模型连接标准）与 Claude Code 终端智能体占领工程生态位。",
-      "now": "2026 年底借 Opus 5.5 / Fable 5.2 与 Claude Ship / Design 深入研发自动化全流程，并借 Mythos 走受限高风险防御，稳守高溢价商业壁垒。"
+      "essence": "用可控自主性换取长期企业信任",
+      "origin": "Constitutional AI 对齐研究和 Claude 对话服务形成安全与可靠工作的产品路线。",
+      "pivot": "2024–2025 年发布 Claude 3.5、Claude Code 及 MCP，面向代码工作流和工具连接。",
+      "now": "Claude Opus/Sonnet 5.6 公布领域安全限制与行为评估。判断：代码、知识工作与 MCP 的关键不是独占能力，而是可靠执行与可审计边界。",
+      "watch": "观察安全约束的有效性及其成本。"
     }
   },
   {
@@ -167,7 +176,7 @@ window.TIMELINE_COMPANIES = [
     "chineseName": "深度求索 (幻方量化旗下)",
     "country": "CN",
     "type": "AI Pioneer / Independent Lab",
-    "openSourceStrategy": "Full Open Weights & Distillations (全尺寸权重、蒸馏生态与技术报告无保留开源)",
+    "openSourceStrategy": "开放权重与蒸馏、研究报告和部分代码（按版本许可）",
     "flagshipModels": [
       "DeepSeek-Coder",
       "DeepSeek-Math",
@@ -178,13 +187,14 @@ window.TIMELINE_COMPANIES = [
       "V4.1-Flash (05 / 1017 / 1214, MIT 开源 & GPU+昇腾联合训练)",
       "DeepInfer (昇腾生产级推理引擎)"
     ],
-    "coreStrengths": "第一性原理架构重构、MLA 压缩显存 93.3%、DeepSeekMoE 细粒度路由、FP8 全流程训练、纯 RL 顿悟涌现、极致性价比",
+    "coreStrengths": "MLA、DeepSeekMoE、FP8 训练、GRPO 与强化推理研究、开放权重部署效率",
     "computeEcosystem": "中等规模 NVIDIA H800 集群 (工程极致调优，突破算力外部限制)",
     "evolutionArc": {
-      "essence": "算力受限下的第一性原理极简主义与技术平权",
-      "origin": "不靠堆卡数赌奇迹，2024 年用 MLA（显存降 93%）与 DeepSeekMoE、FP8 混合精度把训练推理成本打穿地板。",
-      "pivot": "2025 年借助 GRPO 纯强化学习把 CoT 慢思考发扬光大（DeepSeek-R1），全尺寸 MIT 开源引爆全球推理民主化。",
-      "now": "2026 年演化出 V4 / V4.1-Flash 非对称编解码与解耦运行时 DeepSeek Harness (dsh)，在超低算力消耗下稳居全球编码与 Agent 开源基准中心。"
+      "essence": "把效率瓶颈当作架构问题，而非只压缩预算",
+      "origin": "DeepSeek-V2 与 V3 公开 MLA、DeepSeekMoE 和 FP8 等效率设计，训练费用估计需按技术报告限定。",
+      "pivot": "R1-Zero 探索无 SFT 起步的 RL；R1 引入冷启动和多阶段训练。开放权重便于独立部署与研究。",
+      "now": "V3 以 MLA、MoE、FP8 联动降低训练与推理成本。R1-Zero 与 R1 训练路线不同。判断：开放权重和效率是系统工程竞争，不是简单成本神话。",
+      "watch": "观察端到端部署成本、硬件约束和独立复现。"
     }
   },
   {
@@ -193,8 +203,9 @@ window.TIMELINE_COMPANIES = [
     "chineseName": "阿里巴巴 (通义千问团队)",
     "country": "CN",
     "type": "Tech Giant / Cloud Provider",
-    "openSourceStrategy": "Full Matrix Open Weights (全尺寸 0.5B-72B 开源 + 闭源 Max 商业旗舰)",
+    "openSourceStrategy": "多尺寸开放权重家族 + 商业 Max 旗舰（各模型许可逐一核对）",
     "flagshipModels": [
+      "Qwen-Image 3.5 / Qwen-Audio-4",
       "Qwen-7B/14B/72B",
       "Qwen 2",
       "Qwen 2.5 (Coder/Math)",
@@ -211,10 +222,11 @@ window.TIMELINE_COMPANIES = [
     "coreStrengths": "全球尺寸覆盖最全的开源模型库、18T 顶级多语言清洗语料、代码与数学专业基座标杆、阿里云全球算力支撑",
     "computeEcosystem": "阿里云异构超算、自研倚天/含光芯片与英伟达混合算力集群",
     "evolutionArc": {
-      "essence": "用全尺寸 Apache 2.0 生态做全球“水电煤”，反向稳固云算力",
-      "origin": "自 2023 年起拒绝单一旗舰赌注，用极高质量清洗语料覆盖 0.5B 到 72B 全尺寸，最早抢占消费级显卡与开发者日常工作流。",
-      "pivot": "2024–2025 年通过 Qwen2.5-Coder/Math 与 QwQ 建立全球开源代码与推理口碑，承接起全球开发者向宽松开源底座迁移的红利。",
-      "now": "2026 年底形成“开源普惠 + 云端旗舰”双轨：Qwen4-35B-A3B（仅激活 3B）三模态扫荡端侧，Qwen4-Max（2.4T + 328B N-gram）承接企业重算力。"
+      "essence": "把不同部署预算变成同一模型生态",
+      "origin": "2023–2024 年 Qwen 系列发布多尺寸模型，为企业和边缘部署提供不同资源档位。",
+      "pivot": "Qwen Coder/Math 和 QwQ 将开放生态扩展至代码、推理和工具调用。",
+      "now": "Qwen4-35B-A3B 主参数 35B、激活约 3B，另含 20B n-gram 嵌入及 2B MTP；云端亦有 Max 旗舰。判断：档位与生态的可移植性比某个模型版本更持久。",
+      "watch": "看迁移成本、量化部署资源与云服务采用。"
     }
   },
   {
@@ -223,8 +235,9 @@ window.TIMELINE_COMPANIES = [
     "chineseName": "智谱 AI (清华大学 KEG 衍生)",
     "country": "CN",
     "type": "AI Unicorn",
-    "openSourceStrategy": "Dual-Track (学术与社区高频开源 + 企业级 GLM-4 闭源商业化)",
+    "openSourceStrategy": "开放权重和商业 GLM API 并行（MIT 与自定义许可并存）",
     "flagshipModels": [
+      "GLM-OCR / GLM-5.1 / GLM-5.3-Flash / GLM-5.4",
       "GLM 论文 / GLM-130B",
       "ChatGLM-6B (1/2/3)",
       "GLM-4 / 4V",
@@ -236,10 +249,11 @@ window.TIMELINE_COMPANIES = [
     "coreStrengths": "中国大模型普及启蒙者、GLM 双向自回归特色架构、单卡消费级 GPU 友好、全模态（文本/代码/多模态/语音/视频）全栈覆盖",
     "computeEcosystem": "国产算力适配 (华为昇腾/天数智芯等) 与英伟达算力混合调度",
     "evolutionArc": {
-      "essence": "学院派架构长期主义：从“单卡民主化”走向“循环计算深水区”",
+      "essence": "把代码从单一场景变成通用执行媒介",
       "origin": "脱胎清华 KEG 实验室，2023 年用 ChatGLM-6B 让无数开发者在单张消费级显卡上第一次跑通中文大模型。",
-      "pivot": "2024–2025 年稳扎稳打补齐 CogVideoX 视频、GLM-4-Voice 实时语音与 MIT 协议轻量端侧线（GLM-5.3-Flash）。",
-      "now": "2026 年末行业普遍堆砌稀疏 MoE 时，凭 GLM-5.4 大胆押注 Loop Transformer 权重共享循环迭代架构，用计算深度突破参数上限。"
+      "pivot": "ChatGLM 之后，GLM 系列发展出视觉、语音、文档与代码 Agent 模型，2026 年 GLM-5.3-Flash 为高频多模态推理档。",
+      "now": "GLM-5.4 复用共享权重层、正面探索计算深度；12 月开放定制许可权重。判断：泛 Coding 是行动表示与验证工具，循环能效仍需对照。",
+      "watch": "看同硬件质量—延迟—显存曲线。"
     }
   },
   {
@@ -248,8 +262,9 @@ window.TIMELINE_COMPANIES = [
     "chineseName": "月之暗面 (杨植麟团队)",
     "country": "CN",
     "type": "AI Unicorn",
-    "openSourceStrategy": "Closed Application & API (以 C 端超级生产力产品与前沿长推理为重心)",
+    "openSourceStrategy": "Kimi 应用、商业 API 与 K 系列开放权重并行",
     "flagshipModels": [
+      "Kimi K3.2 Flash (API)",
       "Kimi Chat (20万字)",
       "Kimi k0-math / k1 / k1.5 (多模态强化推理)",
       "Kimi-VL / K2 (0711 / 0905 / Thinking / K2.5 / K2.6)",
@@ -258,10 +273,11 @@ window.TIMELINE_COMPANIES = [
     "coreStrengths": "超长上下文注意力架构优化、白领级生产力文档交互体验、多模态长程强化逻辑推理",
     "computeEcosystem": "主流公有云大规模弹性算力集群",
     "evolutionArc": {
-      "essence": "以单一锋利长矛刺穿心智，再向注意力本质纵深突围",
-      "origin": "2023–2024 年不贪大求全，精准卡位“20万→200万字无损长文本”这把尖刀，凭借读取长财报/论文的直观体验拿下白领生产力心智。",
-      "pivot": "当 1M 上下文沦为行业标配后，向底层效率与长程推理深挖：推出 k1.5 多模态强化推理与 Kimi Linear / KDA（线注意力 + MLA 提速 6.3 倍）。",
-      "now": "2026 年底转向 Hugging Face 开源 2.8T 超大稀疏 MoE（Kimi K3 / K3.1 Pro），主攻持续数小时的长程自主代码工程与推理部署协同。"
+      "essence": "让模型跨过长文本，做长任务",
+      "origin": "以 Kimi 的长文本阅读与文档处理建立应用切入点。",
+      "pivot": "K 系列扩展强化推理、开放权重和混合注意力；长上下文的部署效率成为系统问题。",
+      "now": "K3.1 Pro 开放权重，K3.2 Flash 出现在前后任务分工；判断：长文本只是地基，持续计划、纠错、交付才是价值，容量不等于无损记忆。",
+      "watch": "看长任务成功率而非只看上下文长度。"
     }
   },
   {
@@ -270,7 +286,7 @@ window.TIMELINE_COMPANIES = [
     "chineseName": "百度",
     "country": "CN",
     "type": "Tech Giant",
-    "openSourceStrategy": "Closed Proprietary (深度绑定百度智能云与飞桨生态)",
+    "openSourceStrategy": "文心商业服务 + 部分开放权重，许可按版本核对",
     "flagshipModels": [
       "ERNIE 1.0/2.0/3.0",
       "文心一言 3.5",
@@ -289,6 +305,7 @@ window.TIMELINE_COMPANIES = [
     "type": "Tech Giant",
     "openSourceStrategy": "Closed Application & API (火山引擎对外赋能 + 豆包国民级 App)",
     "flagshipModels": [
+      "Seed 2.2 Turbo",
       "云雀大模型 (内部早期)",
       "豆包大模型 (2024-05, 开启大模型厘时代)",
       "豆包 1.5 Pro (2025-01, 端到端实时语音交互)",
@@ -296,18 +313,19 @@ window.TIMELINE_COMPANIES = [
       "豆包 2.1 Pro (2026-06, 编程与复杂 Agent 质变)",
       "Seed-TTS 2.0 (亚秒级拟真语音合成)",
       "Seedream 5.0 (豆包文生图底座)",
-      "Seedance 2.0 / 2.6 (45秒原生4K视频生成)",
+      "Seedance 2.0 / 2.6 (单次30秒，旗舰版4K)",
       "Trae (AI-Native IDE)",
       "扣子 / Coze (Agent 编排平台)",
       "豆包代码 MarsCode"
     ],
-    "coreStrengths": "极致低价与国民级应用双引擎、日均 Token 消费突破万亿/百兆级、抖音与剪映生态无缝协同、端到端全双工实时语音与音视频多模态全矩阵",
+    "coreStrengths": "大规模产品分发、音视频生成、多模态理解与垂直工作流",
     "computeEcosystem": "国内最大规模内部异构 GPU 计算资源池之一",
     "evolutionArc": {
-      "essence": "体验与分发优先，再用海量吞吐飞轮反哺基座",
-      "origin": "2023–2024 避开与 GPT-4 在高深学术榜正面硬拼，切入拟真零样本语音 (Seed-TTS)、极简交互与“厘时代”价格战，率先赢下大众与下沉市场超级 App 入口。",
-      "pivot": "豆包跑通日均万亿级 Token 流量与真实交互飞轮，反哺多模态底座升级，铺开即梦 Seedream / Seedance 视频、Trae IDE 与海外 Dola。",
-      "now": "2026 年底升级至 Seed 2.0/2.1（IMO 级数理与强 Agent 编码）及“小豆”个人 AI 助手，完成“消费级超级入口 → 全栈通用基座”的逆袭闭环。"
+      "essence": "把内容生产和生产级调用磨成模型",
+      "origin": "2023–2024 年推出豆包及生成式音视频工具，并以分档 API 定价覆盖广泛应用。",
+      "pivot": "Seed 多模态家族、即梦创作与 Trae 等代表不同产品入口；反馈和训练之间的具体关系需公开证据。",
+      "now": "Seed 2.0/2.1 面向分档调用、长程任务及多模态；创作工具形成另一条产品场景。判断：真实工作反馈的机会不等于用户数据直接用于训练。",
+      "watch": "看单位创作任务和办公任务成本与留存。"
     }
   },
   {
@@ -316,8 +334,9 @@ window.TIMELINE_COMPANIES = [
     "chineseName": "腾讯",
     "country": "CN",
     "type": "Tech Giant",
-    "openSourceStrategy": "Hybrid (开源 Hunyuan-Large 389B MoE + 混元闭源矩阵)",
+    "openSourceStrategy": "混元商业 API + Hy4/4.1 开放权重（自有许可）",
     "flagshipModels": [
+      "Hy4.1 Flash (220B，激活约12B)",
       "混元大模型 (Hunyuan)",
       "Hunyuan-Large (389B MoE)",
       "Hunyuan Hy4 / Hy4 Flash (224B-A12B 开源)",
@@ -333,8 +352,10 @@ window.TIMELINE_COMPANIES = [
     "chineseName": "Mistral AI",
     "country": "EU",
     "type": "AI Unicorn",
-    "openSourceStrategy": "Apache 2.0 Open Weights + Le Chat 闭源商业版",
+    "openSourceStrategy": "开放权重、自托管与商业 API 并存（按版本许可）",
     "flagshipModels": [
+      "Mistral Large 3 / Ministral 3",
+      "Voxtral 3.1",
       "Mistral 7B",
       "Mixtral 8x7B",
       "Mixtral 8x22B",
@@ -346,10 +367,11 @@ window.TIMELINE_COMPANIES = [
     "coreStrengths": "欧洲 AI 希望之星、稀疏 MoE 架构先行者、SWA 滑动窗口注意力、极高能效比与严谨工程规范",
     "computeEcosystem": "欧洲超算中心与 Snowflake / 微软 Azure 全球云伙伴",
     "evolutionArc": {
-      "essence": "小算力精致工程典范，守住欧洲自主技术主权",
-      "origin": "2023 年在算力远不如硅谷巨头的条件下，凭借 Mistral 7B 与 Mixtral 8x7B 把“高能效小模型 + 稀疏 MoE”推向全开源界。",
-      "pivot": "2024–2025 年拒绝盲目扩参消耗，而是精准布局代码（Devstral）、推理（Magistral）、全双工语音（Voxtral）等高价值垂直矩阵。",
-      "now": "2026 年推出 1T MoE 开放权重旗舰 Mistral Large 4，同时承担欧洲政企合规、数据驻留与开源替代方案的双重角色。"
+      "essence": "卖的不只是国别标签，而是部署控制权",
+      "origin": "2023 年 Mistral 7B 与 Mixtral 8x7B 对开放小模型和稀疏 MoE 路线形成早期积累。",
+      "pivot": "Mistral 3 延伸旗舰和端侧档位，Devstral、Magistral、Voxtral 为代码、推理及语音专项。",
+      "now": "Large 4 的自托管权重、企业服务与 5 系列预览共同划出部署档位。判断：数据驻留与运行可控性可能形成垂直差异，不能从国籍推断合规。",
+      "watch": "逐版本核对许可证、部署条件和真实采用。"
     }
   },
   {
@@ -371,33 +393,35 @@ window.TIMELINE_COMPANIES = [
     "chineseName": "xAI (埃隆·马斯克创立)",
     "country": "US",
     "type": "AI Frontier Lab / Infrastructure",
-    "openSourceStrategy": "Open Weights (Grok-1 314B) + Closed Frontier Supercompute (Grok 2/3/4/4.6)",
+    "openSourceStrategy": "Grok-1 开放权重，后续主力商业 API；Grok 5 当前是受限 Beta",
     "flagshipModels": [
+      "Grok 5 (受限 Beta)",
       "Grok-1 (314B MoE Apache 2.0) & Grok-1.5 (128K)",
       "Grok-2 / 2 mini (LMSYS 前列 + FLUX 绘图)",
       "Grok 3 (Colossus 10万卡超算预训练 + DeepSearch)",
       "Grok 4 / 4 Fast / 4.20 / 4.3 (1M–2M 上下文与 Multi-Agent)",
       "Grok 4.5 / 4.6 / 4.7 (500K 编码与自验证主力)"
     ],
-    "coreStrengths": "算力暴力美学、田纳西孟菲斯 Colossus 10万+ GPU 单一超算集群、X (Twitter) 独家实时全球数据流、强悍终端执行与 $2/$6 极致性价比",
+    "coreStrengths": "Colossus 算力基础设施、X 平台实时检索、终端智能体工具与分档 API",
     "computeEcosystem": "全球最大规模物理 GPU 集群之一 (Colossus 100k H100/H200/B200 超算)",
     "evolutionArc": {
-      "essence": "极速暴力基建 + 实时社交数据流 + 终端自动执行",
-      "origin": "2023 年起跑最晚，但借助马斯克团队强硬工程文化在孟菲斯迅速建成十万卡级 Colossus 超算集群。",
-      "pivot": "依托 X 平台全球独家实时动态语料，跳过漫长试错期，Grok 3/4 快速跻身全球第一梯队推理与工具调用序列。",
-      "now": "2026 年凭借 Grok 4.5 / 4.6（four-tier 思考档位）在终端 CLI / OS 自动化和低单价高频 API 赛道杀出强势口碑。"
+      "essence": "算力建设的速度并非完成任务的速度",
+      "origin": "Grok-1 权重、X 应用及 Colossus 算力建设是其公开产品和基础设施的起点。",
+      "pivot": "Grok 多代 API 将检索与工具调用纳入模型系统；不能将检索内容等同训练语料。",
+      "now": "Grok Build 的子智能体与 worktree，以及 12-31 的 Grok 5 受限 Beta 表明工具与循环推理并重。判断：算力供给和检索可加快产品迭代，但不能等同可靠性。",
+      "watch": "看独立真实任务准确率、执行成本和安全。"
     }
   },
   {
     "id": "cohere",
     "name": "Cohere",
     "chineseName": "Cohere (前 Google Brain 科学家创立)",
-    "country": "US",
+    "country": "other",
     "type": "Enterprise AI Unicorn",
-    "openSourceStrategy": "Hybrid (Aya 系列多语言完全开源 + Command 系列企业闭源云 API)",
+    "openSourceStrategy": "Command 商业 API + 不同许可的研究权重（Command A 为非商业，A+ Apache 2.0）",
     "flagshipModels": [
       "Command R / R+ (企业级 RAG 旗舰)",
-      "Command A (111B 企业级 MoE)",
+      "Command A (111B) / Command A+ (218B-A25B)",
       "Aya 23 / Aya Expanse (多语言开源标杆)",
       "Cohere Transcribe 2.0 / Nano (Apache 2.0 语音)",
       "Embed v3 / Rerank"
@@ -427,8 +451,9 @@ window.TIMELINE_COMPANIES = [
     "chineseName": "阶跃星辰 (原微软副总裁姜大昕创立)",
     "country": "CN",
     "type": "AI Unicorn",
-    "openSourceStrategy": "Proprietary API & Application",
+    "openSourceStrategy": "Step 5 商业 API + Step-3.7/5 Preview 权重（按版本许可）",
     "flagshipModels": [
+      "Step-3.7 Flash / Step 5 Preview & API",
       "Step-1 (千亿语言大模型)",
       "Step-1V (千亿多模态视觉模型)",
       "Step-2 (万亿 MoE 基座)",
@@ -491,6 +516,7 @@ window.TIMELINE_COMPANIES = [
     "type": "AI Unicorn / Full-stack Model Lab",
     "openSourceStrategy": "Open Weights + Commercial API (首创 MoE 与长上下文线性注意力)",
     "flagshipModels": [
+      "M3 / M3.1 Flash（MiniMax 社区许可）",
       "abab 1 / 5.5 / 6 / 6.5 (MoE 先驱)",
       "MiniMax-01 (456B / 4M 上下文) & M1 (456B 推理)",
       "MiniMax M2 / M2.5 / M2.7 (Full Attention & Agent Teams)",
@@ -502,10 +528,11 @@ window.TIMELINE_COMPANIES = [
     "coreStrengths": "自研 MoE 架构先锋、Lightning Attention 4M 上下文探索、高拟真语音合成与海螺文生视频",
     "computeEcosystem": "异构算力集群与公有云协同",
     "evolutionArc": {
-      "essence": "不被论文执念绑架的架构实用主义：全模态探索与结构折返",
-      "origin": "极早押注 MoE 与音视频原生多模态，2024–2025 年用海螺视频打开全球市场，MiniMax-01 更以线性注意力冲刺 4M 超长上下文。",
-      "pivot": "实测发现线性注意力在超复杂编码与长程 Agent 召回上存在短板，于 MiniMax M2 果断自我推翻、重返 Full Attention 全注意力。",
-      "now": "2026 年底迭代出 M3 至 2.74T M4 全模态基座及开源 4K 图像模型 H3-Image，形成以真实 Agent 产出效率为最高准绳的务实风格。"
+      "essence": "持续重选注意力与效率的 Pareto 前沿",
+      "origin": "从 MoE 和长上下文探索扩展海螺等多模态创作产品。",
+      "pivot": "M2 调整注意力机制，M3 引入块稀疏注意力，均以任务成本与能力评估为约束，而非技术名词之争。",
+      "now": "M3 使用 MSA 优化百万上下文，M3.1 Flash 进一步稀疏化及量化感知训练，M4 延续索引与 KV 管理研究。判断：结构选择应随任务分布而变化。",
+      "watch": "看实际长文任务质量—成本曲线。"
     }
   },
   {
@@ -514,8 +541,9 @@ window.TIMELINE_COMPANIES = [
     "chineseName": "华为 (Huawei Cloud / 昇腾)",
     "country": "CN",
     "type": "Global Tech Giant",
-    "openSourceStrategy": "Proprietary Enterprise Cloud + Ascend Ecosystem",
+    "openSourceStrategy": "商业云模型 + openPangu 开放权重（专用许可）",
     "flagshipModels": [
+      "openPangu-2.0 Flash / Pro",
       "盘古大模型 1.0~3.0",
       "盘古大模型 5.0 / 5.5 (718B MoE 深度思考)",
       "盘古世界模型",
@@ -532,6 +560,7 @@ window.TIMELINE_COMPANIES = [
     "type": "Consumer Hardware & Tech Giant",
     "openSourceStrategy": "Open Weights + On-device Integration",
     "flagshipModels": [
+      "MiMo-V2.5 / V2.6 Pro / Flash RL",
       "MiMo-7B",
       "MiMo-V2.5 / V2.6 Pro/Flash",
       "小爱同学大模型版"
@@ -562,6 +591,8 @@ window.TIMELINE_COMPANIES = [
     "type": "FinTech & AI Platform",
     "openSourceStrategy": "Open Weights + Commercial FinAI",
     "flagshipModels": [
+      "Ling-3.2 / 3.3 Flash",
+      "LLaDA3.0-Live / Air Preview",
       "百灵语言大模型",
       "Ling-1T / Ling-2.5-1T (万亿基座)",
       "Ring-1T / Ring-2.5-1T (万亿慢思考)",
@@ -588,10 +619,11 @@ window.TIMELINE_COMPANIES = [
     "coreStrengths": "AWS Bedrock 全球企业级云基础设施、Trainium3SR 自研 AI 芯片超高吞吐加速、深度企业数据隔离与前沿开源协同",
     "computeEcosystem": "AWS 全球智算中心网络、自研 Trainium 2 / Trainium3SR / Inferentia 芯片与 NVIDIA GPU 混合集群",
     "evolutionArc": {
-      "essence": "先筑牢多模型云围栏，再以“自研芯片 + 开源前沿”引爆云吞吐",
-      "origin": "2023–2025 年保持克制，主打 AWS Bedrock 多模型中立生态与企业安全围栏，自研 Titan / Nova 系列主要满足降本刚需。",
-      "pivot": "随着 Trainium 系列推理硬件成熟及开发者转向高效 Agent，亚马逊意识到必须拥有具备绝对技术号召力的旗舰底座。",
-      "now": "2026 年底 re:Invent 放出 1.1T 开源旗舰 Amazon Ergo，搭配 Trainium3SR 实现最高 2200 tok/s，用开源大模型直接拉动自研算力云消费。"
+      "essence": "模型只是云的一种工作负载，运行时与硬件同样是产品",
+      "origin": "AWS Bedrock 建设多模型托管与企业安全运行环境，并发展 Titan/Nova 等自研系列。",
+      "pivot": "Trainium 等自研硬件、AgentCore 权限边界和模型服务持续同步发展。",
+      "now": "Ergo 开放权重、Bedrock 多模型以及 Greenlight 权限约束并行。判断：第三方模型和自研模型都可能扩展企业服务。",
+      "watch": "不要混用芯片实验吞吐与生产 API 吞吐。"
     }
   },
   {
@@ -600,8 +632,9 @@ window.TIMELINE_COMPANIES = [
     "chineseName": "艾伦人工智能研究所 (AI2)",
     "country": "US",
     "type": "Non-profit Research Institute",
-    "openSourceStrategy": "100% Fully Open (数据、代码、检查点、权重完全透明)",
+    "openSourceStrategy": "分版本开放模型、训练材料和评测工具（许可与完整性逐项核验）",
     "flagshipModels": [
+      "Olmo 3 / Hybrid / SPECTER3",
       "OLMo (1B/7B)",
       "OLMo 2 / OLMo 3",
       "Olmo Hybrid (混合线性架构)",
@@ -613,10 +646,11 @@ window.TIMELINE_COMPANIES = [
     "coreStrengths": "全网唯一坚持科学研究全链路‘真开源’的灯塔机构，为学术界提供可验证、可审计的大模型科学实验范本",
     "computeEcosystem": "学术联盟超算与国家级智算中心资源",
     "evolutionArc": {
-      "essence": "行业唯一的“100% 透明科研对照组”与空间/研究开源先锋",
-      "origin": "在商业巨头逐步关上论文细节与训练数据大门时，AI2 坚持公开语料（Dolma）、清洗脚本与完整中间检查点（OLMo 系列）。",
-      "pivot": "不仅复现标准语言模型，还系统开源混合架构（Olmo Hybrid）与后训练全流程方法论。",
-      "now": "2026 年底连续开源 DR Tulu 2（仿真环境深度研究 Agent）与 Molmo 3（3D 空间感知），充当整个大模型界最诚实的公共科学基石。"
+      "essence": "让研究过程而非只有最终权重可复核",
+      "origin": "Olmo 开放训练数据、代码和检查点，以透明研究支持复现。",
+      "pivot": "Olmo Hybrid 等通过受控实验研究混合架构；DR Tulu 系列拓展强化学习与研究智能体。",
+      "now": "Olmo 3/Hybrid 的数据、代码和检查点；DR Tulu 2 与 Molmo 3 对研究流程和多模态各有开放材料。判断：可复现与对照实验是独立竞争轴。",
+      "watch": "按模型版本核验公开训练栈和评测复现。"
     }
   },
   {
@@ -776,5 +810,200 @@ window.TIMELINE_COMPANIES = [
     ],
     "coreStrengths": "安全合规 AI 先行者、360 全家桶生态深度集成、首批通过国家大模型标准测试",
     "computeEcosystem": "360 私有算力集群"
+  },
+  {
+    "id": "nvidia",
+    "name": "NVIDIA",
+    "chineseName": "英伟达",
+    "country": "US",
+    "type": "硬件与模型研发",
+    "openSourceStrategy": "Nemotron 权重、工具与研究报告（按版本许可）",
+    "flagshipModels": [
+      "Dory2.0 / Nemotron 3.5 Decision"
+    ],
+    "coreStrengths": "循环深度、推理算子及可部署模型协同。",
+    "computeEcosystem": "未在本次核查中确认"
+  },
+  {
+    "id": "vllm-sr",
+    "name": "vLLM-SR",
+    "chineseName": "vLLM Semantic Router",
+    "country": "US",
+    "type": "项目 / 开源工具与模型",
+    "openSourceStrategy": "MOBIUS-1 Flash Apache 2.0 权重",
+    "flagshipModels": [
+      "MOBIUS-1 Flash"
+    ],
+    "coreStrengths": "面向路由与结构化多模态决策，共享权重循环深度。",
+    "computeEcosystem": "未在本次核查中确认"
+  },
+  {
+    "id": "zyphra",
+    "name": "Zyphra",
+    "chineseName": "Zyphra",
+    "country": "US",
+    "type": "模型研究机构",
+    "openSourceStrategy": "ZONOS3-Small / ZAYA1.5 Apache 2.0 权重",
+    "flagshipModels": [
+      "ZONOS3-Small / ZAYA1.5-8B-Diffusion"
+    ],
+    "coreStrengths": "音频模型与扩散—自回归混合推理。",
+    "computeEcosystem": "未在本次核查中确认"
+  },
+  {
+    "id": "thinking-machines",
+    "name": "Thinking Machines Lab",
+    "chineseName": "Thinking Machines Lab",
+    "country": "US",
+    "type": "模型与研究实验室",
+    "openSourceStrategy": "多版本开放/服务交付（Inkling Interaction 预览）",
+    "flagshipModels": [
+      "Inkling 2 Mini / Inkling Interaction"
+    ],
+    "coreStrengths": "循环计算、实时全双工交互与异步工具协同。",
+    "computeEcosystem": "未在本次核查中确认"
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity AI",
+    "chineseName": "Perplexity",
+    "country": "US",
+    "type": "AI 搜索与研究工具",
+    "openSourceStrategy": "研究模型权重与商业产品并行",
+    "flagshipModels": [
+      "Hydra 1 Flash"
+    ],
+    "coreStrengths": "多智能体研究协同与信息检索。",
+    "computeEcosystem": "未在本次核查中确认"
+  },
+  {
+    "id": "aleph-alpha",
+    "name": "Aleph Alpha",
+    "chineseName": "Aleph Alpha",
+    "country": "EU",
+    "type": "企业 AI / 研究",
+    "openSourceStrategy": "Bienenelfe-Mini 研究权重 Apache 2.0",
+    "flagshipModels": [
+      "Bienenelfe-Mini"
+    ],
+    "coreStrengths": "低激活稀疏 MoE 与可部署语言模型研究。",
+    "computeEcosystem": "未在本次核查中确认"
+  },
+  {
+    "id": "nii-llm-jp",
+    "name": "National Institute of Informatics (LLM-jp)",
+    "chineseName": "日本国立信息学研究所 / LLM-jp",
+    "country": "other",
+    "type": "科研联盟",
+    "openSourceStrategy": "LLM-jp 4.2 权重与训练数据公开",
+    "flagshipModels": [
+      "LLM-jp-4.2-8B-Thinking / sci-llm-jp-4-8b-thinking"
+    ],
+    "coreStrengths": "日英推理、训练材料公开及科学研究专项。",
+    "computeEcosystem": "未在本次核查中确认"
+  },
+  {
+    "id": "ibm",
+    "name": "IBM",
+    "chineseName": "IBM",
+    "country": "US",
+    "type": "企业技术与模型研发",
+    "openSourceStrategy": "Granite 开放权重与企业服务",
+    "flagshipModels": [
+      "Granite 4.0/4.1/4.2 / Switch 4.2"
+    ],
+    "coreStrengths": "小模型企业部署、架构效率及模块化决策。",
+    "computeEcosystem": "未在本次核查中确认"
+  },
+  {
+    "id": "liquid-ai",
+    "name": "Liquid AI",
+    "chineseName": "Liquid AI",
+    "country": "US",
+    "type": "模型研发",
+    "openSourceStrategy": "LFM3 可下载权重（自有许可）",
+    "flagshipModels": [
+      "LFM3"
+    ],
+    "coreStrengths": "边缘设备与多任务特化混合架构。",
+    "computeEcosystem": "未在本次核查中确认"
+  },
+  {
+    "id": "black-forest-labs",
+    "name": "Black Forest Labs",
+    "chineseName": "Black Forest Labs",
+    "country": "EU",
+    "type": "生成式视觉模型",
+    "openSourceStrategy": "FLUX 权重及商业 API（版本许可不同）",
+    "flagshipModels": [
+      "FLUX 3.1 Video"
+    ],
+    "coreStrengths": "多媒体条件控制和生成式视觉工作流。",
+    "computeEcosystem": "未在本次核查中确认"
+  },
+  {
+    "id": "openbmb",
+    "name": "面壁智能 / OpenBMB",
+    "chineseName": "面壁智能 / OpenBMB",
+    "country": "CN",
+    "type": "模型与研究生态",
+    "openSourceStrategy": "MiniCPM-o 5.5 Apache 2.0 权重",
+    "flagshipModels": [
+      "MiniCPM-o 5.5"
+    ],
+    "coreStrengths": "轻量激活、全双工多模态智能体。",
+    "computeEcosystem": "未在本次核查中确认"
+  },
+  {
+    "id": "china-telecom",
+    "name": "中国电信 (China Telecom)",
+    "chineseName": "中国电信",
+    "country": "CN",
+    "type": "通信与模型研发",
+    "openSourceStrategy": "Xing4.1-Flash Apache 2.0 权重",
+    "flagshipModels": [
+      "Xing4.1-Flash"
+    ],
+    "coreStrengths": "国产算力与长程代码模型协同研究。",
+    "computeEcosystem": "未在本次核查中确认"
+  },
+  {
+    "id": "agnes-ai",
+    "name": "Agnes AI",
+    "chineseName": "Agnes AI（新加坡）",
+    "country": "other",
+    "type": "模型研发",
+    "openSourceStrategy": "Agnes 3.1 Pro 自有许可；Flash Apache 2.0",
+    "flagshipModels": [
+      "Agnes 3.1 Pro / Flash"
+    ],
+    "coreStrengths": "共享权重循环、混合注意力与多模态长任务。",
+    "computeEcosystem": "未在本次核查中确认"
+  },
+  {
+    "id": "lg-ai-research",
+    "name": "LG AI Research",
+    "chineseName": "LG AI Research（韩国）",
+    "country": "other",
+    "type": "模型研发",
+    "openSourceStrategy": "EXAONE 系列开放权重（各版本许可不同）",
+    "flagshipModels": [
+      "EXAONE 4.5 / K-EXAONE 2.0"
+    ],
+    "coreStrengths": "韩语及工业文档、区域模型与通用推理。",
+    "computeEcosystem": "未在本次核查中确认"
+  },
+  {
+    "id": "naver",
+    "name": "Naver",
+    "chineseName": "Naver（韩国）",
+    "country": "other",
+    "type": "互联网平台与模型研发",
+    "openSourceStrategy": "HyperCLOVA X SEED 许可权重 + 商业服务",
+    "flagshipModels": [
+      "HyperCLOVA X / SEED Think 32B"
+    ],
+    "coreStrengths": "韩国本地服务、视觉语言任务与工具调用。",
+    "computeEcosystem": "未在本次核查中确认"
   }
 ];

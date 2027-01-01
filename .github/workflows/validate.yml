@@ -22,7 +22,19 @@ jobs:
           node-version: "22"
 
       - name: 校验数据结构、枚举同步、文档计数与时光胶囊 Append-Only
-        run: python tools/validate.py --strict --check-append-only
+        env:
+          BASE_REF: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [ -n "$BASE_REF" ] && [ "$BASE_REF" != "0000000000000000000000000000000000000000" ]; then
+            python tools/validate.py --strict --base-ref "$BASE_REF"
+          else
+            python tools/validate.py --strict --check-append-only
+          fi
+
+      - name: 校验自动派生计数及 Python 单元测试
+        run: |
+          python tools/sync_counts.py --check
+          python -m unittest discover -s tests -p 'test_*.py'
 
       - name: 校验 .js 产物与 .json 同步
         run: python tools/build_timeline_js.py --check

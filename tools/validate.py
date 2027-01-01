@@ -7,6 +7,7 @@
     python tools/validate.py --check-append-only  # 对比 Git 基线检查 snapshots.json 只追加不篡改
 """
 import json
+from datetime import date as calendar_date
 import os
 import re
 import subprocess
@@ -72,7 +73,49 @@ REQUIRED = [
 ]
 DATE_RE = re.compile(r"^\d{4}-(0[1-9]|1[0-2])$")
 ID_RE = re.compile(r"^[a-z0-9-]+$")
-CHINESE_NUM_MAP = {1: "一", 2: "二", 3: "三", 4: "四", 5: "五", 6: "六", 7: "七", 8: "八", 9: "九", 10: "十"}
+RELEASE_STAGES = {"announced", "preview", "api", "weights", "research", "product", "unknown"}
+OBSERVATION_EFFECTS = {"supports", "challenges", "mixed", "neutral"}
+DAY_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+FUTURE_ERA_RE = re.compile(r"^前沿演进 (\d{4})$")
+CHINESE_NUM_MAP = {0: "零", 1: "一", 2: "二", 3: "三", 4: "四", 5: "五", 6: "六", 7: "七", 8: "八", 9: "九", 10: "十"}
+
+
+def valid_month(value) -> bool:
+    return isinstance(value, str) and DATE_RE.fullmatch(value) is not None
+
+
+def valid_day(value) -> bool:
+    if not isinstance(value, str) or not DAY_RE.fullmatch(value):
+        return False
+    try:
+        calendar_date.fromisoformat(value)
+        return True
+    except ValueError:
+        return False
+
+
+def valid_id(value) -> bool:
+    return isinstance(value, str) and ID_RE.fullmatch(value) is not None
+
+
+def valid_http_url(value) -> bool:
+    if not isinstance(value, str):
+        return False
+    try:
+        parsed = urlparse(value)
+        return parsed.scheme in ("http", "https") and bool(parsed.hostname) and not parsed.username and not parsed.password
+    except ValueError:
+        return False
+
+
+def valid_era(era, month) -> bool:
+    if not isinstance(era, str):
+        return False
+    if era in ERAS:
+        # Preserve the legacy taxonomy, but don't silently extend 2026 to later years.
+        return not valid_month(month) or month[:4] < "2027"
+    future = FUTURE_ERA_RE.fullmatch(era)
+    return bool(future and valid_month(month) and future[1] >= "2027" and future[1] == month[:4])
 
 
 def load_json(path: str):
@@ -93,18 +136,29 @@ def validate_timeline(rows: list, baseline: dict, errors: list, strict_warnings:
             if field not in row or (isinstance(row[field], str) and not row[field].strip()):
                 errors.append(f"{rid}: 缺少或空字段 {field}")
 
-        if not ID_RE.match(rid):
+        if not valid_id(rid):
             errors.append(f"{rid}: id 必须仅包含小写英文、数字和连字符 (^[a-z0-9-]+$)")
         if rid in seen_ids:
             errors.append(f"{rid}: id 重复")
         seen_ids.add(rid)
 
         date = row.get("date", "")
-        if not DATE_RE.match(date):
+        if not valid_month(date):
             errors.append(f"{rid}: 日期格式应为 YYYY-MM，实际为 {date!r}")
         elif date < previous_date:
             errors.append(f"{rid}: 时间线顺序错误（{date} 在 {previous_date} 之前）")
-        previous_date = max(previous_date, date)
+        if valid_month(date):
+            previous_date = max(previous_date, date)
+
+        release_date = row.get("releaseDate")
+        if release_date is not None and (not valid_day(release_date) or not valid_month(date) or release_date[:7] != date):
+            errors.append(f"{rid}: releaseDate 应为与 date 同月的 YYYY-MM-DD")
+        stage = row.get("releaseStage")
+        if stage is not None and (not isinstance(stage, str) or stage not in RELEASE_STAGES):
+            errors.append(f"{rid}: releaseStage 必须属于 {sorted(RELEASE_STAGES)}")
+        checked_at = row.get("sourceCheckedAt")
+        if checked_at is not None and (not valid_day(checked_at) or (valid_month(date) and checked_at[:7] < date)):
+            errors.append(f"{rid}: sourceCheckedAt 应为有效日期且不早于发布时间")
 
         if row.get("licenseType") not in LICENSE_TYPES:
             errors.append(f"{rid}: licenseType 必须属于 {sorted(LICENSE_TYPES)}")
@@ -114,7 +168,7 @@ def validate_timeline(rows: list, baseline: dict, errors: list, strict_warnings:
             errors.append(f"{rid}: countryGroup 必须属于 {sorted(COUNTRY_GROUPS)}")
         if row.get("category") not in CATEGORIES:
             errors.append(f"{rid}: 分类 {row.get('category')!r} 不在白名单内")
-        if row.get("era") not in ERAS:
+        if not valid_era(row.get("era"), date):
             errors.append(f"{rid}: era {row.get('era')!r} 不在规范阶段白名单内")
 
         company = row.get("company", "")
@@ -150,13 +204,12 @@ def validate_timeline(rows: list, baseline: dict, errors: list, strict_warnings:
 
         source = row.get("source")
         if source:
-            parsed = urlparse(source)
-            if parsed.scheme not in ("http", "https") or not parsed.netloc:
+            if not valid_http_url(source):
                 errors.append(f"{rid}: source 不是合法的 http(s) 链接 {source!r}")
-            elif date >= "2025-01" and "wikipedia.org" in parsed.netloc:
+            elif valid_month(date) and date >= "2025-01" and (urlparse(source).hostname == "wikipedia.org" or urlparse(source).hostname.endswith(".wikipedia.org")):
                 msg = f"{rid}: source 为维基百科，2025 年后的条目建议换成官方公告或论文（一手来源）"
                 (legacy_warnings if rid in wiki_base else strict_warnings).append(msg)
-        elif date >= "2025-01":
+        elif valid_month(date) and date >= "2025-01":
             msg = f"{rid}: 2025 年之后的条目缺少 source（官方公告或论文）"
             (legacy_warnings if rid in miss_base else strict_warnings).append(msg)
 
@@ -187,48 +240,105 @@ def validate_company_profiles(profiles: list, errors: list) -> None:
 def validate_snapshots(snaps: list, errors: list) -> None:
     seen_sids = set()
     valid_statuses = {"pending", "confirmed", "reversed", "partial"}
-    for s in snaps:
-        sid = s.get("id", "<no-id>")
-        if sid in seen_sids:
-            errors.append(f"snapshots: id 重复 {sid}")
-        seen_sids.add(sid)
-        if not DATE_RE.match(s.get("capturedAt", "")):
-            errors.append(f"snapshots {sid}: capturedAt 格式应为 YYYY-MM")
-        if s.get("status") not in valid_statuses:
-            errors.append(f"snapshots {sid}: status 必须属于 {sorted(valid_statuses)}")
-        for req in ("id", "capturedAt", "topic", "originalView", "statusLabel", "retrospective"):
-            if not s.get(req):
-                errors.append(f"snapshots {sid}: 缺少字段 {req}")
-
-
-def check_snapshots_append_only(snaps: list, base_ref: str | None, errors: list) -> None:
-    candidates = [base_ref] if base_ref else ["origin/main", "HEAD"]
-    raw_base = None
-    used_ref = None
-    for ref in candidates:
-        res = subprocess.run(
-            ["git", "show", f"{ref}:data/snapshots.json"],
-            cwd=ROOT, capture_output=True, text=True, encoding="utf-8",
-        )
-        if res.returncode == 0 and res.stdout.strip():
-            raw_base = res.stdout
-            used_ref = ref
-            break
-    if raw_base is None:
+    if not isinstance(snaps, list):
+        errors.append("snapshots: 顶层必须为数组")
         return
+    for s in snaps:
+        if not isinstance(s, dict):
+            errors.append("snapshots: 每项必须为对象")
+            continue
+        sid = s.get("id", "<no-id>")
+        if not valid_id(sid):
+            errors.append(f"snapshots {sid}: id 格式错误")
+        elif sid in seen_sids:
+            errors.append(f"snapshots: id 重复 {sid}")
+        else:
+            seen_sids.add(sid)
+        captured = s.get("capturedAt")
+        if not valid_month(captured):
+            errors.append(f"snapshots {sid}: capturedAt 格式应为 YYYY-MM")
+        status = s.get("status")
+        if not isinstance(status, str) or status not in valid_statuses:
+            errors.append(f"snapshots {sid}: status 必须属于 {sorted(valid_statuses)}")
+        for req in ("topic", "originalView", "statusLabel", "retrospective"):
+            if not isinstance(s.get(req), str) or not s[req].strip():
+                errors.append(f"snapshots {sid}: 缺少非空字符串 {req}")
+        reviewed = s.get("reviewedAt")
+        if status == "pending":
+            if reviewed is not None:
+                errors.append(f"snapshots {sid}: 待验证条目的 reviewedAt 应为 null")
+        elif not valid_month(reviewed):
+            errors.append(f"snapshots {sid}: 已复盘条目的 reviewedAt 应为 YYYY-MM")
+        elif valid_month(captured) and reviewed < captured:
+            errors.append(f"snapshots {sid}: reviewedAt 不得早于 capturedAt")
+        if "reviewedAt" not in s:
+            errors.append(f"snapshots {sid}: 缺少字段 reviewedAt")
 
-    old_snaps = json.loads(raw_base)
-    by_id = {s["id"]: s for s in snaps if "id" in s}
+        observations = s.get("observations", [])
+        if not isinstance(observations, list):
+            errors.append(f"snapshots {sid}: observations 必须为数组")
+            continue
+        seen_oids = set()
+        prev = ""
+        for o in observations:
+            if not isinstance(o, dict):
+                errors.append(f"snapshots {sid}: observations 的每项必须为对象")
+                continue
+            oid = o.get("id")
+            if not valid_id(oid) or oid in seen_oids:
+                errors.append(f"snapshots {sid}: observation id 缺失、不合法或重复 {oid!r}")
+            else:
+                seen_oids.add(oid)
+            observed_at = o.get("observedAt")
+            if not valid_day(observed_at):
+                errors.append(f"snapshots {sid}/{oid}: observedAt 应为有效 YYYY-MM-DD")
+            else:
+                if valid_month(captured) and observed_at[:7] < captured:
+                    errors.append(f"snapshots {sid}/{oid}: observation 不得早于封存月份")
+                if observed_at < prev:
+                    errors.append(f"snapshots {sid}/{oid}: observations 须按观察日期追加")
+                prev = observed_at
+            if not isinstance(o.get("effect"), str) or o["effect"] not in OBSERVATION_EFFECTS:
+                errors.append(f"snapshots {sid}/{oid}: effect 必须属于 {sorted(OBSERVATION_EFFECTS)}")
+            if not isinstance(o.get("note"), str) or not o["note"].strip():
+                errors.append(f"snapshots {sid}/{oid}: note 必须为非空字符串")
+            sources = o.get("sources")
+            if not isinstance(sources, list) or not sources or not all(valid_http_url(v) for v in sources):
+                errors.append(f"snapshots {sid}/{oid}: sources 必须为至少一个有效的 HTTP(S) 来源链接")
+
+
+def compare_snapshots_append_only(snaps: list, old_snaps: list, used_ref: str, errors: list) -> None:
+    # An observation is evidence, not a mutable verdict; it must be appended.
+    if not isinstance(snaps, list) or not isinstance(old_snaps, list):
+        errors.append("snapshots Append-Only 违规：新旧记录必须为数组")
+        return
+    by_id = {s["id"]: s for s in snaps if isinstance(s, dict) and valid_id(s.get("id"))}
     for old in old_snaps:
         sid = old["id"]
         if sid not in by_id:
             errors.append(f"snapshots Append-Only 违规（对比 {used_ref}）：禁止删除历史记录 {sid}")
             continue
         cur = by_id[sid]
-        if cur.get("capturedAt") != old.get("capturedAt"):
-            errors.append(f"snapshots Append-Only 违规（对比 {used_ref}）：{sid}.capturedAt 不可修改")
-        if cur.get("originalView") != old.get("originalView"):
-            errors.append(f"snapshots Append-Only 违规（对比 {used_ref}）：{sid}.originalView 原话不可篡改")
+        for field in ("capturedAt", "originalView", "topic"):
+            if cur.get(field) != old.get(field):
+                errors.append(f"snapshots Append-Only 违规（对比 {used_ref}）：{sid}.{field} 不可修改")
+        old_obs = old.get("observations", [])
+        cur_obs = cur.get("observations", [])
+        if not isinstance(cur_obs, list) or cur_obs[:len(old_obs)] != old_obs:
+            errors.append(f"snapshots Append-Only 违规（对比 {used_ref}）：{sid}.observations 仅可追加，不可重写或删除")
+
+
+def check_snapshots_append_only(snaps: list, base_ref: str | None, errors: list) -> None:
+    candidates = [base_ref] if base_ref else ["origin/main", "HEAD"]
+    for ref in candidates:
+        res = subprocess.run(
+            ["git", "show", f"{ref}:data/snapshots.json"],
+            cwd=ROOT, capture_output=True, text=True, encoding="utf-8",
+        )
+        if res.returncode == 0 and res.stdout.strip():
+            compare_snapshots_append_only(snaps, json.loads(res.stdout), ref, errors)
+            return
+    errors.append("snapshots Append-Only 无法核验：未找到 Git 基线，请获取 origin/main 或提供 --base-ref")
 
 
 def validate_html_parity(errors: list) -> None:
@@ -304,9 +414,11 @@ def main() -> int:
     base_ref = None
     if "--base-ref" in sys.argv:
         idx = sys.argv.index("--base-ref")
-        if idx + 1 < len(sys.argv):
-            base_ref = sys.argv[idx + 1]
-            check_append = True
+        if idx + 1 >= len(sys.argv) or sys.argv[idx + 1].startswith("--"):
+            print("--base-ref 需要 Git 引用")
+            return 1
+        base_ref = sys.argv[idx + 1]
+        check_append = True
 
     rows = load_json(JSON_PATH)
     profiles = load_json(PROFILES_PATH) if os.path.exists(PROFILES_PATH) else []
@@ -317,10 +429,9 @@ def main() -> int:
     validate_timeline(rows, baseline, errors, strict_warnings, legacy_warnings)
     if profiles:
         validate_company_profiles(profiles, errors)
-    if snaps:
-        validate_snapshots(snaps, errors)
-        if check_append:
-            check_snapshots_append_only(snaps, base_ref, errors)
+    validate_snapshots(snaps, errors)
+    if check_append:
+        check_snapshots_append_only(snaps, base_ref, errors)
     validate_html_parity(errors)
     validate_markdown_links(errors)
     validate_doc_counts(rows, profiles, snaps, errors)

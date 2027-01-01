@@ -5,8 +5,10 @@
 ## 提交前必跑（CI 门禁）
 
 ```bash
+python tools/sync_counts.py
 python tools/build_timeline_js.py
 python tools/validate.py --strict --check-append-only
+python -m unittest discover -s tests -p 'test_*.py'
 node --check assets/app.js && node --test tests/frontend.test.mjs
 ```
 
@@ -20,5 +22,5 @@ node --check assets/app.js && node --test tests/frontend.test.mjs
 
 [`docs/11-time-capsule-and-verdicts.md`](docs/11-time-capsule-and-verdicts.md) 与 [`data/snapshots.json`](data/snapshots.json) 用于封存各时代现场判断：
 
-- **历史原话只追加不篡改**：既有记录的 `id`、`capturedAt` 与 `originalView` 严禁删除或修改（已由 CI `--check-append-only` 自动拦截）；
-- **通过复盘字段迭代认知**：后日验证或反转时，仅更新对应条目的 `status`、`statusLabel`、`reviewedAt` 与 `retrospective`，或在 `docs/11` 追加新章节切片。
+- **历史原话只追加不篡改**：既有记录的 `id`、`capturedAt`、`topic` 与 `originalView` 严禁删除或修改（已由 CI `--check-append-only` 自动拦截）；
+- **通过复盘字段迭代认知**：后日验证或反转时，仅更新对应条目的 `status`、`statusLabel`、`reviewedAt` 与 `retrospective`，或在 `docs/11` 追加新章节切片。新案例优先追加到 `observations`（具体格式见 [数据契约](data/schema.md)），已有观察不能修改、删除或重排。

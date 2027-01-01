@@ -20,7 +20,9 @@
       "Positional Encoding"
     ],
     "docLink": "docs/01-genesis-and-transformer.md",
-    "era": "范式奠基 2017–2019"
+    "era": "范式奠基 2017–2019",
+    "source": "https://arxiv.org/abs/1706.03762",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "gpt1-2018",
@@ -42,7 +44,9 @@
       "Pre-train + Fine-tune"
     ],
     "docLink": "docs/01-genesis-and-transformer.md",
-    "era": "范式奠基 2017–2019"
+    "era": "范式奠基 2017–2019",
+    "source": "https://openai.com/index/language-unsupervised/",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "openai-five-2018",
@@ -87,7 +91,9 @@
       "Bidirectional Context"
     ],
     "docLink": "docs/01-genesis-and-transformer.md",
-    "era": "范式奠基 2017–2019"
+    "era": "范式奠基 2017–2019",
+    "source": "https://arxiv.org/abs/1810.04805",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "gpt2-2019",
@@ -109,7 +115,9 @@
       "WebText Dataset"
     ],
     "docLink": "docs/01-genesis-and-transformer.md",
-    "era": "范式奠基 2017–2019"
+    "era": "范式奠基 2017–2019",
+    "source": "https://openai.com/index/better-language-models/",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "t5-2019",
@@ -131,7 +139,9 @@
       "Span Corruption"
     ],
     "docLink": "docs/01-genesis-and-transformer.md",
-    "era": "范式奠基 2017–2019"
+    "era": "范式奠基 2017–2019",
+    "source": "https://arxiv.org/abs/1910.10683",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "scaling-laws-2020",
@@ -153,7 +163,9 @@
       "Pre-training Dynamics"
     ],
     "docLink": "docs/02-scaling-laws-and-gpt3.md",
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://arxiv.org/abs/2001.08361",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "jukebox-2020",
@@ -198,7 +210,9 @@
       "Emergent Abilities"
     ],
     "docLink": "docs/02-scaling-laws-and-gpt3.md",
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://arxiv.org/abs/2005.14165",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "diffusion-models-2020",
@@ -219,7 +233,9 @@
       "Generative Foundation",
       "Score Matching"
     ],
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://arxiv.org/abs/2006.11239",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "alphafold2-2020",
@@ -240,7 +256,9 @@
       "CASP14 Winner",
       "Evoformer Architecture"
     ],
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://deepmind.google/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "cpm-2020",
@@ -262,7 +280,9 @@
       "Autoregressive LM"
     ],
     "docLink": "docs/02-scaling-laws-and-gpt3.md",
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://arxiv.org/abs/2012.00413",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "dalle1-2021",
@@ -283,7 +303,9 @@
       "Autoregressive",
       "Zero-shot Visual Concepts"
     ],
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://openai.com/index/dall-e/",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "clip-2021",
@@ -304,7 +326,9 @@
       "Zero-shot Classification",
       "Vision-Language Alignment"
     ],
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://arxiv.org/abs/2103.00020",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "glm-paper-2021",
@@ -349,7 +373,9 @@
       "200B Scale"
     ],
     "docLink": "docs/02-scaling-laws-and-gpt3.md",
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://arxiv.org/abs/2104.12369",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "lamda-2021",
@@ -370,7 +396,9 @@
       "Safety Filtering",
       "Groundedness"
     ],
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://blog.google/innovation-and-ai/products/lamda/",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "copilot-2021",
@@ -391,7 +419,9 @@
       "Code Completion",
       "IDE Integration"
     ],
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://github.blog/news-insights/product-news/introducing-github-copilot-ai-pair-programmer/",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "wudao-2021",
@@ -435,7 +465,9 @@
       "Fill-in-the-Middle",
       "Copilot Engine"
     ],
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://arxiv.org/abs/2107.03374",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "triton-2021",
@@ -481,7 +513,9 @@
       "Knowledge Graph"
     ],
     "docLink": "docs/02-scaling-laws-and-gpt3.md",
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://arxiv.org/abs/2107.02137",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "chinchilla-2022",
@@ -503,7 +537,9 @@
       "Scaling Laws"
     ],
     "docLink": "docs/02-scaling-laws-and-gpt3.md",
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://arxiv.org/abs/2203.15556",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "instructgpt-2022",
@@ -526,7 +562,9 @@
       "3H Alignment"
     ],
     "docLink": "docs/03-chatgpt-and-alignment.md",
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://arxiv.org/abs/2203.02155",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "dalle2-2022",
@@ -548,7 +586,9 @@
       "Inpainting",
       "Variations"
     ],
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://openai.com/index/dall-e-2/",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "palm-2022",
@@ -570,7 +610,9 @@
       "TPU v4 Pods",
       "Few-shot Reasoning"
     ],
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://arxiv.org/abs/2204.02311",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "minimax-abab1-2022",
@@ -638,7 +680,9 @@
       "Low-resource Translation",
       "Open Source"
     ],
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://arxiv.org/abs/2207.04672",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "midjourney-v1-2022",
@@ -682,7 +726,9 @@
       "Community Fine-tuning",
       "LoRA"
     ],
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://github.com/CompVis/stable-diffusion",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "codegeex-2022",
@@ -705,7 +751,9 @@
       "IDE Extension"
     ],
     "docLink": "docs/10-agent-mcp-and-tools-ecosystem.md",
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://github.com/zai-org/CodeGeeX",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "whisper-2022",
@@ -727,7 +775,9 @@
       "Open Source",
       "680K Hours"
     ],
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://openai.com/index/whisper/",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "glm-130b-2022",
@@ -749,7 +799,9 @@
       "INT4 Quantization"
     ],
     "docLink": "docs/03-chatgpt-and-alignment.md",
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://arxiv.org/abs/2210.02414",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "langchain-2022",
@@ -771,7 +823,9 @@
       "Agent Abstraction",
       "Tool Integration"
     ],
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://github.com/langchain-ai/langchain",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "chatgpt-2022",
@@ -793,7 +847,9 @@
       "Instruction Following"
     ],
     "docLink": "docs/03-chatgpt-and-alignment.md",
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://openai.com/index/chatgpt/",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "constitutional-ai-2022",
@@ -815,7 +871,9 @@
       "Self-Critique"
     ],
     "docLink": "docs/03-chatgpt-and-alignment.md",
-    "era": "尺度定律与对齐 2020–2022"
+    "era": "尺度定律与对齐 2020–2022",
+    "source": "https://arxiv.org/abs/2212.08073",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "point-e-2022",
@@ -1066,28 +1124,6 @@
     "era": "寒武纪爆发 2023"
   },
   {
-    "id": "gpt4-2023",
-    "date": "2023-03",
-    "name": "GPT-4",
-    "company": "OpenAI",
-    "country": "US",
-    "countryGroup": "US",
-    "license": "Proprietary / Closed API",
-    "licenseType": "closed",
-    "entryType": "model",
-    "category": "MoE",
-    "parameters": "未公开（第三方推测约 1.8T / 16×110B MoE）",
-    "contextWindow": "8K / 32K / 128K",
-    "highlight": "大模型综合推理天花板，在律师考试等人类专业资格测试中位居前 10%；架构据第三方推测为 16 专家 MoE，OpenAI 从未确认。",
-    "keyTech": [
-      "Sparse MoE (Top-2)",
-      "Multimodal Input",
-      "Human-level Reasoning"
-    ],
-    "docLink": "docs/04-cambrian-explosion-2023.md",
-    "era": "寒武纪爆发 2023"
-  },
-  {
     "id": "midjourney-v5-2023",
     "date": "2023-03",
     "name": "Midjourney v5 / v6",
@@ -1152,6 +1188,32 @@
       "Goal-driven Agent"
     ],
     "era": "寒武纪爆发 2023"
+  },
+  {
+    "id": "gpt4-2023",
+    "date": "2023-03",
+    "name": "GPT-4",
+    "company": "OpenAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "未公开",
+    "contextWindow": "8K / 32K",
+    "highlight": "GPT-4 将文本和图像输入纳入旗舰语言模型并显著提升多任务推理表现。技术报告未披露参数量、专家数或详细架构；不得把第三方 MoE 估计写成确认事实。",
+    "keyTech": [
+      "Multimodal Input",
+      "Transformer-style Model",
+      "Professional Benchmarks"
+    ],
+    "docLink": "docs/04-cambrian-explosion-2023.md",
+    "era": "寒武纪爆发 2023",
+    "source": "https://cdn.openai.com/papers/gpt-4.pdf",
+    "releaseDate": "2023-03-14",
+    "releaseStage": "api",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "llava-2023",
@@ -2713,7 +2775,7 @@
     "category": "Reasoning",
     "parameters": "7B",
     "contextWindow": "4096",
-    "highlight": "提出群组相对策略优化算法 (GRPO)，无需单独训练昂贵的 Critic 价值网络即可高效开展强化学习，在 MATH 基准上取得 51.7% 战平 Gemini 1.0 Pro，为 R1 的纯 RL 涌现奠定算法原点。",
+    "highlight": "提出群组相对策略优化（GRPO），以组内相对评分降低 PPO 的价值网络开销；MATH 取得 51.7%（无外部工具与投票），并为后续 R1-Zero 强化推理探索提供基础。",
     "keyTech": [
       "GRPO Algorithm",
       "Rule-based RL",
@@ -2721,7 +2783,9 @@
       "MATH 51.7%"
     ],
     "docLink": "docs/05-moe-long-context-efficiency.md",
-    "era": "多模态与效率 2024"
+    "era": "多模态与效率 2024",
+    "source": "https://arxiv.org/abs/2402.03300",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "gemini-1-5-pro-2024",
@@ -5420,7 +5484,7 @@
     "category": "MoE",
     "parameters": "671B (激活 37B)",
     "contextWindow": "128K",
-    "highlight": "仅耗费 557 万美元训练的 671B 顶级开源 MoE，提出 FP8 混合精度训练、DualPipe 零通信气泡与 MTP 多 Token 预测。",
+    "highlight": "671B MoE（激活 37B）公开技术报告与权重，引入 FP8 混合精度、DualPipe 和 MTP；报告按假设租价估算正式训练约 557.6 万美元，不是完整研发总成本。",
     "keyTech": [
       "FP8 Mixed-Precision Training",
       "DualPipe Overlap",
@@ -5428,7 +5492,9 @@
       "MLA"
     ],
     "docLink": "docs/06-reasoning-and-o1-r1-era.md",
-    "era": "推理革命与智能体 2024Q4–2025"
+    "era": "推理革命与智能体 2024Q4–2025",
+    "source": "https://arxiv.org/abs/2412.19437",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "falcon3-2024",
@@ -5641,15 +5707,17 @@
     "category": "Reasoning",
     "parameters": "671B MoE + 6款蒸馏小模型",
     "contextWindow": "128K",
-    "highlight": "纯 RL 探索证实模型自主涌现反思与纠错能力，671B 与蒸馏小模型全面无保留开源，引发全球算力认知重构与技术平权海啸。",
+    "highlight": "R1-Zero 探索无 SFT 起步的强化学习；R1 则加入冷启动监督数据和多阶段 SFT/RL，公开完整与蒸馏模型权重，推动低成本推理研究。",
     "keyTech": [
-      "Pure RL (Zero SFT Cold Start)",
-      "GRPO Algorithm",
-      "Aha Moments Emergence",
+      "RL without Initial SFT (R1-Zero)",
+      "GRPO",
+      "Multi-stage Training (R1)",
       "Open Distillation Suite"
     ],
     "docLink": "docs/06-reasoning-and-o1-r1-era.md",
-    "era": "推理革命与智能体 2024Q4–2025"
+    "era": "推理革命与智能体 2024Q4–2025",
+    "source": "https://github.com/deepseek-ai/DeepSeek-R1",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "doubao15-2025",
@@ -6155,24 +6223,28 @@
   {
     "id": "cohere-command-a-2025",
     "date": "2025-03",
-    "name": "Cohere Command A (企业级 MoE)",
+    "name": "Cohere Command A",
     "company": "Cohere",
-    "country": "US",
-    "countryGroup": "US",
-    "license": "Proprietary / Enterprise",
-    "licenseType": "closed",
+    "country": "CA",
+    "countryGroup": "other",
+    "license": "Open Weights (CC-BY-NC-4.0 + AUP) / Enterprise API",
+    "licenseType": "open",
     "entryType": "model",
-    "category": "MoE",
-    "parameters": "111B（激活 23B）",
+    "category": "Dense LLM",
+    "parameters": "111B",
     "contextWindow": "256K",
-    "highlight": "企业级 RAG 与工具调用领军企业 Cohere 推出的首个主力稀疏 MoE，专为私有云跨语言多数据源精准检索与工作流编排设计。",
+    "highlight": "111B 文本研究权重模型，三层滑窗注意力间隔一层全局注意力，覆盖企业检索、工具编排与 23 种语言；权重许可限制非商业用途，并非稀疏 MoE。",
     "keyTech": [
       "Enterprise RAG",
-      "111B MoE 23B Active",
-      "Tool Orchestration"
+      "Sliding Window Attention",
+      "Global Attention",
+      "Tool Use"
     ],
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
-    "era": "前沿演进 2025"
+    "era": "前沿演进 2025",
+    "source": "https://huggingface.co/CohereLabs/c4ai-command-a-03-2025",
+    "releaseStage": "weights",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "gemini-robotics-2025",
@@ -6534,25 +6606,27 @@
   {
     "id": "xiaomi-mimo-2025",
     "date": "2025-04",
-    "name": "小米 MiMo (MiMo-7B / V2.5 Pro 全模态)",
+    "name": "小米 MiMo-7B",
     "company": "小米 (Xiaomi)",
     "country": "CN",
     "countryGroup": "CN",
-    "license": "Open Weights",
+    "license": "Open Weights (MIT)",
     "licenseType": "open",
     "entryType": "model",
-    "category": "Multimodal",
-    "parameters": "7B / 20B",
-    "contextWindow": "128K",
-    "highlight": "小米自研原生全模态大模型家族，从单文本演进至视觉语音端云协同，深度赋能 HyperOS 人车家全生态，主打极高推理性价比。",
+    "category": "Reasoning",
+    "parameters": "7B",
+    "contextWindow": "未公开",
+    "highlight": "小米首代开源 7B 语言推理模型，探索数学与代码任务中的强化推理训练；后续全模态 MiMo V2.5 不属于同一发布日期。",
     "keyTech": [
-      "Native Omni",
-      "HyperOS Integration",
-      "Edge-Cloud Synergy"
+      "Text Reasoning",
+      "Math and Coding",
+      "Reinforcement Learning"
     ],
-    "source": "https://mimo.xiaomi.com",
+    "source": "https://huggingface.co/XiaomiMiMo/MiMo-7B-Base",
     "docLink": "docs/07-us-cn-and-open-closed-matrix.md",
-    "era": "推理革命与智能体 2024Q4–2025"
+    "era": "推理革命与智能体 2024Q4–2025",
+    "releaseStage": "weights",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "midjourney-v7-2025",
@@ -6663,30 +6737,6 @@
     "source": "https://huggingface.co/moonshotai/Kimi-VL-A3B-Instruct",
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
     "era": "前沿演进 2025"
-  },
-  {
-    "id": "ai2-olmo3-2025",
-    "date": "2025-05",
-    "name": "Allen AI OLMo 3 / Olmo Hybrid",
-    "company": "Allen AI (AI2)",
-    "country": "US",
-    "countryGroup": "US",
-    "license": "Open Source (Apache 2.0)",
-    "licenseType": "open",
-    "entryType": "model",
-    "category": "Dense LLM",
-    "parameters": "7B / 70B",
-    "contextWindow": "128K",
-    "highlight": "全球唯一坚持全链路‘真开源’的学术大模型标杆，训练语料、清洗流程、模型代码、中间 Checkpoint 与权重 100% 完全开放，并推出 Olmo Hybrid 线性混合版。",
-    "keyTech": [
-      "100% Fully Open",
-      "Training Checkpoints",
-      "Dataset Transparency",
-      "Apache 2.0"
-    ],
-    "source": "https://allenai.org/olmo",
-    "docLink": "docs/07-us-cn-and-open-closed-matrix.md",
-    "era": "推理革命与智能体 2024Q4–2025"
   },
   {
     "id": "claude-code-2025",
@@ -6868,6 +6918,31 @@
     "era": "前沿演进 2025"
   },
   {
+    "id": "devstral-2025",
+    "date": "2025-05",
+    "name": "Mistral Devstral",
+    "company": "Mistral AI",
+    "country": "EU",
+    "countryGroup": "EU",
+    "license": "Open Weights (Apache 2.0)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "代码专精",
+    "parameters": "24B",
+    "contextWindow": "128K",
+    "highlight": "5 月发布的开放权重自主编码模型，专门处理代码仓库定位、工具交互、软件工程修改与检验，聚焦可执行的工程任务。",
+    "keyTech": [
+      "Agentic Coding",
+      "Repository Navigation",
+      "Tool Use"
+    ],
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "前沿演进 2025",
+    "source": "https://mistral.ai/news/devstral/",
+    "releaseStage": "weights",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
     "id": "apple-afm3-2025",
     "date": "2025-06",
     "name": "Apple Foundation Models 3 (AFM 3)",
@@ -7006,6 +7081,32 @@
     "source": "https://huggingface.co/MiniMaxAI/MiniMax-M1-80k",
     "docLink": "docs/05-moe-long-context-efficiency.md",
     "era": "前沿演进 2025"
+  },
+  {
+    "id": "magistral-2025",
+    "date": "2025-06",
+    "name": "Magistral Small / Medium",
+    "company": "Mistral AI",
+    "country": "EU",
+    "countryGroup": "EU",
+    "license": "Mixed: Small Apache 2.0 weights / Medium proprietary API",
+    "licenseType": "other",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "Small 24B / Medium 未公开",
+    "contextWindow": "40K",
+    "highlight": "6 月发布的推理模型家族，Small 提供 Apache 2.0 权重，Medium 通过商业 API；面向可追踪的多步骤逻辑、数学与领域推理。",
+    "keyTech": [
+      "Reasoning",
+      "Open Weights (Small)",
+      "Multi-step Reasoning"
+    ],
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "前沿演进 2025",
+    "source": "https://docs.mistral.ai/resources/release-note/2025-06-10-magistral-medium-and-small-release",
+    "releaseDate": "2025-06-10",
+    "releaseStage": "announced",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "glm45-2025",
@@ -7169,30 +7270,6 @@
     "era": "推理革命与智能体 2024Q4–2025"
   },
   {
-    "id": "gpt5-2025",
-    "date": "2025-08",
-    "name": "GPT-5",
-    "company": "OpenAI",
-    "country": "US",
-    "countryGroup": "US",
-    "license": "Proprietary / Closed API",
-    "licenseType": "closed",
-    "entryType": "model",
-    "category": "Reasoning",
-    "parameters": "未公开",
-    "contextWindow": "400K",
-    "highlight": "统一“快速/思考”路由的旗舰系统，把推理、工具调用与多模态整合进单一入口，标志闭源前沿从“单模型”走向“模型系统”。",
-    "keyTech": [
-      "Unified Router",
-      "Adaptive Thinking",
-      "400K API Context",
-      "Tool Use"
-    ],
-    "source": "https://en.wikipedia.org/wiki/GPT-5",
-    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
-    "era": "推理革命与智能体 2024Q4–2025"
-  },
-  {
     "id": "gptoss-2025",
     "date": "2025-08",
     "name": "GPT-OSS 120B / 20B",
@@ -7217,6 +7294,33 @@
     "era": "推理革命与智能体 2024Q4–2025"
   },
   {
+    "id": "gpt5-2025",
+    "date": "2025-08",
+    "name": "GPT-5",
+    "company": "OpenAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "未公开",
+    "contextWindow": "400K",
+    "highlight": "统一产品入口以实时路由器在快速模型与深度推理模型间分配任务；这是系统级融合，发布时尚未宣称完成单套神经网络整合。",
+    "keyTech": [
+      "Unified Router",
+      "Adaptive Thinking",
+      "400K API Context",
+      "Tool Use"
+    ],
+    "source": "https://openai.com/index/introducing-gpt-5/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "推理革命与智能体 2024Q4–2025",
+    "releaseDate": "2025-08-07",
+    "releaseStage": "api",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
     "id": "claude-sonnet45-2025",
     "date": "2025-09",
     "name": "Claude Sonnet 4.5",
@@ -7239,28 +7343,6 @@
     "source": "https://en.wikipedia.org/wiki/Claude_(AI)",
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
     "era": "推理革命与智能体 2024Q4–2025"
-  },
-  {
-    "id": "magistral-2025",
-    "date": "2025-09",
-    "name": "Mistral Magistral",
-    "company": "Mistral AI",
-    "country": "EU",
-    "countryGroup": "EU",
-    "license": "Commercial / API",
-    "licenseType": "closed",
-    "entryType": "model",
-    "category": "Reasoning",
-    "parameters": "未公开",
-    "contextWindow": "128K",
-    "highlight": "Mistral 专注深度慢思考与形式逻辑推理的专业版本，在欧洲法律合同审查与金融衍生品推导上表现抢眼。",
-    "keyTech": [
-      "Slow Reasoning",
-      "Formal Logic",
-      "European Regulatory Compliance"
-    ],
-    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
-    "era": "前沿演进 2025"
   },
   {
     "id": "qwen3-next-2025",
@@ -7404,6 +7486,84 @@
     "era": "前沿演进 2025"
   },
   {
+    "id": "claude-haiku45-2025",
+    "date": "2025-10",
+    "name": "Claude Haiku 4.5",
+    "company": "Anthropic",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Efficiency/Edge",
+    "parameters": "未公开",
+    "contextWindow": "未公开",
+    "highlight": "以更低成本与更短延迟覆盖编码、工具调用和实时智能体，强化 Claude 高中低三档产品结构。",
+    "keyTech": [
+      "Fast Reasoning",
+      "Agentic Coding",
+      "Low Latency"
+    ],
+    "source": "https://www.anthropic.com/news/claude-haiku-4-5",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "前沿演进 2025",
+    "releaseStage": "api",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "ibm-granite4-2025",
+    "date": "2025-10",
+    "name": "IBM Granite 4.0",
+    "company": "IBM",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Apache 2.0",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Efficiency/Edge",
+    "parameters": "32B-A9B / 7B-A1B / 3B",
+    "contextWindow": "未公开",
+    "highlight": "Mamba-2 与 Transformer 混合，部分型号加入 MoE；面向企业多会话长上下文与低成本 Agent，提供签名权重和治理透明度。",
+    "keyTech": [
+      "Mamba-2",
+      "Hybrid SSM",
+      "Enterprise Agent",
+      "MoE"
+    ],
+    "source": "https://www.ibm.com/new/announcements/ibm-granite-4-0-hyper-efficient-high-performance-hybrid-models",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "前沿演进 2025",
+    "releaseStage": "weights",
+    "releaseDate": "2025-10-02",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "ai2-olmo3-2025",
+    "date": "2025-11",
+    "name": "Olmo 3 (7B / 32B)",
+    "company": "Allen AI (AI2)",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Open Source (Apache 2.0)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Dense LLM",
+    "parameters": "7B / 32B",
+    "contextWindow": "未公开",
+    "highlight": "开放模型权重、训练数据、代码与中间检查点，有助于复现模型谱系的训练过程；2026 年混合架构 Olmo Hybrid 为独立后继研究。",
+    "keyTech": [
+      "Open Model Flow",
+      "Training Checkpoints",
+      "Dataset Transparency",
+      "Apache 2.0"
+    ],
+    "source": "https://allenai.org/blog/olmo3",
+    "docLink": "docs/07-us-cn-and-open-closed-matrix.md",
+    "era": "前沿演进 2025",
+    "releaseStage": "weights",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
     "id": "claude-opus45-2025",
     "date": "2025-11",
     "name": "Claude Opus 4.5",
@@ -7426,28 +7586,6 @@
     "source": "https://en.wikipedia.org/wiki/Claude_(AI)",
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
     "era": "推理革命与智能体 2024Q4–2025"
-  },
-  {
-    "id": "devstral-2025",
-    "date": "2025-11",
-    "name": "Mistral Devstral",
-    "company": "Mistral AI",
-    "country": "EU",
-    "countryGroup": "EU",
-    "license": "Commercial / API",
-    "licenseType": "closed",
-    "entryType": "model",
-    "category": "代码专精",
-    "parameters": "未公开",
-    "contextWindow": "256K",
-    "highlight": "Mistral 为欧洲开发者打造的自主编码 Agent 工作流引擎，针对端到端软件维护与 Git CI/CD 自动化深度强化。",
-    "keyTech": [
-      "Agentic Dev Workflow",
-      "European Developer Stack",
-      "CI/CD Automation"
-    ],
-    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
-    "era": "前沿演进 2025"
   },
   {
     "id": "gemini3-2025",
@@ -7761,6 +7899,59 @@
     "era": "前沿演进 2025"
   },
   {
+    "id": "mistral3-2025",
+    "date": "2025-12",
+    "name": "Mistral Large 3 / Ministral 3",
+    "company": "Mistral AI",
+    "country": "EU",
+    "countryGroup": "EU",
+    "license": "Apache 2.0",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "675B-A41B / 3B 8B 14B",
+    "contextWindow": "256K",
+    "highlight": "开放多模态旗舰 MoE 与端侧稠密系列同发，以统一的开放权重路线贯通云端和本地推理。",
+    "keyTech": [
+      "Sparse MoE",
+      "Multimodal",
+      "Edge Models"
+    ],
+    "source": "https://mistral.ai/news/mistral-3/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "前沿演进 2025",
+    "releaseStage": "weights",
+    "releaseDate": "2025-12-02",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "naver-seed-think32-2025",
+    "date": "2025-12",
+    "name": "HyperCLOVA X SEED Think 32B",
+    "company": "Naver (韩国)",
+    "country": "KR",
+    "countryGroup": "other",
+    "license": "Open Weights (HyperCLOVA X SEED Model License)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "32B",
+    "contextWindow": "128K",
+    "highlight": "12 月 29 日开放权重的韩语重点视觉语言模型，在共享语义空间融合文本与视觉输入，支持可选思考模式和长上下文，面向本地服务与工具调用。",
+    "keyTech": [
+      "Korean-centric",
+      "VLM",
+      "Thinking Mode",
+      "128K"
+    ],
+    "source": "https://huggingface.co/naver-hyperclovax/HyperCLOVAX-SEED-Think-32B",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "前沿演进 2025",
+    "releaseStage": "weights",
+    "releaseDate": "2025-12-29",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
     "id": "openclaw-2026",
     "date": "2026-01",
     "name": "OpenClaw (开源持久化自主智能体平台)",
@@ -7868,14 +8059,16 @@
     "category": "MoE",
     "parameters": "MoE (多档)",
     "contextWindow": "128K+",
-    "highlight": "四版齐发(Pro/Lite/Mini/Code)，数学推理达 IMO 金牌水平，同步推出 Seedream 5.0 文生图与 Seedance 2.0 视频生成。",
+    "highlight": "2026 年 2 月发布 Seed 2.0 模型矩阵，强调多模态理解、分档部署及复杂任务执行；与创作类图像、视频模型一道形成多场景模型体系。",
     "keyTech": [
       "IMO Gold Level Math",
       "Four Variants",
       "Seedream 5.0",
       "Seedance 2.0"
     ],
-    "era": "超级模型与具身 2026"
+    "era": "超级模型与具身 2026",
+    "source": "https://seed.bytedance.com/en/blog/seed-2-0-official-launch",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "glm5-2026",
@@ -7990,7 +8183,9 @@
       "Code Review",
       "Enterprise Workhorse"
     ],
-    "era": "超级模型与具身 2026"
+    "era": "超级模型与具身 2026",
+    "source": "https://www.anthropic.com/news/claude-sonnet-4-6",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "gpt53-codex-2026",
@@ -8087,6 +8282,58 @@
     "source": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5",
     "docLink": "docs/07-us-cn-and-open-closed-matrix.md",
     "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "glm-ocr-2026",
+    "date": "2026-02",
+    "name": "GLM-OCR",
+    "company": "智谱 AI / 清华大学",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "0.9B",
+    "contextWindow": "图像/文档",
+    "highlight": "2 月 3 日上线图文解析模型，将 CogViT 与语言解码器连接，对手写体、表格、印章、竖排等文档场景提供专用解析能力。",
+    "keyTech": [
+      "Document Understanding",
+      "Vision Encoder",
+      "OCR"
+    ],
+    "source": "https://huggingface.co/zai-org/GLM-OCR",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "api",
+    "releaseDate": "2026-02-03",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "seedance-2026",
+    "date": "2026-02",
+    "name": "Seedance 2.0 (豆包视频生成旗舰)",
+    "company": "字节跳动 / 火山引擎",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Proprietary / API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "文生视频",
+    "parameters": "未公开",
+    "contextWindow": "多镜头分镜",
+    "highlight": "针对短视频创作者与专业影视打造的端到端超高帧率视频模型，结合剪映生态实现多镜头镜头语言连贯与音效协同。",
+    "keyTech": [
+      "CapCut/Jianying Ecosystem",
+      "Multi-shot Coherence",
+      "Cinematic Motion"
+    ],
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "source": "https://seed.bytedance.com/en/blog/seedance-2-0-official-launch",
+    "releaseDate": "2026-02-12",
+    "releaseStage": "api",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "amazon-nova25-sonic-2026",
@@ -8204,28 +8451,6 @@
     "era": "超级模型与具身 2026"
   },
   {
-    "id": "seedance-2026",
-    "date": "2026-03",
-    "name": "Seedance 2.0 (豆包视频生成旗舰)",
-    "company": "字节跳动 / 火山引擎",
-    "country": "CN",
-    "countryGroup": "CN",
-    "license": "Proprietary / API",
-    "licenseType": "closed",
-    "entryType": "model",
-    "category": "文生视频",
-    "parameters": "未公开",
-    "contextWindow": "多镜头分镜",
-    "highlight": "针对短视频创作者与专业影视打造的端到端超高帧率视频模型，结合剪映生态实现多镜头镜头语言连贯与音效协同。",
-    "keyTech": [
-      "CapCut/Jianying Ecosystem",
-      "Multi-shot Coherence",
-      "Cinematic Motion"
-    ],
-    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
-    "era": "超级模型与具身 2026"
-  },
-  {
     "id": "gpt54-2026",
     "date": "2026-03",
     "name": "GPT-5.4 (Thinking / Pro / mini / nano)",
@@ -8274,6 +8499,84 @@
     "era": "超级模型与具身 2026"
   },
   {
+    "id": "gemini31-flash-lite-2026",
+    "date": "2026-03",
+    "name": "Gemini 3.1 Flash-Lite",
+    "company": "Google DeepMind",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary API Preview",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Efficiency/Edge",
+    "parameters": "未公开",
+    "contextWindow": "未公开",
+    "highlight": "面向大规模高频请求的低价低延迟 Gemini，首发预览并支持可控思考，将思考预算与成本约束结合。",
+    "keyTech": [
+      "Low Latency",
+      "Thinking Levels",
+      "Cost Efficiency"
+    ],
+    "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-lite/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "preview",
+    "releaseDate": "2026-03-03",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "olmo-hybrid-2026",
+    "date": "2026-03",
+    "name": "Olmo Hybrid 7B",
+    "company": "Allen AI (AI2)",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Open Weights (Apache 2.0)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Dense LLM",
+    "parameters": "7B",
+    "contextWindow": "未公开",
+    "highlight": "混合 Transformer 注意力和线性循环层，与等规模 Olmo 3 对照研究混合架构的表达能力、训练数据效率与长序列成本；同步发布完整研究材料。",
+    "keyTech": [
+      "Hybrid Attention",
+      "Linear RNN",
+      "Open Training Data"
+    ],
+    "source": "https://allenai.org/blog/olmohybrid",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-03-05",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "glm5-turbo-2026",
+    "date": "2026-03",
+    "name": "GLM-5-Turbo",
+    "company": "智谱 AI / 清华大学",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Proprietary / API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Agent / 工具生态",
+    "parameters": "未公开",
+    "contextWindow": "未公开",
+    "highlight": "3 月 15 日上线面向 OpenClaw 的增强基座，在多步任务中强化外部工具与技能调用、任务分解、跨智能体协同和持续执行。",
+    "keyTech": [
+      "Tool Calling",
+      "Multi-Agent",
+      "Long-horizon Planning"
+    ],
+    "source": "https://docs.bigmodel.cn/cn/update/new-releases",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "api",
+    "releaseDate": "2026-03-15",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
     "id": "deepseek-harness-2026",
     "date": "2026-04",
     "name": "DeepSeek Harness / dsh (开源模块化智能体运行时)",
@@ -8318,53 +8621,6 @@
       "Native Multimodal"
     ],
     "source": "https://en.wikipedia.org/wiki/DeepSeek",
-    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
-    "era": "超级模型与具身 2026"
-  },
-  {
-    "id": "minimax-m3-2026",
-    "date": "2026-04",
-    "name": "MiniMax M3 / M3.1-Flash",
-    "company": "MiniMax (稀宇科技)",
-    "country": "CN",
-    "countryGroup": "CN",
-    "license": "Open Weights",
-    "licenseType": "open",
-    "entryType": "model",
-    "category": "MoE",
-    "parameters": "428B（激活 23B）",
-    "contextWindow": "512K",
-    "highlight": "428B 总参数、23B 激活的多模态 MoE 开放权重模型，专长于 Agent 自主规划、长程代码工程与网络安全漏洞分析。",
-    "keyTech": [
-      "428B MoE",
-      "23B Active",
-      "Multimodal Agent",
-      "Cyber Defense"
-    ],
-    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
-    "era": "超级模型与具身 2026"
-  },
-  {
-    "id": "muse-spark-2026",
-    "date": "2026-04",
-    "name": "Muse Spark",
-    "company": "Meta AI",
-    "country": "US",
-    "countryGroup": "US",
-    "license": "Proprietary / Closed API",
-    "licenseType": "closed",
-    "entryType": "model",
-    "category": "Multimodal",
-    "parameters": "未公开",
-    "contextWindow": "1M",
-    "highlight": "Meta 重组超级智能实验室后的 Llama 继任者：原生多模态、百万上下文与编码智能体，标志 Meta 从开放权重转向闭源前沿竞赛。内部代号 Avocado——2026 年上半年多家媒体报道其从“Llama 5 继任者”转向闭源商业线。",
-    "keyTech": [
-      "Meta Superintelligence Labs",
-      "1M Context",
-      "Multimodal",
-      "Muse Code"
-    ],
-    "source": "https://en.wikipedia.org/wiki/Muse_Spark",
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
     "era": "超级模型与具身 2026"
   },
@@ -8436,7 +8692,9 @@
       "Long-horizon Autonomy",
       "ASL-3 Compliance"
     ],
-    "era": "超级模型与具身 2026"
+    "era": "超级模型与具身 2026",
+    "source": "https://www.anthropic.com/news/claude-opus-4-7",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "gpt55-2026",
@@ -8511,6 +8769,163 @@
     "era": "超级模型与具身 2026"
   },
   {
+    "id": "mimo25-2026",
+    "date": "2026-04",
+    "name": "MiMo-V2.5 / Pro",
+    "company": "小米 (Xiaomi)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "310B-A15B / 1.02T-A42B",
+    "contextWindow": "1M",
+    "highlight": "MiMo 的 2026 年全模态 Agent 世代，将多模态感知与长程行动统一；大模型版本与较小版本分别覆盖复杂规划与效率部署。",
+    "keyTech": [
+      "Native Omni",
+      "Agentic Workflow",
+      "Long Context"
+    ],
+    "source": "https://huggingface.co/XiaomiMiMo/MiMo-V2.5-Pro",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "glm5v-turbo-2026",
+    "date": "2026-04",
+    "name": "GLM-5V-Turbo",
+    "company": "智谱 AI / 清华大学",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Proprietary / API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "未公开",
+    "contextWindow": "未公开",
+    "highlight": "4 月 2 日上线多模态 Coding 基座，强化细粒度视觉和空间理解，扩展截图、标注和网页读取等工具，面向需要感知界面再执行任务的 GUI Agent。",
+    "keyTech": [
+      "Vision Coding",
+      "GUI Agent",
+      "Spatial Understanding"
+    ],
+    "source": "https://docs.bigmodel.cn/cn/update/new-releases",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "api",
+    "releaseDate": "2026-04-02",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "glm51-2026",
+    "date": "2026-04",
+    "name": "GLM-5.1",
+    "company": "智谱 AI / 清华大学",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "未公开",
+    "contextWindow": "未公开",
+    "highlight": "4 月 7 日上线长程 Agent 旗舰，采用多轮监督微调与强化学习，强调自主规划、持续执行、问题修订和工具调用，厂商展示一次任务连续工作长达八小时。",
+    "keyTech": [
+      "Long Horizon",
+      "Agent Planning",
+      "Multi-turn RL"
+    ],
+    "source": "https://huggingface.co/zai-org/GLM-5.1",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "api",
+    "releaseDate": "2026-04-07",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "muse-spark-2026",
+    "date": "2026-04",
+    "name": "Muse Spark",
+    "company": "Meta AI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / API private preview at launch",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "未公开",
+    "contextWindow": "未公开",
+    "highlight": "4 月 8 日 Meta Superintelligence Labs 公布 Muse 系列首款原生多模态推理模型，提供工具调用、视觉推理与多智能体编排；先服务 Meta AI，API 为私有预览。",
+    "keyTech": [
+      "Meta Superintelligence Labs",
+      "1M Context",
+      "Multimodal",
+      "Muse Code"
+    ],
+    "source": "https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseDate": "2026-04-08",
+    "releaseStage": "preview",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "exaone45-2026",
+    "date": "2026-04",
+    "name": "EXAONE 4.5 33B",
+    "company": "LG AI Research (韩国)",
+    "country": "KR",
+    "countryGroup": "other",
+    "license": "Open Weights (EXAONE License 1.2 - NC)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "33B",
+    "contextWindow": "256K",
+    "highlight": "4 月 9 日发布 LG 首个公开权重视觉语言模型，面向文档理解、韩语场景与工业智能，支持长上下文与工具调用；非商业授权不等于 Apache。",
+    "keyTech": [
+      "Vision-Language",
+      "Document Understanding",
+      "Korean",
+      "Industrial AI"
+    ],
+    "source": "https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-04-09",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "ibm-granite41-2026",
+    "date": "2026-04",
+    "name": "Granite 4.1",
+    "company": "IBM",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Apache 2.0",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Dense LLM",
+    "parameters": "3B/8B/30B",
+    "contextWindow": "最高512K",
+    "highlight": "回归结构简单的稠密解码器，主打可预测时延和工具调用；同期配套视觉、语音、向量和 Guardian 安全模型。",
+    "keyTech": [
+      "Dense Decoder",
+      "Enterprise Agent",
+      "Tool Calling"
+    ],
+    "source": "https://research.ibm.com/blog/granite-4-1-ai-foundation-models",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-04-29",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
     "id": "chinese-embodied-2026",
     "date": "2026-05",
     "name": "中国具身智能先锋矩阵 (智元 GO-2 / 自变量 WALL-A)",
@@ -8576,7 +8991,9 @@
       "Pre-5.0 Capstone",
       "1M Context"
     ],
-    "era": "超级模型与具身 2026"
+    "era": "超级模型与具身 2026",
+    "source": "https://www.anthropic.com/news/claude-opus-4-8",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "gemini35-flash-2026",
@@ -8627,9 +9044,60 @@
     "era": "超级模型与具身 2026"
   },
   {
+    "id": "cohere-command-a-plus-2026",
+    "date": "2026-05",
+    "name": "Command A+",
+    "company": "Cohere",
+    "country": "CA",
+    "countryGroup": "other",
+    "license": "Apache 2.0",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "218B-A25B",
+    "contextWindow": "128K",
+    "highlight": "整合视觉、推理、多语种与企业 Agent，支持私有化部署，以开放权重服务主权 AI。",
+    "keyTech": [
+      "Sovereign AI",
+      "Multimodal MoE",
+      "Private Deployment"
+    ],
+    "source": "https://huggingface.co/CohereLabs/command-a-plus-05-2026-fp8",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "step37-flash-2026",
+    "date": "2026-05",
+    "name": "Step-3.7-Flash",
+    "company": "阶跃星辰 (StepFun)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (Apache 2.0)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "198B（激活约11B）",
+    "contextWindow": "256K",
+    "highlight": "5 月 API 上线、6 月权重开放，面向高频生产智能体的视觉语言稀疏 MoE，将 196B 语言基座与 1.8B 视觉编码器结合，支持可选推理强度，适合文档解析、搜索验证与并行代码任务。",
+    "keyTech": [
+      "Sparse MoE",
+      "Vision Encoder",
+      "Reasoning Effort"
+    ],
+    "source": "https://huggingface.co/stepfun-ai/Step-3.7-Flash",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "api",
+    "releaseDate": "2026-05-25",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
     "id": "doubao21-2026",
     "date": "2026-06",
-    "name": "豆包 2.1 Pro (Coding/Agent 质变)",
+    "name": "豆包 2.1 Pro",
     "company": "字节跳动 / 火山引擎",
     "country": "CN",
     "countryGroup": "CN",
@@ -8639,13 +9107,15 @@
     "category": "Reasoning",
     "parameters": "未公开",
     "contextWindow": "256K",
-    "highlight": "火山引擎 FORCE 大会发布，Coding/Agent/多模态跨越生产质变点。日均 Token 突破 180 兆，中国 MaaS 市场份额第一。",
+    "highlight": "火山引擎发布的 Seed 2.1 旗舰，面向长任务可靠执行、多步骤编程、原生多模态与工具调用，不以单次答题成绩代替生产任务效果。",
     "keyTech": [
-      "Production Quality Threshold",
-      "180T Daily Tokens",
-      "MaaS Market Leader"
+      "Agentic Coding",
+      "Multimodal Tasks",
+      "Long-horizon Execution"
     ],
-    "era": "超级模型与具身 2026"
+    "era": "超级模型与具身 2026",
+    "source": "https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "sensenova-u1-2026",
@@ -8715,6 +9185,85 @@
     "source": "https://huggingface.co/zai-org/GLM-5.2",
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
     "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "mai-thinking1-2026",
+    "date": "2026-06",
+    "name": "MAI Thinking 1",
+    "company": "Microsoft AI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Microsoft Foundry Public Preview",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "1T-A35B",
+    "contextWindow": "256K",
+    "highlight": "Microsoft AI 自研 MoE 推理主力，采用从数据、模型、训练基础设施到产品反馈的持续优化路线；6 月公布、8 月开放 Foundry 公测。",
+    "keyTech": [
+      "MoE",
+      "Hill-Climbing",
+      "Agentic Coding"
+    ],
+    "source": "https://microsoft.ai/news/introducing-mai-thinking-1/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "announced",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "minimax-m3-2026",
+    "date": "2026-06",
+    "name": "MiniMax M3",
+    "company": "MiniMax (稀宇科技)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (MiniMax Community License)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "约428B（激活约23B）",
+    "contextWindow": "1M",
+    "highlight": "6 月 1 日正式发布，原生文本、图像、视频多模态；MiniMax Sparse Attention（MSA）面向百万上下文效率，支持多档推理以及长程代码和协作任务。",
+    "keyTech": [
+      "MSA",
+      "Native Multimodality",
+      "Agentic Coding",
+      "1M Context"
+    ],
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
+    "releaseDate": "2026-06-01",
+    "releaseStage": "weights",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "openpangu2-flash-2026",
+    "date": "2026-06",
+    "name": "openPangu-2.0-Flash",
+    "company": "华为 (Huawei)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (OPENPANGU MODEL LICENSE 2.0)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "92B（激活6B）",
+    "contextWindow": "512K",
+    "highlight": "6 月 30 日公布开放权重，基于昇腾 NPU 训练，在 MLA 上叠加稀疏全局与滑窗局部注意力、四路 mHC 和 MTP，重点验证国产计算平台的模型训推路径。",
+    "keyTech": [
+      "Ascend NPU",
+      "DSA/SWA",
+      "mHC",
+      "MTP"
+    ],
+    "source": "https://www.huawei.com/cn/news/2026/6/open-pangu-flash-model",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-06-30",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "claude-opus5-2026",
@@ -8907,6 +9456,86 @@
     "era": "超级模型与具身 2026"
   },
   {
+    "id": "qwen37-embedding-2026",
+    "date": "2026-07",
+    "name": "Qwen3.7 Text Embedding",
+    "company": "阿里巴巴 (Alibaba)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Proprietary / API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Embedding / 检索",
+    "parameters": "未公开",
+    "contextWindow": "128K",
+    "highlight": "7 月 15 日北京地域首上架的多语言文本向量模型，支持 256–2560 维向量调整与检索、聚类、分类；12 月 31 日扩展美国、德国、日本和香港部署而非新模型。",
+    "keyTech": [
+      "Multilingual Embedding",
+      "Flexible Dimensions",
+      "Semantic Retrieval"
+    ],
+    "source": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "api",
+    "releaseDate": "2026-07-15",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "openpangu2-pro-2026",
+    "date": "2026-07",
+    "name": "openPangu-2.0-Pro",
+    "company": "华为 (Huawei)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (OPENPANGU MODEL LICENSE 2.0)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "505B（激活18B）",
+    "contextWindow": "512K",
+    "highlight": "7 月 31 日正式开放权重及技术报告，505B 规模采用昇腾原生训练与 DSA/SWA 分层混合注意力，随后 9 月开放预训练、SFT 和后训练 RL 代码。",
+    "keyTech": [
+      "Ascend NPU",
+      "Hybrid Attention",
+      "MoE",
+      "Training Stack"
+    ],
+    "source": "https://www.huawei.com/cn/news/2026/7/openpangu",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-07-31",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "k-exaone20-2026",
+    "date": "2026-07",
+    "name": "K-EXAONE 2.0",
+    "company": "LG AI Research (韩国)",
+    "country": "KR",
+    "countryGroup": "other",
+    "license": "Open Weights (Apache 2.0)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "750B（激活37B）",
+    "contextWindow": "256K",
+    "highlight": "7 月 31 日发布，通过前代模型扩展深度和宽度继续预训练，采用全局与滑窗混合注意力及 MTP/DSpark 推测解码，覆盖十种语言。",
+    "keyTech": [
+      "Upcycling",
+      "Hybrid Attention",
+      "MTP/DSpark",
+      "Multilingual"
+    ],
+    "source": "https://github.com/LG-AI-EXAONE/K-EXAONE-2.0",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-07-31",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
     "id": "glm53-2026",
     "date": "2026-08",
     "name": "GLM-5.3",
@@ -9050,6 +9679,85 @@
     "source": "https://docs.x.ai/",
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
     "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "mai-code11-flash-2026",
+    "date": "2026-08",
+    "name": "MAI Code 1.1 Flash",
+    "company": "Microsoft AI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary (Copilot)",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "代码专精",
+    "parameters": "未公开",
+    "contextWindow": "256K",
+    "highlight": "通过 GitHub Copilot 强化环境改善代码质量、生成效率和成本，3-bit 端侧方案支持本地与云端分工。",
+    "keyTech": [
+      "Agentic Coding",
+      "3-bit Quantization",
+      "Local Inference"
+    ],
+    "source": "https://microsoft.ai/news/mai-code-1-1-flash-br-better-faster-at-a-quarter-of-the-cost/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "api",
+    "releaseDate": "2026-08-11",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "ibm-granite42-2026",
+    "date": "2026-08",
+    "name": "Granite 4.2",
+    "company": "IBM",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Apache 2.0",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "3B/8B/30B",
+    "contextWindow": "未公开",
+    "highlight": "为企业 Agent 引入原生推理、多阶段 RL 与投机解码，在轻量稠密模型中整合规划、工具调用与编码能力。",
+    "keyTech": [
+      "Agentic RL",
+      "Native Reasoning",
+      "Speculative Decoding"
+    ],
+    "source": "https://research.ibm.com/blog/introducing-granite-4-2",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-08-25",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "glm53-flash-2026",
+    "date": "2026-08",
+    "name": "GLM-5.3-Flash",
+    "company": "智谱 AI / 清华大学",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "320B（激活18B）",
+    "contextWindow": "1M",
+    "highlight": "8 月 26 日上线的 原生多模态 Flash 版本，引入线性与稀疏混合注意力，面向长上下文计算与缓存成本优化，重点覆盖代码、浏览器与图形界面协同任务。",
+    "keyTech": [
+      "Hybrid Attention",
+      "Native Vision",
+      "Agentic Coding",
+      "Low-cost Serving"
+    ],
+    "source": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "api",
+    "releaseDate": "2026-08-26",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "claude-opus55-2026",
@@ -9266,6 +9974,33 @@
     "source": "https://blog.google/technology/ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
     "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "mimo26-2026",
+    "date": "2026-09",
+    "name": "MiMo-V2.6-Pro / Flash RL",
+    "company": "小米 (Xiaomi)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "1.02T-A42B / 309B-A15B",
+    "contextWindow": "1M",
+    "highlight": "9 月 22 日推出的全模态智能体系列，以异步大批量 GRPO、环境扩展与多前缀多教师蒸馏推动长程工具调用，在统一文本、图像、视频、音频架构上进行强化学习。",
+    "keyTech": [
+      "Omnimodal",
+      "Async GRPO",
+      "Multi-Prefix Distillation",
+      "Long Horizon"
+    ],
+    "source": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-09-22",
+    "sourceCheckedAt": "2027-01-01"
   },
   {
     "id": "claude-haiku55-2026",
@@ -9505,6 +10240,137 @@
     "era": "超级模型与具身 2026"
   },
   {
+    "id": "step5-preview-2026",
+    "date": "2026-10",
+    "name": "Step-5-Preview",
+    "company": "阶跃星辰 (StepFun)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (StepFun Model License 1.0)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "约600B（激活27B）",
+    "contextWindow": "1M",
+    "highlight": "10 月公布的开放权重旗舰预览版，融合稀疏注意力和多模态长程工作流，定位专业知识工作、软件工程与财务分析，而非只追求问答榜单。",
+    "keyTech": [
+      "Sparse Attention",
+      "Multimodal",
+      "Long-horizon Agent"
+    ],
+    "source": "https://huggingface.co/stepfun-ai/Step-5-Preview",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "preview",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "muse-spark-open-2026",
+    "date": "2026-10",
+    "name": "Muse Spark Open",
+    "company": "Meta AI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Open Weights (Muse Model License)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "816B-A42B",
+    "contextWindow": "1M",
+    "highlight": "10 月 15 日发布开放权重版，从 8 月 Muse Spark 衍生并独立安全后训练。前沿商业 API 与可下载大模型并存，许可并非 Apache 2.0。",
+    "keyTech": [
+      "Sparse MoE",
+      "Open Weights",
+      "Safety Post-training",
+      "1M Context"
+    ],
+    "source": "https://dev.meta.ai/resources/blog/build-with-muse-spark-open",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-10-15",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "minimax-m31-flash-2026",
+    "date": "2026-10",
+    "name": "MiniMax M3.1 Flash",
+    "company": "MiniMax (稀宇科技)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (MiniMax Community License)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "427B（HF 张量计数）",
+    "contextWindow": "1M",
+    "highlight": "10 月 19 日先公开 API；截至本次核查已提供 MiniMax 社区许可权重，保留 M3 的 MoE 并以更激进稀疏化和量化感知训练优化长程 Agent 推理。",
+    "keyTech": [
+      "Sparse Inference",
+      "Quantization-Aware Training",
+      "Agentic Coding"
+    ],
+    "source": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "api",
+    "releaseDate": "2026-10-19",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "kimi-k31-pro-2026",
+    "date": "2026-10",
+    "name": "Kimi K3.1 Pro",
+    "company": "月之暗面 (Moonshot AI)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "2.8T MoE",
+    "contextWindow": "1M",
+    "highlight": "10 月 24 日公布的 K3 系列升级版，11 月在 Hugging Face 开放权重并支持生产级推理框架；重点是长上下文多模态与长程代码任务。",
+    "keyTech": [
+      "2.8T MoE",
+      "1M Context",
+      "Open Weights",
+      "Day-Zero vLLM"
+    ],
+    "source": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseDate": "2026-10-24",
+    "releaseStage": "announced",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "liquid-lfm3-2026",
+    "date": "2026-10",
+    "name": "LFM3",
+    "company": "Liquid AI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Open Weights (Liquid AI License, revenue limits)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Efficiency/Edge",
+    "parameters": "1.7B text / 2B-class",
+    "contextWindow": "256K text",
+    "highlight": "从共享 1.7B 主干扩展文本、视觉、语音、全模态及决策六个模型，三混合架构强调边缘设备长期上下文和按任务择专长。",
+    "keyTech": [
+      "Tri-Hybrid Architecture",
+      "Edge",
+      "Specialized Models"
+    ],
+    "source": "https://www.liquid.ai/blog/lfm3",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-10-27",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
     "id": "claude-fable-mythos-52-2026",
     "date": "2026-11",
     "name": "Claude Fable 5.2 / Mythos 5.2",
@@ -9697,30 +10563,6 @@
     "era": "超级模型与具身 2026"
   },
   {
-    "id": "kimi-k31-pro-2026",
-    "date": "2026-11",
-    "name": "Kimi K3.1 Pro",
-    "company": "月之暗面 (Moonshot AI)",
-    "country": "CN",
-    "countryGroup": "CN",
-    "license": "Open Weights",
-    "licenseType": "open",
-    "entryType": "model",
-    "category": "MoE",
-    "parameters": "2.8T MoE",
-    "contextWindow": "1M",
-    "highlight": "月之暗面于 2026 年 11 月 4 日在 Hugging Face 全量开源的 K3 系列升级版（2.8T MoE / 1M 上下文），联合 vLLM/Inferact 实现 Day-Zero 生产级推理部署。",
-    "keyTech": [
-      "2.8T MoE",
-      "1M Context",
-      "Open Weights",
-      "Day-Zero vLLM"
-    ],
-    "source": "https://huggingface.co/moonshotai",
-    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
-    "era": "超级模型与具身 2026"
-  },
-  {
     "id": "gemini-omni-12-flash-2026",
     "date": "2026-11",
     "name": "Gemini Omni 1.2 Flash",
@@ -9886,30 +10728,6 @@
     ],
     "source": "https://hunyuan.tencent.com/",
     "docLink": "docs/07-us-cn-and-open-closed-matrix.md",
-    "era": "超级模型与具身 2026"
-  },
-  {
-    "id": "glm54-2026",
-    "date": "2026-11",
-    "name": "GLM-5.4 (Loop Transformer)",
-    "company": "智谱 AI / 清华大学",
-    "country": "CN",
-    "countryGroup": "CN",
-    "license": "Proprietary / API (Open Weights Planned)",
-    "licenseType": "closed",
-    "entryType": "model",
-    "category": "Reasoning",
-    "parameters": "~750B Loop Transformer",
-    "contextWindow": "未公开",
-    "highlight": "智谱 AI 于 2026 年 11 月 23 日发布的新一代旗舰，采用权重共享循环层迭代架构（Loop Transformer），以约 750B 基座实现媲美 2T–3T 模型的通用编程与深度推理。",
-    "keyTech": [
-      "Loop Transformer",
-      "Weight-Shared Iteration",
-      "Generalized Coding",
-      "750B Base"
-    ],
-    "source": "https://z.ai/",
-    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
     "era": "超级模型与具身 2026"
   },
   {
@@ -10084,6 +10902,33 @@
     "era": "超级模型与具身 2026"
   },
   {
+    "id": "glm54-2026",
+    "date": "2026-11",
+    "name": "GLM-5.4 (Loop Transformer)",
+    "company": "智谱 AI / 清华大学",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (GLM-5.4 Custom License)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "754B",
+    "contextWindow": "1M",
+    "highlight": "11 月 23 日发布，12 月 2 日 API 上线，12 月 23 日开放权重；共享权重循环层增加计算深度，支持原生视觉编程，许可另有大规模商业模型服务条件。",
+    "keyTech": [
+      "Loop Transformer",
+      "Weight-Shared Iteration",
+      "Generalized Coding",
+      "754B Base"
+    ],
+    "source": "https://huggingface.co/zai-org/GLM-5.4",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseDate": "2026-11-23",
+    "releaseStage": "announced",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
     "id": "amazon-ergo-2026",
     "date": "2026-12",
     "name": "Amazon Ergo",
@@ -10249,31 +11094,6 @@
       "Apache 2.0"
     ],
     "source": "https://huggingface.co/",
-    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
-    "era": "超级模型与具身 2026"
-  },
-  {
-    "id": "qwen4-35b-a3b-2026",
-    "date": "2026-12",
-    "name": "Qwen4-35B-A3B",
-    "company": "阿里巴巴 (Alibaba)",
-    "country": "CN",
-    "countryGroup": "CN",
-    "license": "Open Weights (Apache 2.0)",
-    "licenseType": "open",
-    "entryType": "model",
-    "category": "MoE",
-    "parameters": "35B 核心 MoE（激活仅 3B + 20B N-gram 嵌入）",
-    "contextWindow": "1M",
-    "highlight": "阿里巴巴于 2026 年 12 月 4 日发布的 Qwen4 世代首个开源权重模型（Apache 2.0），仅激活 3B 参数即实现原生文本/图像/视频三模态与 1M 上下文，支持四档思考强度调节与消费级单卡部署。",
-    "keyTech": [
-      "35B-A3B MoE",
-      "20B N-gram Embedding",
-      "1M Context",
-      "Apache 2.0",
-      "MTP Head"
-    ],
-    "source": "https://huggingface.co/Qwen",
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
     "era": "超级模型与具身 2026"
   },
@@ -10697,17 +11517,19 @@
     "entryType": "model",
     "category": "文生视频",
     "parameters": "未公开",
-    "contextWindow": "45 秒长镜头 / 70 模态参考",
-    "highlight": "字节跳动于 2026 年 12 月 16 日火山引擎 FORCE 大会发布的新一代视频模型（旗舰版原生 4K / Flash 1080P），单次生成时长提升至 45 秒并支持 70 项图文音视频多模态参考。",
+    "contextWindow": "单次最长30秒",
+    "highlight": "12 月发布旗舰与 Flash 版本；火山方舟 API 指南明确单次最长 30 秒、支持全模态参考及视频编辑/延长，旗舰版本提供 4K 输出。此前的 45 秒说法未获该指南支持。",
     "keyTech": [
-      "45s Long Shot",
-      "70 Multimodal Refs",
+      "30s Generation",
+      "Multimodal References",
       "Native 4K",
-      "Character Consistency"
+      "Video Editing"
     ],
-    "source": "https://www.volcengine.com",
+    "source": "https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6?lang=zh&redirect=1",
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
-    "era": "超级模型与具身 2026"
+    "era": "超级模型与具身 2026",
+    "sourceCheckedAt": "2027-01-01",
+    "releaseStage": "announced"
   },
   {
     "id": "openai-skydive-2026",
@@ -11068,5 +11890,877 @@
     "source": "https://www.anthropic.com/news/updating-claude-s-constitution",
     "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
     "era": "超级模型与具身 2026"
+  },
+  {
+    "id": "ling32-flash-air-2026",
+    "date": "2026-12",
+    "name": "Ling-3.2-Flash / Air",
+    "company": "蚂蚁集团 (Ant Group)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "560B-A25B / 124B-A5.5B",
+    "contextWindow": "1M",
+    "highlight": "12 月推出两个规模的原生多模态混合线性 MoE，Flash 以 7:1 的 KDA/门控 MLA 比例处理长文本、图像和视频；聚焦专业文档、工程与工作流自动化。",
+    "keyTech": [
+      "Hybrid-linear MoE",
+      "KDA",
+      "Gated MLA",
+      "Professional Documents"
+    ],
+    "source": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "step5-2026",
+    "date": "2026-12",
+    "name": "Step 5",
+    "company": "阶跃星辰 (StepFun)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Proprietary / API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "未公开",
+    "contextWindow": "1M",
+    "highlight": "12 月正式版 API 已上线并替换订阅渠道的预览版，支持文本、图像、视频及多档推理强度，重点优化复杂工程、知识工作和互动应用的单位任务成本。",
+    "keyTech": [
+      "Agentic Workflow",
+      "Multimodal",
+      "Reasoning Effort"
+    ],
+    "source": "https://platform.stepfun.ai/docs/en/guides/models/step-5",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "api",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "xing41-flash-2026",
+    "date": "2026-12",
+    "name": "Xing4.1-Flash",
+    "company": "中国电信 (China Telecom)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (Apache 2.0)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "285B（激活17B）",
+    "contextWindow": "1M",
+    "highlight": "12 月末公开权重，厂商卡报告使用 8192 张昇腾 910C 与 MindSpore 训练，针对芯片软硬件协同设计 MLA、DSA 与 IndexShare，面向长程编码智能体。",
+    "keyTech": [
+      "Ascend 910C",
+      "MindSpore",
+      "MLA/DSA/IndexShare",
+      "Agentic Coding"
+    ],
+    "source": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "llada3air-preview-2026",
+    "date": "2026-12",
+    "name": "LLaDA3.0-Air-Preview",
+    "company": "蚂蚁集团 (Ant Group)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "125B（基座激活约5.5B）",
+    "contextWindow": "1M",
+    "highlight": "12 月末开放权重的视觉语言预览模型，以 Ling-3.2-Air 为底座联合训练自回归预测与块掩码重建，通过块扩散并行草拟与一次自回归校验尝试兼顾速度和可靠性。",
+    "keyTech": [
+      "Block Diffusion",
+      "Autoregressive Verification",
+      "BiKDA",
+      "Self-Spec"
+    ],
+    "source": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "preview",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "mai-transcribe25-2026",
+    "date": "2026-12",
+    "name": "MAI Transcribe 2.5",
+    "company": "Microsoft AI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Preview API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "语音 / 音频",
+    "parameters": "未公开",
+    "contextWindow": "N/A",
+    "highlight": "覆盖 65 种语言的语音识别与说话人分离模型，面向会议记录、字幕以及低成本实时语音应用。",
+    "keyTech": [
+      "Speech-to-Text",
+      "Diarization",
+      "65 Languages"
+    ],
+    "source": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "preview",
+    "releaseDate": "2026-12-03",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "qwen4-35b-a3b-2026",
+    "date": "2026-12",
+    "name": "Qwen4-35B-A3B",
+    "company": "阿里巴巴 (Alibaba)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (Apache 2.0)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "35B 核心 MoE（激活 3B）+ 20B N-gram 嵌入 + 2B MTP",
+    "contextWindow": "1M",
+    "highlight": "12 月 4 日发布 Apache 2.0 权重；35B 主参数中激活约 3B，另含 n-gram 嵌入与 MTP。覆盖图像、视频与文本，支持 1M 上下文，实际显存取决于量化和部署配置。",
+    "keyTech": [
+      "35B-A3B MoE",
+      "20B N-gram Embedding",
+      "1M Context",
+      "Apache 2.0",
+      "MTP Head"
+    ],
+    "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseDate": "2026-12-04",
+    "releaseStage": "weights",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "ai2-specter3-2026",
+    "date": "2026-12",
+    "name": "SPECTER3",
+    "company": "Allen AI (AI2)",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Open Weights",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Embedding / 检索",
+    "parameters": "270M–4B",
+    "contextWindow": "最高32K",
+    "highlight": "面向科研文献与专利的向量检索模型系列，公开训练数据和评测，旨在改善跨学科的研究发现与文献关联。",
+    "keyTech": [
+      "Scientific Embeddings",
+      "Patent Retrieval",
+      "Open Data"
+    ],
+    "source": "https://allenai.org/blog/specter3",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-12-08",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "bfl-flux31-video-2026",
+    "date": "2026-12",
+    "name": "FLUX 3.1 Video",
+    "company": "Black Forest Labs",
+    "country": "DE",
+    "countryGroup": "EU",
+    "license": "Proprietary API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "文生视频",
+    "parameters": "未公开",
+    "contextWindow": "图像/视频/音频参考",
+    "highlight": "联合接受视觉与音频参考的生成视频 API，关注跨媒体条件控制，使视频生成从孤立提示扩展为素材导向工作流。",
+    "keyTech": [
+      "Video Generation",
+      "Multimodal Conditioning",
+      "Reference-based Generation"
+    ],
+    "source": "https://bfl.ai/blog/flux-3-1-video",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "api",
+    "releaseDate": "2026-12-09",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "zyphra-zaya15-diffusion-2026",
+    "date": "2026-12",
+    "name": "ZAYA1.5-8B-Diffusion",
+    "company": "Zyphra",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Apache 2.0",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Efficiency/Edge",
+    "parameters": "8.8B-A1.3B",
+    "contextWindow": "未公开",
+    "highlight": "结合扩散块并行草拟和自回归验证，使同一模型的一次前向同时草拟和验证，目标是在保持长程 Agent 能力时提升解码吞吐。",
+    "keyTech": [
+      "Diffusion LLM",
+      "Single-forward Self-speculation",
+      "Hybrid Decoding"
+    ],
+    "source": "https://zyphra.com/our-work/zaya1.5-8b-diffusion",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-12-10",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "alephalpha-bienenelfe-mini-2026",
+    "date": "2026-12",
+    "name": "Bienenelfe-Mini",
+    "company": "Aleph Alpha",
+    "country": "EU",
+    "countryGroup": "EU",
+    "license": "Apache 2.0",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "11.9B-A0.65B",
+    "contextWindow": "262K (可扩展 1M)",
+    "highlight": "德英双语科研用稀疏 MoE，以低激活参数提供可负担的训练、微调及实验平台；官方明确不作为生产模型。",
+    "keyTech": [
+      "Sparse MoE",
+      "Research Model",
+      "DE/EN"
+    ],
+    "source": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-12-12",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "gemini-decision2-2026",
+    "date": "2026-12",
+    "name": "Gemini Decision 2",
+    "company": "Google DeepMind",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "System 1 / 决策特化",
+    "parameters": "未公开",
+    "contextWindow": "未公开",
+    "highlight": "专门面向文本、图像、语音、视频、PDF 决策打分；官方发布时定价为每百万输入 token $0.10、输出免费。",
+    "keyTech": [
+      "Multimodal Decision",
+      "Low Latency",
+      "Structured Scoring"
+    ],
+    "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "api",
+    "releaseDate": "2026-12-15",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "perplexity-hydra1-flash-2026",
+    "date": "2026-12",
+    "name": "Hydra 1 Flash",
+    "company": "Perplexity AI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "MIT",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Agent / 工具生态",
+    "parameters": "321B",
+    "contextWindow": "未公开",
+    "highlight": "基于 GLM-5.3-Flash 的多智能体研究模型，以异步强化学习训练共享策略的研究者并协作搜索。",
+    "keyTech": [
+      "Multi-Agent RL",
+      "Shared Policy",
+      "Web Research"
+    ],
+    "source": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-12-16",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "gemini-live1-duplex1-2026",
+    "date": "2026-12",
+    "name": "Gemini Live 1 / Gemini Live Duplex 1",
+    "company": "Google DeepMind",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "语音 / 音频",
+    "parameters": "未公开",
+    "contextWindow": "未公开",
+    "highlight": "生产实时对话与原生全双工对话分工；Duplex 同时观察、听取和说话，Live 1 注重多语言与实时工具调用。",
+    "keyTech": [
+      "Full Duplex",
+      "Real-time AV",
+      "Tool Calling"
+    ],
+    "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "api",
+    "releaseDate": "2026-12-16",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "meta-muse-video2-image2-2026",
+    "date": "2026-12",
+    "name": "Muse Image 2 / Muse Video 2",
+    "company": "Meta AI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "文生视频",
+    "parameters": "未公开",
+    "contextWindow": "图像/视频",
+    "highlight": "2026 年 12 月专用图像与视频模型同批发布，体现通用前沿服务与媒体生成专用产品分工，不据此推断权重许可。",
+    "keyTech": [
+      "Image Generation",
+      "Video Generation",
+      "Media Models"
+    ],
+    "source": "https://research.meta.ai/blog/muse-video2-and-image2",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "api",
+    "releaseDate": "2026-12-16",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "inkling-interaction-2026",
+    "date": "2026-12",
+    "name": "Inkling Interaction",
+    "company": "Thinking Machines Lab",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Closed API Preview (waitlist)",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "未公开",
+    "contextWindow": "未公开",
+    "highlight": "原生实时交互模型在同一语音视频流中并行发起异步工具调用与后台 Agent 分支，结果返回后再合流，不必等待任务完成才继续对话。",
+    "keyTech": [
+      "Full-Duplex Agency",
+      "Fork-based Parallel Decoding",
+      "Async Tools"
+    ],
+    "source": "https://thinkingmachines.ai/news/inkling-interaction/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "preview",
+    "releaseDate": "2026-12-17",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "ibm-granite-switch42-2026",
+    "date": "2026-12",
+    "name": "Granite Switch 4.2 8B Preview",
+    "company": "IBM",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Apache 2.0",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "System 1 / 决策特化",
+    "parameters": "8B base",
+    "contextWindow": "128K",
+    "highlight": "单 checkpoint 集成基础模型、Shadow Residual 适配器与 11 个激活探针，以控制 token 切换生成、单 token 分类和安全决策。",
+    "keyTech": [
+      "Shadow Residual",
+      "Activation Probes",
+      "Modular Decision"
+    ],
+    "source": "https://huggingface.co/ibm-granite/granite-switch-4.2-preview",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "preview",
+    "releaseDate": "2026-12-17",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "mistral-voxtral31-2026",
+    "date": "2026-12",
+    "name": "Mistral Voxtral 3.1",
+    "company": "Mistral AI",
+    "country": "EU",
+    "countryGroup": "EU",
+    "license": "Proprietary API Preview",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "语音 / 音频",
+    "parameters": "未公开",
+    "contextWindow": "语音",
+    "highlight": "12 月推出音频模型家族的 API 预览，延续 Mistral 多模态专项路线，为实际语音工作流提供可选择模型。",
+    "keyTech": [
+      "Voice AI",
+      "Audio Model Family",
+      "API Preview"
+    ],
+    "source": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "preview",
+    "releaseDate": "2026-12-21",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "nemotron-dory2-2026",
+    "date": "2026-12",
+    "name": "Nemotron-Labs Dory2.0 4B",
+    "company": "NVIDIA",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "OpenMDW-1.1",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Efficiency/Edge",
+    "parameters": "4B",
+    "contextWindow": "256K",
+    "highlight": "通过 1–4 次共享层循环调节推理预算，混合注意力和 Gated DeltaProduct；以深层自身蒸馏改善浅层推理。",
+    "keyTech": [
+      "Elastic Latent Recurrence",
+      "Depth Distillation",
+      "Gated DeltaProduct",
+      "Self-speculation"
+    ],
+    "source": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-12-22",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "zyphra-zonos3-small-2026",
+    "date": "2026-12",
+    "name": "ZONOS3-Small",
+    "company": "Zyphra",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Apache 2.0",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "语音 / 音频",
+    "parameters": "61B-A3.9B",
+    "contextWindow": "未公开",
+    "highlight": "音频语言 MoE 将 TTS、ASR 与通用音频理解统一，支持自然语言控制合成表达与转录格式，形成语音任务共用一套权重的路线。",
+    "keyTech": [
+      "Audio MoE",
+      "TTS",
+      "ASR",
+      "Audio Understanding"
+    ],
+    "source": "https://zyphra.com/our-work/zonos3-small",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-12-22",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "kimi-k32-flash-2026",
+    "date": "2026-12",
+    "name": "Kimi K3.2 Flash",
+    "company": "月之暗面 (Moonshot AI)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Proprietary API / Open Weights Planned",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Efficiency/Edge",
+    "parameters": "未公开",
+    "contextWindow": "1M",
+    "highlight": "12 月 22 日首发的轻量多模态 Flash，原生图像与视频输入，支持百万上下文；以旗舰负责规划、Flash 并行执行的分工降低长程智能体成本，权重开放尚待确认。",
+    "keyTech": [
+      "1M Context",
+      "Native Vision/Video",
+      "Agent Orchestration",
+      "Low-cost Serving"
+    ],
+    "source": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "api",
+    "releaseDate": "2026-12-22",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "seed22-turbo-2026",
+    "date": "2026-12",
+    "name": "Doubao Seed 2.2 Turbo",
+    "company": "字节跳动 / 火山引擎",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Proprietary / Closed API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "未公开",
+    "contextWindow": "未公开",
+    "highlight": "12 月 23 日火山方舟企业模型计划上线，强调面向办公的任务规划与工具调用，从信息调研、数据分析到长文档交付，兼顾多模态理解与推理效率。",
+    "keyTech": [
+      "Agentic Workflow",
+      "Office Tasks",
+      "Multimodal Understanding"
+    ],
+    "source": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/agent-plan-enterprise-model-release",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "api",
+    "releaseDate": "2026-12-23",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "tencent-hy41-flash-2026",
+    "date": "2026-12",
+    "name": "腾讯混元 Hy4.1 Flash",
+    "company": "腾讯 (Tencent)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (Tencent Hy License)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "MoE",
+    "parameters": "220B（含约64B Engram，激活约12B）",
+    "contextWindow": "1M",
+    "highlight": "12 月 24 日发布开放权重，采用稀疏与滑窗混合注意力、LatentMoE、Engram 与共享缓存的 DFly2.1 草稿器，原生图像理解并将 WorkBuddy 工作流纳入强化学习。",
+    "keyTech": [
+      "LatentMoE",
+      "Engram",
+      "IndexPool/SWA",
+      "DFly2.1"
+    ],
+    "source": "https://huggingface.co/tencent/Hy4.1-flash",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-12-24",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "ling33-flash-2026",
+    "date": "2026-12",
+    "name": "Ling-3.3-Flash",
+    "company": "蚂蚁集团 (Ant Group)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (MIT)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "560B（激活25B）",
+    "contextWindow": "1M",
+    "highlight": "12 月 24 日模型仓库提交，沿用 560B-A25B 规模而改成 KDA/CSA 混合注意力，面向科学推理、专业文档和多步骤工作流，展示同规模迭代的潜力。",
+    "keyTech": [
+      "Hybrid-linear MoE",
+      "KDA/CSA",
+      "Scientific Reasoning",
+      "Workflow Automation"
+    ],
+    "source": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-12-24",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "llm-jp42-8b-2026",
+    "date": "2026-12",
+    "name": "LLM-jp-4.2-8B-Thinking",
+    "company": "National Institute of Informatics (LLM-jp)",
+    "country": "JP",
+    "countryGroup": "other",
+    "license": "Apache 2.0",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "8B",
+    "contextWindow": "64K",
+    "highlight": "在 4.1 的 SFT+DPO 之后引入多领域 RL 专家、Task Arithmetic 与多教师在线蒸馏，开放权重及 SFT/DPO/RL 数据；32B-A3B、33B 尚待发布。",
+    "keyTech": [
+      "Multi-Teacher Distillation",
+      "Task Arithmetic",
+      "Japanese",
+      "Open Training Data"
+    ],
+    "source": "https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-12-25",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "mobius1-flash-2026",
+    "date": "2026-12",
+    "name": "MOBIUS-1 Flash",
+    "company": "vLLM-SR",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Apache 2.0",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "System 1 / 决策特化",
+    "parameters": "9B",
+    "contextWindow": "未公开",
+    "highlight": "32 层中 12 层共享权重重复执行，形成 44 层计算深度，不增权重地增强多模态决策；支持多问题共享读取与置信度估计。",
+    "keyTech": [
+      "Looped Transformer",
+      "Multimodal Decision",
+      "Confidence Calibration"
+    ],
+    "source": "https://vllm-sr.ai/blog/mobius-1-flash/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-12-28",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "sci-llm-jp4-8b-2026",
+    "date": "2026-12",
+    "name": "sci-llm-jp-4-8b-thinking",
+    "company": "National Institute of Informatics (LLM-jp)",
+    "country": "JP",
+    "countryGroup": "other",
+    "license": "Apache 2.0",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "领域特化",
+    "parameters": "8B",
+    "contextWindow": "64K",
+    "highlight": "LLM-jp 首个公开学术科研专用日英双语推理模型，采用学术语料持续预训练与可验证奖励强化学习（RLVR），支持科学计算代码和工具使用。",
+    "keyTech": [
+      "Continued Pretraining",
+      "RLVR",
+      "Scientific Reasoning",
+      "Japanese-English"
+    ],
+    "source": "https://llmc.nii.ac.jp/en/llm-jp/blog/sci-llm-jp-4-8b-thinking/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-12-28",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "llada3live-2026",
+    "date": "2026-12",
+    "name": "LLaDA3.0-Live",
+    "company": "蚂蚁集团 (Ant Group)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (组件授权；Thinker Apache 2.0)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "语音 / 音频",
+    "parameters": "Thinker 7.9B-A1.3B",
+    "contextWindow": "连续双工语音",
+    "highlight": "12 月 28 日官方发布中英双工语音模型，Thinker 采用分块扩散草拟与同骨干自回归校验，Talker 流式语音合成；交谈时可委托后台智能体并接受语音纠正。",
+    "keyTech": [
+      "Full Duplex",
+      "Self-Speculative Decoding",
+      "Block Diffusion",
+      "Thinker/Talker"
+    ],
+    "source": "https://www.inclusion-ai.org/LLaDA-Research/blog/llada3-live/",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-12-28",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "minicpm-o55-2026",
+    "date": "2026-12",
+    "name": "MiniCPM-o 5.5",
+    "company": "面壁智能 / OpenBMB",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Open Weights (Apache 2.0)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "35B（激活3B）",
+    "contextWindow": "未公开",
+    "highlight": "12 月 29 日开放权重，OmniAgent-Flow 以时分复用统一连续音视频感知、语音生成、推理和工具调用，支持前后台并行和用户打断。",
+    "keyTech": [
+      "Full-Duplex Omni-Agent",
+      "OmniAgent-Flow",
+      "TDM",
+      "LES 2.0"
+    ],
+    "source": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-12-29",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "qwen-image35-2026",
+    "date": "2026-12",
+    "name": "Qwen-Image 3.5",
+    "company": "阿里巴巴 (Alibaba)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Proprietary / API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "图像生成",
+    "parameters": "未公开",
+    "contextWindow": "最多10张参考图",
+    "highlight": "12 月 30 日百炼国际与全球服务上架，统一图像生成与多轮编辑，支持多张参考图与 RGBA 透明通道输出，将生成式图像推进到专业素材反复编辑。",
+    "keyTech": [
+      "Multi-reference",
+      "Iterative Editing",
+      "Native RGBA"
+    ],
+    "source": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "api",
+    "releaseDate": "2026-12-30",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "qwen-audio4-2026",
+    "date": "2026-12",
+    "name": "Qwen-Audio-4 ASR / TTS / Live",
+    "company": "阿里巴巴 (Alibaba)",
+    "country": "CN",
+    "countryGroup": "CN",
+    "license": "Proprietary / API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "语音 / 音频",
+    "parameters": "未公开",
+    "contextWindow": "连续语音",
+    "highlight": "12 月 30 日百炼上架语音识别、合成与实时交互系列；Live 采用前台语音模型与后台推理协作、双向打断和任务分发，ASR 增加实时说话人标签与重叠语音识别。",
+    "keyTech": [
+      "Speaker Diarization",
+      "Full Duplex",
+      "Front/Back Agent",
+      "Streaming ASR"
+    ],
+    "source": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "api",
+    "releaseDate": "2026-12-30",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "grok5-beta-2026",
+    "date": "2026-12",
+    "name": "Grok 5 (Beta)",
+    "company": "xAI",
+    "country": "US",
+    "countryGroup": "US",
+    "license": "Proprietary / Restricted Beta API",
+    "licenseType": "closed",
+    "entryType": "model",
+    "category": "Reasoning",
+    "parameters": "1.8T",
+    "contextWindow": "576K (1M planned after beta)",
+    "highlight": "SpaceXSI 于 12 月 31 日发布面向编码、科研与知识工作的 Grok 5 限量 Beta；1.8T 循环 Transformer，100T 训练 tokens，采用自研 C++ 训练栈；当前需申请、非全面开放。",
+    "keyTech": [
+      "Looped Transformer",
+      "C++ Training Stack",
+      "Restricted Beta",
+      "Agentic Work"
+    ],
+    "source": "https://spacexsi.com/news/grok-5",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "preview",
+    "releaseDate": "2026-12-31",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "agnes31-pro-2026",
+    "date": "2026-12",
+    "name": "Agnes 3.1 Pro",
+    "company": "Agnes AI (新加坡)",
+    "country": "SG",
+    "countryGroup": "other",
+    "license": "Open Weights (Custom License)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "约198B（语言147B-A8.3B，51B n-gram）",
+    "contextWindow": "1M",
+    "highlight": "12 月 31 日模型库明确发布，循环复用中间层、使用线性与稀疏混合注意力和主机内存 n-gram 表，在多模态与长程任务上结合工具验证。",
+    "keyTech": [
+      "Looped Depth",
+      "N-gram Embedding",
+      "Hybrid Attention",
+      "MoE"
+    ],
+    "source": "https://huggingface.co/Agnes-AI/Agnes-3.1-Pro",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-12-31",
+    "sourceCheckedAt": "2027-01-01"
+  },
+  {
+    "id": "agnes31-flash-2026",
+    "date": "2026-12",
+    "name": "Agnes 3.1 Flash",
+    "company": "Agnes AI (新加坡)",
+    "country": "SG",
+    "countryGroup": "other",
+    "license": "Open Weights (Apache 2.0)",
+    "licenseType": "open",
+    "entryType": "model",
+    "category": "Multimodal",
+    "parameters": "约64B（语言42B-A4.4B，20B n-gram）",
+    "contextWindow": "1M",
+    "highlight": "12 月 31 日官方权重发布，使用 3:1 线性与稀疏注意力混合结构、主机内存 n-gram 表和 MTP，面向图像、视频理解与高频长程工具调用。",
+    "keyTech": [
+      "Gated DeltaNet",
+      "Sparse Attention",
+      "N-gram",
+      "MTP"
+    ],
+    "source": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+    "docLink": "docs/09-frontier-2025-2026-and-system1-decision.md",
+    "era": "超级模型与具身 2026",
+    "releaseStage": "weights",
+    "releaseDate": "2026-12-31",
+    "sourceCheckedAt": "2027-01-01"
   }
 ]

@@ -17,8 +17,11 @@
     protocol: '协议',
     event: '事件'
   };
+  var RELEASE_LABELS = { announced: '公开宣布', preview: '预览', api: 'API 发布', weights: '开放权重', research: '研究发布', product: '产品发布', unknown: '发布阶段待核' };
+  var EFFECT_LABELS = { supports: '支持线索', challenges: '反向线索', mixed: '混合证据', neutral: '中性观察' };
   var FLAGS = { CN: '🇨🇳', US: '🇺🇸', EU: '🇪🇺' };
   var ERA_LABELS = {
+    '2027': '前沿演进（持续记录）',
     '2026': '超级模型、端侧压缩与具身爆发',
     '2025': '深度推理、MCP 与自主智能体元年',
     '2024': 'MoE 能效革命、长上下文与原生多模态',
@@ -65,6 +68,18 @@
     return String(value == null ? '' : value).replace(/[&<>"']/g, function (ch) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch];
     });
+  }
+
+  function safeHttpLink(value) {
+    try {
+      var url = new URL(String(value));
+      return (url.protocol === 'https:' || url.protocol === 'http:') && url.hostname &&
+        !url.username && !url.password ? url.href : '';
+    } catch (_) { return ''; }
+  }
+
+  function releaseDateLabel(record) {
+    return record.releaseDate || record.date;
   }
 
   function hasDigit(value) { return /\d/.test(String(value == null ? '' : value)); }
@@ -136,8 +151,12 @@
     setText('openRatio', ratio);
 
     var others = DATA.length - models.length;
+    var dates = DATA.map(function (record) { return record.date; }).filter(function (date) { return typeof date === 'string' && /^\d{4}-\d{2}$/.test(date); }).sort();
+    var coverage = dates.length ? dates[0] + ' 至 ' + dates[dates.length - 1] : '尚无记录';
+    var sourced = DATA.filter(function (record) { return !!safeHttpLink(record.source); }).length;
     setText('dataNote', '总计 ' + DATA.length + ' 条：' + models.length + ' 个模型' +
       (others ? ' + ' + others + ' 条架构 / 基建 / 产品 / 协议' : '') +
+      ' · 收录月份 ' + coverage + ' · 附来源链接 ' + sourced + '/' + DATA.length + '（非事实核验率）' +
       ' · 默认按年份智能折叠最新优先，可自由切换网格 / 时间轴 / 机构视图');
   }
 
@@ -230,7 +249,7 @@
 
     return '<div class="card ' + licCls + '" role="button" tabindex="0" data-id="' + esc(record.id) + '">' +
       '<div class="card-header">' +
-        '<span class="card-date">' + esc(record.date) + '</span>' +
+        '<span class="card-date">' + esc(releaseDateLabel(record)) + '</span>' +
         '<div class="card-badges"><span class="badge badge-cat">' + esc(record.category) + '</span>' +
         licenseBadge(record) + '</div>' +
       '</div>' +
@@ -502,7 +521,7 @@
     var badgeClass = record.licenseType === 'open' ? 'badge-open'
       : record.licenseType === 'closed' ? 'badge-closed' : 'badge-other';
 
-    setText('modalDate', record.date + ' · ' + record.category);
+    setText('modalDate', releaseDateLabel(record) + ' · ' + record.category);
     setText('modalTitle', record.name);
     setText('modalHighlight', record.highlight);
 
@@ -519,6 +538,8 @@
       if (record.parameters && record.parameters !== 'N/A') parts.push('<span><strong>参数规模:</strong> ' + esc(record.parameters) + '</span>');
       if (hasDigit(record.contextWindow)) parts.push('<span><strong>上下文:</strong> ' + esc(record.contextWindow) + '</span>');
       parts.push('<span><strong>阶段:</strong> ' + esc(record.era || '—') + '</span>');
+      if (RELEASE_LABELS[record.releaseStage]) parts.push('<span><strong>发布形态:</strong> ' + esc(RELEASE_LABELS[record.releaseStage]) + '</span>');
+      if (record.sourceCheckedAt) parts.push('<span><strong>来源核查日期:</strong> ' + esc(record.sourceCheckedAt) + '</span>');
       specs.innerHTML = parts.join('');
     }
 
@@ -541,8 +562,9 @@
 
     var source = $('modalSource');
     if (source) {
-      if (record.source) {
-        source.href = record.source;
+      var sourceUrl = safeHttpLink(record.source);
+      if (sourceUrl) {
+        source.href = sourceUrl;
         source.textContent = '🔗 参考来源';
         source.style.display = 'inline-block';
       } else {
@@ -565,6 +587,20 @@
     if (status === 'confirmed') return 'badge-open';
     if (status === 'reversed') return 'badge-closed';
     return 'badge-cat';
+  }
+
+  function renderObservations(observations) {
+    if (!Array.isArray(observations) || !observations.length) return '';
+    return '<div class="capsule-observations"><strong>后续观察（不等于结论）</strong><ol>' +
+      observations.map(function (o) {
+        var links = (Array.isArray(o.sources) ? o.sources : []).map(function (source, index) {
+          var url = safeHttpLink(source);
+          return url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">来源 ' + (index + 1) + '</a>' : '';
+        }).filter(Boolean).join(' · ');
+        return '<li><span class="badge badge-other">' + esc(o.observedAt) + ' · ' +
+          esc(EFFECT_LABELS[o.effect] || '观察') + '</span> ' + esc(o.note) +
+          (links ? ' <span class="capsule-sources">(' + links + ')</span>' : '') + '</li>';
+      }).join('') + '</ol></div>';
   }
 
   function renderCapsule() {
@@ -591,6 +627,7 @@
         '</div>' +
         '<div class="capsule-quote"><strong>当时原话：</strong>' + esc(s.originalView) + '</div>' +
         '<div class="capsule-retro">' + revPrefix + esc(s.retrospective) + '</div>' +
+        renderObservations(s.observations) +
       '</div>';
     }).join('');
   }

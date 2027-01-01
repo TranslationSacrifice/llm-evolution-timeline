@@ -1,6 +1,6 @@
 # 第六章：深度推理与后训练强化革命 (2024 末 - 2025/2026) —— 从预训练尺度到推理期算力缩放
 
-> **核心主题**：数据墙危机、System 1 到 System 2 认知跃迁、推理期计算扩展（Test-Time Compute Scaling）、OpenAI o1/o3、DeepSeek-V3/R1 全球风暴与纯 RL 涌现。
+> **核心主题**：数据墙危机、System 1 到 System 2 认知跃迁、推理期计算扩展（Test-Time Compute Scaling）、OpenAI o1/o3、DeepSeek-V3 的工程效率、R1-Zero 无 SFT 起步的 RL 与 R1 多阶段训练。
 
 ---
 
@@ -53,13 +53,13 @@ $$\text{Accuracy} \propto f(\text{Test-Time Compute FLOPs})$$
 
 2024 年 12 月 26 日，DeepSeek 团队发布了全尺寸基座大模型 **DeepSeek-V3**，总参数 **6710 亿（671B）**，每个 token 激活 **370 亿（37B）**。
 
-其在自然语言处理、多语言理解与通用代码基准上全面打平甚至超越 Claude 3.5 Sonnet 与 GPT-4o，但最令全球半导体与算力工业界震撼的是其**近乎奇迹的工程能效比**：
+其技术报告重点在模型质量与训练效率的共同改进，公开基准结果应按评测口径理解。以下为[报告](https://arxiv.org/abs/2412.19437) 所给出的训练成本估算：
 
 ```
 DeepSeek-V3 核心工程指标：
 - 训练算力：仅耗费约 278.8 万 H800 GPU 运行时长 (约 2048 块 GPU 训练 2 个月)
-- 训练总费用：仅为 557.6 万美元 (约合人民币 4000 万元)
-  对比：业界同级别模型预训练成本普遍在上千万乃至数亿美元！
+- 正式训练估算费用：2.788M H800 GPU-hours × 假设租价 $2 ≈ $5.576M
+  不包含所有前期研究、试错、数据及人员等研发成本；不应与其他公司的总投入直接比较。
 ```
 
 ### 3.1 核心技术突破矩阵
@@ -74,7 +74,7 @@ DeepSeek-V3 核心工程指标：
 
 ---
 
-## 4. 全球范式海啸：DeepSeek-R1 与纯强化学习涌现 (2025.01)
+## 4. DeepSeek-R1 与 R1-Zero 的强化推理研究 (2025.01)
 
 2025 年 1 月 20 日，DeepSeek 发布 **DeepSeek-R1** 及其技术白皮书《Incentivizing Reasoning Capability in LLMs via Reinforcement Learning》。
 
@@ -85,7 +85,7 @@ flowchart TD
     Base[DeepSeek-V3-Base 纯基座] --> PureRL[大规模纯强化学习<br/>Rule-Based Rewards / 零人工标注]
     PureRL --> R1Zero[DeepSeek-R1-Zero<br/>涌现自主反思 / 纠错 / 顿悟时刻]
     
-    R1Zero --> SFTCold[提炼冷启动高质量 CoT 数据]
+    Base --> SFTCold[冷启动监督数据（R1）]
     SFTCold --> Stage2[二阶段强化学习 + 通用对齐]
     Stage2 --> R1[DeepSeek-R1 完整版<br/>开源 671B 权重 + 6 个蒸馏小模型]
     
@@ -93,11 +93,11 @@ flowchart TD
     Distill --> World[全球本地端侧部署与端侧推理爆发]
 ```
 
-### 4.1 颠覆性实验：DeepSeek-R1-Zero 的纯强化学习探索
+### 4.1 DeepSeek-R1-Zero 的无 SFT 起步强化学习探索
 
 DeepSeek-R1-Zero 彻底跳过了传统的“监督微调冷启动（Supervised Fine-Tuning, SFT）”，直接在基座模型上应用大规模强化学习算法（**GRPO: Group Relative Policy Optimization**，移除了昂贵的 Critic 评价网络，利用分组样本相对分数计算优势函数）：
 
-- **零人工干预奖励（Zero Human Preference）**：
+- **规则型训练奖励（不等同无人工设计）**：
   - 仅采用确定性规则奖励：
     1. **准确性奖励（Accuracy Reward）**：数学答案是否与真值完全匹配？代码能否通过编译并在预设测试用例中跑通？
     2. **格式奖励（Format Reward）**：思考过程是否严谨地封装在 `<think>` 和 `</think>` 标签内。
@@ -157,9 +157,9 @@ DeepSeek-R1-Zero 彻底跳过了传统的“监督微调冷启动（Supervised F
 | **Claude 3.5 (New)** | Anthropic (美) | 2024.10 | 闭源 API | 密集型 / 引入 Computer Use | 计算机屏幕自主操控能力突破，发布 MCP 协议标杆 |
 | **QwQ-32B** | 阿里巴巴 (中) | 2024.11 | 开源可商用 | 32B 推理分支架构 | 中国首个高质量开源慢思考推理尝试 |
 | **Gemini 2.0 Flash**| Google (美) | 2024.12 | 闭源 API | 原生多模态 + 实时流式响应 | 毫秒级端到端音视频多模态 Agent 体验 |
-| **DeepSeek-V3** | DeepSeek (中) | 2024.12 | 权重开源 | 671B MoE (激活 37B), FP8 | 557 万美元极低预训练成本挑战万亿算力神话，DualPipe/MTP 标杆 |
+| **DeepSeek-V3** | DeepSeek (中) | 2024.12 | 权重开源 | 671B MoE (激活 37B), FP8 | 约 557.6 万美元正式训练估算（非全部研发费用），DualPipe/MTP |
 | **OpenAI o3** | OpenAI (美) | 2025.04 | 闭源 API | 极致推理期强化搜索 | AIME 96.7% 近乎满分，前沿数学与代码天花板 |
-| **DeepSeek-R1** | DeepSeek (中) | 2025.01 | 权重/蒸馏全开源 | 671B MoE, GRPO 纯强化探索 | 证实纯 RL 自主涌现反思与思维链，彻底引发全球算力与技术平权震动 |
+| **DeepSeek-R1** | DeepSeek (中) | 2025.01 | 权重/蒸馏全开源 | 671B MoE, GRPO 与多阶段训练 | R1-Zero 探索无 SFT 起步的 RL；R1 经冷启动和多阶段训练 |
 | **Kimi k1.5** | 月之暗面 (中) | 2025.01 | 闭源 API | 多模态长程强化推理 | 兼顾超长文本记忆与复杂多步多模态逻辑规划 |
 
 ---

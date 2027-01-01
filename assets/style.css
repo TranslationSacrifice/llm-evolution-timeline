@@ -1070,3 +1070,9 @@ footer a {
   color: var(--accent);
   text-decoration: none;
 }
+
+/* Time-capsule observations are dated evidence, not a verdict. */
+.capsule-observations { margin-top: 0.9rem; font-size: 0.88rem; color: var(--text-main); }
+.capsule-observations ol { margin: 0.55rem 0 0 1.2rem; padding: 0; }
+.capsule-observations li { margin: 0.45rem 0; line-height: 1.6; }
+.capsule-sources a { color: var(--accent-primary, #38bdf8); overflow-wrap: anywhere; }
